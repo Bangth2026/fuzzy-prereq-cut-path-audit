@@ -115,4 +115,12 @@ used to design them.
 
 ## Deviations
 
-(none at the time of commit)
+1. E1, decided after counting defined pairs and before any quality value was computed (30 November
+   2026): on the ASSISTments 2009 KC graph the validation learners (10%) define beta on only 24 pairs at
+   the minimum group size of 30. E1 therefore cross-fits over the 30% held-out learners (validation and
+   test pooled), split into two halves by a second hash (md5 of "h2" + learner id): select on one half,
+   evaluate on the other, and swap; reported per fold and as the mean of the two folds. The graph is still
+   built on the 70% training learners only. The minimum group size stays 30.
+2. Certified selection: the one-sided bound is the normal bound est - z_{1-alpha/K} sd_boot, with the
+   standard deviation taken over the cluster-bootstrap replicates; with K = 40 candidates a percentile at
+   alpha/K = 0.00125 is not estimable from 1,000 replicates. Decided before any selection was run.
