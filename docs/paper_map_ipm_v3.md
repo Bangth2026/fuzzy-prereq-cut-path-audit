@@ -14,3 +14,12 @@
 | Table S1 | scripts/v23_copractice_sens.py | results/v23/copractice_sens.json |
 | Tables S5-S6 | scripts/v22_unsuggested.py, v22_irr.py | results/v22/unsuggested.json, irr.json |
 | Section S7 (MOOCCubeX) | scripts/v23_mooccubex.py | results/v23/mooccubex.json |
+
+## Release 10.0.0 (third revision)
+
+| Manuscript item | Script | Result file |
+|---|---|---|
+| Table 1, Table 3, Tables S2-S3 | scripts/v24_selection.py, v24_table3.py | results/v24/selection.json, table3.* |
+| Table 2, Fig. 2, Table S4 | scripts/v24_coverage.py, v24_tables.py, v24_figures.py | results/v24/coverage/, tables.json |
+| Table 5, Table S11 | scripts/v24_prereq.py | results/v24/prereq.json |
+| Figs. 1 and 3 | scripts/v24_figures.py | docs/v10_figure1.*, v10_figure3.* |

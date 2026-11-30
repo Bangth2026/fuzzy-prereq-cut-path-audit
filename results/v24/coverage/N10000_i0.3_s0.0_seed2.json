@@ -1,0 +1,1300 @@
+{
+ "world": "N10000_i0.3_s0.0_seed2",
+ "N": 10000,
+ "constructions": {
+  "transition": {
+   "n_pairs_pop": 3906,
+   "Qpop": {
+    "0.0|direct": 0.24723968690371084,
+    "0.0|hop": 0.1848466011785471,
+    "0.0|product": 0.330714780010313,
+    "0.0|maxmin": 0.27991875098584174,
+    "0.0|hp0.1": 0.3122329298239699,
+    "0.0|hp0.3": 0.307044352987448,
+    "0.0|hp0.5": 0.2931442926124281,
+    "0.0|hp0.7": 0.2714535190601866,
+    "0.05|direct": 0.2843881957415252,
+    "0.05|hop": 0.28650602639128997,
+    "0.05|product": 0.3423902850310867,
+    "0.05|maxmin": 0.27991875098584174,
+    "0.05|hp0.1": 0.3264587316243555,
+    "0.05|hp0.3": 0.3256662608237751,
+    "0.05|hp0.5": 0.3231509297817192,
+    "0.05|hp0.7": 0.31737867924362945,
+    "0.1|direct": 0.2129247024953144,
+    "0.1|hop": 0.29934572746057636,
+    "0.1|product": 0.3417642532937447,
+    "0.1|maxmin": 0.27982632998012175,
+    "0.1|hp0.1": 0.3283157077223097,
+    "0.1|hp0.3": 0.3116011778385592,
+    "0.1|hp0.5": 0.30413491096697326,
+    "0.1|hp0.7": 0.3014785172532008,
+    "0.2|direct": 0.16432417921942666,
+    "0.2|hop": 0.2945022447071123,
+    "0.2|product": 0.34055232848774364,
+    "0.2|maxmin": 0.2799844836853159,
+    "0.2|hp0.1": 0.330981023907394,
+    "0.2|hp0.3": 0.3179101370728011,
+    "0.2|hp0.5": 0.3084783505331501,
+    "0.2|hp0.7": 0.30307378234058174,
+    "0.3|direct": 0.14927991462031592,
+    "0.3|hop": 0.2791321500577366,
+    "0.3|product": 0.32370987228753084,
+    "0.3|maxmin": 0.27844627416583684,
+    "0.3|hp0.1": 0.31320783478264463,
+    "0.3|hp0.3": 0.2989417141791338,
+    "0.3|hp0.5": 0.29046037777668715,
+    "0.3|hp0.7": 0.2864289567260624
+   },
+   "Qtrue": {
+    "0.0|direct": 0.09497104069294816,
+    "0.0|hop": 0.03928846899901485,
+    "0.0|product": 0.06353444618545832,
+    "0.0|maxmin": 0.4032148467411682,
+    "0.0|hp0.1": 0.025666971702722866,
+    "0.0|hp0.3": 0.01134604480131222,
+    "0.0|hp0.5": 0.011948175863181514,
+    "0.0|hp0.7": 0.016611741581110236,
+    "0.05|direct": 0.11544512830682058,
+    "0.05|hop": 0.29611115147273537,
+    "0.05|product": 0.28210734435007534,
+    "0.05|maxmin": 0.4151593334454204,
+    "0.05|hp0.1": 0.280078405335319,
+    "0.05|hp0.3": 0.27984564430214137,
+    "0.05|hp0.5": 0.2842806466875871,
+    "0.05|hp0.7": 0.2882905948678908,
+    "0.1|direct": 0.07028380277944656,
+    "0.1|hop": 0.3415036797710282,
+    "0.1|product": 0.327788173344797,
+    "0.1|maxmin": 0.42008102436704814,
+    "0.1|hp0.1": 0.3280728902217237,
+    "0.1|hp0.3": 0.32937513858717715,
+    "0.1|hp0.5": 0.3327694148451192,
+    "0.1|hp0.7": 0.3368067592198995,
+    "0.2|direct": 0.05366762241616597,
+    "0.2|hop": 0.34945464733023873,
+    "0.2|product": 0.35056838200814455,
+    "0.2|maxmin": 0.4224485325487623,
+    "0.2|hp0.1": 0.3505748945073921,
+    "0.2|hp0.3": 0.3482082404182033,
+    "0.2|hp0.5": 0.34572591257095575,
+    "0.2|hp0.7": 0.34715072118052737,
+    "0.3|direct": 0.05889324014691379,
+    "0.3|hop": 0.3615095910048025,
+    "0.3|product": 0.3639262776877996,
+    "0.3|maxmin": 0.42389284182049003,
+    "0.3|hp0.1": 0.3646144293422619,
+    "0.3|hp0.3": 0.3639913638906929,
+    "0.3|hp0.5": 0.3628478604078479,
+    "0.3|hp0.7": 0.3623438026072044
+   },
+   "folds": [
+    {
+     "n_pairs": 3257,
+     "selectors": {
+      "concept|graded|argmax": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.009837548477430624,
+       "gain_true": 0.2870339358226862,
+       "gain_same": 0.012325811691288768
+      },
+      "concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.017578452574933803,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|one_se": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.009837548477430624,
+       "gain_true": 0.2870339358226862,
+       "gain_same": 0.012325811691288768
+      },
+      "concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.04632658426878783,
+       "gain_true": 0.05191068212136225,
+       "gain_same": -0.015852327644739428
+      },
+      "concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|argmax": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.04605008378063136,
+       "gain_true": 0.00111373467790582,
+       "gain_same": 0.022688927878508847
+      },
+      "concept|crisp|cert_bonf": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": -0.040444898217677695,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|cert_stepdown": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|one_se": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|sign_holm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.010114048965587097,
+       "gain_true": -0.23400951902341816,
+       "gain_same": -0.00548921145751935
+      },
+      "concept|crisp|stepm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|argmax": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.009837548477430624,
+       "gain_true": 0.2870339358226862,
+       "gain_same": 0.012325811691288768
+      },
+      "learner_concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.021268371019655133,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|one_se": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.009837548477430624,
+       "gain_true": 0.2870339358226862,
+       "gain_same": 0.012325811691288768
+      },
+      "learner_concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.04632658426878783,
+       "gain_true": 0.05191068212136225,
+       "gain_same": -0.015852327644739428
+      },
+      "learner_concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|argmax": {
+       "choice": "0.2|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.04605008378063136,
+       "gain_true": 0.00111373467790582,
+       "gain_same": 0.022688927878508847
+      },
+      "learner_concept|crisp|cert_bonf": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": -0.050395058698948496,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|cert_stepdown": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|one_se": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|sign_holm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.010114048965587097,
+       "gain_true": -0.23400951902341816,
+       "gain_same": -0.00548921145751935
+      },
+      "learner_concept|crisp|stepm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      }
+     },
+     "n_same_defined": 3257,
+     "per_candidate_violation_same": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification_same": {
+      "concept|graded": {
+       "non_improving": 27,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 21,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 27,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 21,
+       "certified": 0
+      }
+     },
+     "per_candidate_violation": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification": {
+      "concept|graded": {
+       "non_improving": 36,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 18,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 36,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 18,
+       "certified": 0
+      }
+     }
+    },
+    {
+     "n_pairs": 3251,
+     "selectors": {
+      "concept|graded|argmax": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.007563850228593794,
+       "gain_true": 0.2207462005021288,
+       "gain_same": 0.005873081209302078
+      },
+      "concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.05453411497122285,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|one_se": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|stability": {
+       "choice": "0.3|maxmin",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.052268505844476176,
+       "gain_true": 0.3603583956350317,
+       "gain_same": -0.08726283593220055
+      },
+      "concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|argmax": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.02864868507460694,
+       "gain_true": -0.06517400064265161,
+       "gain_same": 0.021832054320516603
+      },
+      "concept|crisp|cert_bonf": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": -0.0316614890282534,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|cert_stepdown": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|one_se": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.02864868507460694,
+       "gain_true": -0.06517400064265161,
+       "gain_same": 0.021832054320516603
+      },
+      "concept|crisp|sign_holm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|stability": {
+       "choice": "0.3|maxmin",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.016055970541275444,
+       "gain_true": 0.0744381944902513,
+       "gain_same": -0.07130386282098602
+      },
+      "concept|crisp|stepm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|argmax": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.007563850228593794,
+       "gain_true": 0.2207462005021288,
+       "gain_same": 0.005873081209302078
+      },
+      "learner_concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.0620351350523303,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|one_se": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.04632658426878783,
+       "gain_true": 0.05191068212136225,
+       "gain_same": -0.026707602828280885
+      },
+      "learner_concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|argmax": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.02864868507460694,
+       "gain_true": -0.06517400064265161,
+       "gain_same": 0.021832054320516603
+      },
+      "learner_concept|crisp|cert_bonf": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": -0.037586441349232017,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|cert_stepdown": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|one_se": {
+       "choice": "0.05|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.02864868507460694,
+       "gain_true": -0.06517400064265161,
+       "gain_same": 0.021832054320516603
+      },
+      "learner_concept|crisp|sign_holm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|stability": {
+       "choice": "0.05|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": -0.010114048965587097,
+       "gain_true": -0.23400951902341816,
+       "gain_same": -0.01074862971706636
+      },
+      "learner_concept|crisp|stepm": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      }
+     },
+     "n_same_defined": 3251,
+     "per_candidate_violation_same": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification_same": {
+      "concept|graded": {
+       "non_improving": 29,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 19,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 29,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 19,
+       "certified": 0
+      }
+     },
+     "per_candidate_violation": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification": {
+      "concept|graded": {
+       "non_improving": 36,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 18,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 36,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 18,
+       "certified": 0
+      }
+     }
+    }
+   ],
+   "best_pop": "0.05|product",
+   "best_true": "0.3|maxmin"
+  },
+  "copractice": {
+   "n_pairs_pop": 3906,
+   "Qpop": {
+    "0.0|direct": 0.4372068420330682,
+    "0.0|hop": 0.0,
+    "0.0|product": 0.4367470991572911,
+    "0.0|maxmin": 0.059756225875538305,
+    "0.0|hp0.1": 0.4371959620664429,
+    "0.0|hp0.3": 0.4372068420330682,
+    "0.0|hp0.5": 0.4372068420330682,
+    "0.0|hp0.7": 0.4372068420330682,
+    "0.05|direct": 0.4372068420330682,
+    "0.05|hop": 0.0,
+    "0.05|product": 0.4367470991572911,
+    "0.05|maxmin": 0.059756225875538305,
+    "0.05|hp0.1": 0.4371959620664429,
+    "0.05|hp0.3": 0.4372068420330682,
+    "0.05|hp0.5": 0.4372068420330682,
+    "0.05|hp0.7": 0.4372068420330682,
+    "0.1|direct": 0.4372068420330682,
+    "0.1|hop": 0.0,
+    "0.1|product": 0.4367470991572911,
+    "0.1|maxmin": 0.059756225875538305,
+    "0.1|hp0.1": 0.4371959620664429,
+    "0.1|hp0.3": 0.4372068420330682,
+    "0.1|hp0.5": 0.4372068420330682,
+    "0.1|hp0.7": 0.4372068420330682,
+    "0.2|direct": 0.4372068420330682,
+    "0.2|hop": 0.0,
+    "0.2|product": 0.4367470991572911,
+    "0.2|maxmin": 0.059756225875538305,
+    "0.2|hp0.1": 0.4371959620664429,
+    "0.2|hp0.3": 0.4372068420330682,
+    "0.2|hp0.5": 0.4372068420330682,
+    "0.2|hp0.7": 0.4372068420330682,
+    "0.3|direct": 0.4372079442128584,
+    "0.3|hop": 0.047914731695739544,
+    "0.3|product": 0.4367470991572911,
+    "0.3|maxmin": 0.059756225875538305,
+    "0.3|hp0.1": 0.43719594958179653,
+    "0.3|hp0.3": 0.4372064819919746,
+    "0.3|hp0.5": 0.4372064819919746,
+    "0.3|hp0.7": 0.4372064819919746
+   },
+   "Qtrue": {
+    "0.0|direct": -0.020807337325594,
+    "0.0|hop": -0.05280477810517537,
+    "0.0|product": -0.05135006193102896,
+    "0.0|maxmin": 0.10905423118098469,
+    "0.0|hp0.1": -0.05098977335522719,
+    "0.0|hp0.3": -0.05123678308252911,
+    "0.0|hp0.5": -0.051287955311437025,
+    "0.0|hp0.7": -0.05128860087132538,
+    "0.05|direct": -0.020807337325594,
+    "0.05|hop": -0.05280477810517537,
+    "0.05|product": -0.05135006193102896,
+    "0.05|maxmin": 0.10905423118098469,
+    "0.05|hp0.1": -0.05098977335522719,
+    "0.05|hp0.3": -0.05123678308252911,
+    "0.05|hp0.5": -0.051287955311437025,
+    "0.05|hp0.7": -0.05128860087132538,
+    "0.1|direct": -0.020807337325594,
+    "0.1|hop": -0.05280477810517537,
+    "0.1|product": -0.05135006193102896,
+    "0.1|maxmin": 0.10905423118098469,
+    "0.1|hp0.1": -0.05098977335522719,
+    "0.1|hp0.3": -0.05123678308252911,
+    "0.1|hp0.5": -0.051287955311437025,
+    "0.1|hp0.7": -0.05128860087132538,
+    "0.2|direct": -0.020613373923897723,
+    "0.2|hop": -0.05249002637472769,
+    "0.2|product": -0.05135006193102896,
+    "0.2|maxmin": 0.10905423118098469,
+    "0.2|hp0.1": -0.05098977335522719,
+    "0.2|hp0.3": -0.05123678308252911,
+    "0.2|hp0.5": -0.05127750961729224,
+    "0.2|hp0.7": -0.05127750961729224,
+    "0.3|direct": -0.019124481926148997,
+    "0.3|hop": -0.05008097088836934,
+    "0.3|product": -0.05133315466208387,
+    "0.3|maxmin": 0.10905423118098469,
+    "0.3|hp0.1": -0.050933858244274474,
+    "0.3|hp0.3": -0.0510059536118817,
+    "0.3|hp0.5": -0.0510059536118817,
+    "0.3|hp0.7": -0.0510059536118817
+   },
+   "folds": [
+    {
+     "n_pairs": 3257,
+     "selectors": {
+      "concept|graded|argmax": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00046084505556731603,
+       "gain_true": 0.03222558000487996,
+       "gain_same": 0.0005841806081620105
+      },
+      "concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.0014249214194936434,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|one_se": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|stability": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|argmax": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "concept|crisp|cert_bonf": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": 0.18715173053441392,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "concept|crisp|cert_stepdown": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "concept|crisp|one_se": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "concept|crisp|sign_holm": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "concept|crisp|stability": {
+       "choice": "0.0|product",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4367470991572911,
+       "gain_true": 0.0011399644436987308,
+       "gain_same": 0.40697306113909865
+      },
+      "concept|crisp|stepm": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|graded|argmax": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00046084505556731603,
+       "gain_true": 0.03222558000487996,
+       "gain_same": 0.0005841806081620105
+      },
+      "learner_concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.0013691417951114228,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|one_se": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.0004597428757771027,
+       "gain_true": 0.03054272460543496,
+       "gain_same": 0.0005841797719725039
+      },
+      "learner_concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|argmax": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|crisp|cert_bonf": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": 0.17059299089259006,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|crisp|cert_stepdown": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|crisp|one_se": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|crisp|sign_holm": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      },
+      "learner_concept|crisp|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372068420330682,
+       "gain_true": 0.03168268904913369,
+       "gain_same": 0.40755724091107115
+      },
+      "learner_concept|crisp|stepm": {
+       "choice": "0.3|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372079442128584,
+       "gain_true": 0.03336554444857869,
+       "gain_same": 0.40755724174726066
+      }
+     },
+     "n_same_defined": 3257,
+     "per_candidate_violation_same": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification_same": {
+      "concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      }
+     },
+     "per_candidate_violation": {
+      "concept|graded": 0.1,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification": {
+      "concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      }
+     }
+    },
+    {
+     "n_pairs": 3251,
+     "selectors": {
+      "concept|graded|argmax": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00045938283468349717,
+       "gain_true": 0.0003441083191472599,
+       "gain_same": 0.0005868586211120741
+      },
+      "concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.000622209360473427,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|one_se": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00045938283468349717,
+       "gain_true": 0.0003441083191472599,
+       "gain_same": 0.0005868586211120741
+      },
+      "concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|graded|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.0004597428757771027,
+       "gain_true": 0.03054272460543496,
+       "gain_same": 0.0005868725909179417
+      },
+      "concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "concept|crisp|argmax": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "concept|crisp|cert_bonf": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": 0.24128610696872568,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "concept|crisp|cert_stepdown": {
+       "choice": "0.3|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "concept|crisp|one_se": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "concept|crisp|sign_holm": {
+       "choice": "0.3|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "concept|crisp|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372068420330682,
+       "gain_true": 0.03168268904913369,
+       "gain_same": 0.40920304754806774
+      },
+      "concept|crisp|stepm": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|graded|argmax": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00045938283468349717,
+       "gain_true": 0.0003441083191472599,
+       "gain_same": 0.0005868586211120741
+      },
+      "learner_concept|graded|cert_bonf": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": -0.0007711888077318358,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|cert_stepdown": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|one_se": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.00045938283468349717,
+       "gain_true": 0.0003441083191472599,
+       "gain_same": 0.0005868586211120741
+      },
+      "learner_concept|graded|sign_holm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|graded|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.0004597428757771027,
+       "gain_true": 0.03054272460543496,
+       "gain_same": 0.0005868725909179417
+      },
+      "learner_concept|graded|stepm": {
+       "choice": "0.0|product",
+       "switched": false,
+       "lcb": null,
+       "gain_pop": 0.0,
+       "gain_true": 0.0,
+       "gain_same": 0.0
+      },
+      "learner_concept|crisp|argmax": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|crisp|cert_bonf": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": 0.22218460210930108,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|crisp|cert_stepdown": {
+       "choice": "0.3|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|crisp|one_se": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|crisp|sign_holm": {
+       "choice": "0.3|hp0.5",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      },
+      "learner_concept|crisp|stability": {
+       "choice": "0.0|direct",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372068420330682,
+       "gain_true": 0.03168268904913369,
+       "gain_same": 0.40920304754806774
+      },
+      "learner_concept|crisp|stepm": {
+       "choice": "0.3|hp0.3",
+       "switched": true,
+       "lcb": null,
+       "gain_pop": 0.4372064819919746,
+       "gain_true": 0.0014840727628459907,
+       "gain_same": 0.4092030335782619
+      }
+     },
+     "n_same_defined": 3251,
+     "per_candidate_violation_same": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification_same": {
+      "concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      }
+     },
+     "per_candidate_violation": {
+      "concept|graded": 0.0,
+      "concept|crisp": 0.0,
+      "learner_concept|graded": 0.0,
+      "learner_concept|crisp": 0.0
+     },
+     "false_certification": {
+      "concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      },
+      "learner_concept|graded": {
+       "non_improving": 15,
+       "certified": 0
+      },
+      "learner_concept|crisp": {
+       "non_improving": 4,
+       "certified": 0
+      }
+     }
+    }
+   ],
+   "best_pop": "0.3|direct",
+   "best_true": "0.0|maxmin"
+  }
+ }
+}

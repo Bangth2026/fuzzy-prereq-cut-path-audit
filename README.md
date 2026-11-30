@@ -6,6 +6,20 @@ Code, derived graphs, result files and reproduction scripts of one manuscript:
 
 This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
 
+## What is in version 10.0.0
+
+New results in `results/v24/`, new scripts `scripts/v24_*.py`, analysis plan `docs/v24_analysis_plan.md` (committed before the analyses; amended before any run to add two logs). No earlier code or result file changes.
+
+| Topic | Script | Output |
+|---|---|---|
+| Learner-and-concept bootstrap (beta recomputed from 200 learner blocks per replicate); StepM (Romano-Wolf) selector; loaders for ASSISTments 2012 and Eedi tasks 1-2 | `scripts/v24_common.py` | |
+| Coverage rerun on the 60 simulated worlds with both bootstraps and seven selectors | `scripts/v24_coverage.py`, `scripts/v24_tables.py` | `results/v24/coverage/`, `results/v24/tables.json` |
+| BCV on twelve graphs (adds ASSISTments 2012 and Eedi); placebo on matched pairs; leave-one-out centring; N restricted to later answers; Junyi beta from unsuggested attempts; agreement intervals | `scripts/v24_selection.py`, `scripts/v24_table3.py` | `results/v24/selection.json`, `results/v24/table3.*` |
+| Prerequisite recommendation with StepM and loss among harmful switches | `scripts/v24_prereq.py` | `results/v24/prereq.json` |
+| Figures 1 to 3 | `scripts/v24_figures.py` | `docs/v10_figure*` |
+
+Raw data added: ASSISTments 2012-13 (`base.ustc.edu.cn/data/ASSISTment/2012-2013-data-with-predictions-4-final.zip`, in `data/raw/assist2012/`) and Eedi (`base.ustc.edu.cn/data/NIPS2020/public_data.zip`, in `data/raw/eedi/`). Parquet caches of the preprocessed logs are written to `data/cache/` (needs `pyarrow`).
+
 ## What is in version 9.0.0
 
 New results in `results/v23/`, new scripts `scripts/v23_*.py`. No earlier code or result file changes.

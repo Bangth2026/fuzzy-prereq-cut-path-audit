@@ -1,0 +1,88 @@
+N1000_i0.0_s0.0_seed0
+N1000_i0.0_s0.0_seed1
+N1000_i0.0_s0.0_seed2
+N1000_i0.0_s0.0_seed3
+N1000_i0.0_s0.2_seed0
+N1000_i0.0_s0.0_seed4
+N1000_i0.0_s0.2_seed1
+N1000_i0.0_s0.2_seed2
+N1000_i0.0_s0.2_seed3
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_common.py:192: RuntimeWarning: invalid value encountered in divide
+  mx = (W @ Rx.T) / sw; my = (W @ ry)[:, None] / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_common.py:193: RuntimeWarning: invalid value encountered in divide
+  exy = (W @ (Rx * ry).T) / sw; exx = (W @ (Rx ** 2).T) / sw; eyy = (W @ ry ** 2)[:, None] / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:158: RuntimeWarning: invalid value encountered in divide
+  sw = w.sum(); mx = (R @ w) / sw; my = (ry @ w) / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:158: RuntimeWarning: invalid value encountered in scalar divide
+  sw = w.sum(); mx = (R @ w) / sw; my = (ry @ w) / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:159: RuntimeWarning: invalid value encountered in divide
+  cov = (R * ry) @ w / sw - mx * my
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:160: RuntimeWarning: invalid value encountered in divide
+  vx = (R ** 2) @ w / sw - mx ** 2; vy = (ry ** 2) @ w / sw - my ** 2
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:160: RuntimeWarning: invalid value encountered in scalar divide
+  vx = (R ** 2) @ w / sw - mx ** 2; vy = (ry ** 2) @ w / sw - my ** 2
+N1000_i0.0_s0.2_seed4
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_common.py:192: RuntimeWarning: invalid value encountered in divide
+  mx = (W @ Rx.T) / sw; my = (W @ ry)[:, None] / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_common.py:193: RuntimeWarning: invalid value encountered in divide
+  exy = (W @ (Rx * ry).T) / sw; exx = (W @ (Rx ** 2).T) / sw; eyy = (W @ ry ** 2)[:, None] / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:158: RuntimeWarning: invalid value encountered in divide
+  sw = w.sum(); mx = (R @ w) / sw; my = (ry @ w) / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:158: RuntimeWarning: invalid value encountered in scalar divide
+  sw = w.sum(); mx = (R @ w) / sw; my = (ry @ w) / sw
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:159: RuntimeWarning: invalid value encountered in divide
+  cov = (R * ry) @ w / sw - mx * my
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:160: RuntimeWarning: invalid value encountered in divide
+  vx = (R ** 2) @ w / sw - mx ** 2; vy = (ry ** 2) @ w / sw - my ** 2
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v24_common.py:160: RuntimeWarning: invalid value encountered in scalar divide
+  vx = (R ** 2) @ w / sw - mx ** 2; vy = (ry ** 2) @ w / sw - my ** 2
+N1000_i0.3_s0.0_seed0
+N1000_i0.3_s0.0_seed1
+N1000_i0.3_s0.0_seed2
+N1000_i0.3_s0.0_seed3
+N1000_i0.3_s0.0_seed4
+N1000_i0.3_s0.2_seed0
+N1000_i0.3_s0.2_seed1
+N1000_i0.3_s0.2_seed2
+N1000_i0.3_s0.2_seed3
+N1000_i0.3_s0.2_seed4
+N3000_i0.0_s0.0_seed0
+N3000_i0.0_s0.0_seed1
+N3000_i0.0_s0.0_seed2
+N3000_i0.0_s0.0_seed3
+N3000_i0.0_s0.0_seed4
+N3000_i0.0_s0.2_seed0
+N3000_i0.0_s0.2_seed1
+N3000_i0.0_s0.2_seed2
+N3000_i0.0_s0.2_seed3
+N3000_i0.0_s0.2_seed4
+N3000_i0.3_s0.0_seed0
+N3000_i0.3_s0.0_seed1
+N3000_i0.3_s0.0_seed2
+N3000_i0.3_s0.0_seed3
+N3000_i0.3_s0.0_seed4
+N3000_i0.3_s0.2_seed0
+N3000_i0.3_s0.2_seed1
+N3000_i0.3_s0.2_seed2
+N3000_i0.3_s0.2_seed3
+N3000_i0.3_s0.2_seed4
+N10000_i0.0_s0.0_seed0
+N10000_i0.0_s0.0_seed1
+N10000_i0.0_s0.0_seed2
+N10000_i0.0_s0.0_seed3
+N10000_i0.0_s0.0_seed4
+N10000_i0.0_s0.2_seed0
+N10000_i0.0_s0.2_seed1
+N10000_i0.0_s0.2_seed2
+N10000_i0.0_s0.2_seed3
+N10000_i0.0_s0.2_seed4
+N10000_i0.3_s0.0_seed0
+N10000_i0.3_s0.0_seed1
+N10000_i0.3_s0.0_seed2
+N10000_i0.3_s0.0_seed3
+N10000_i0.3_s0.0_seed4
+N10000_i0.3_s0.2_seed0
+N10000_i0.3_s0.2_seed1
+N10000_i0.3_s0.2_seed2
+N10000_i0.3_s0.2_seed3
+N10000_i0.3_s0.2_seed4

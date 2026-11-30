@@ -6,3 +6,4 @@ results/*_partial*.json
 data/graphs/ppi5k_edges.csv
 data/graphs/cn15k_edges.csv
 
+data/cache/
