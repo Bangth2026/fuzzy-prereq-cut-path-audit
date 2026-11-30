@@ -38,5 +38,11 @@ paired by replicate index; 95% percentile interval. The n = 5 threshold-level fi
 ## F. Prerequisite recommendation
 StepM added; losses among harmful switches reported as median and interquartile range.
 
+## G. Two more logs (added 30 November 2026, 17:35 +0700, before any v24 script was run)
+ASSISTments 2012-13 (skill level, original problems) and Eedi, NeurIPS 2020 Education Challenge tasks 1-2 (KC = level-3
+subject of a question; order = time answered), both constructions, same preprocessing, split, halves, pair sample and
+minimum group size as the other logs; Sections A, B and D(1)-(3) applied to them. No crowd or expert judgements exist
+for them; they test BCV and certified selection on held-out behaviour only.
+
 ## Deviations
 (none at the time of commit)
