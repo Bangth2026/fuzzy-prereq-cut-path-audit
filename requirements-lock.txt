@@ -7,3 +7,4 @@ pytest==9.1.1
 python-igraph==1.0.0
 scikit-learn==1.9.1
 scipy==1.18.1
+infomap==2.16.1

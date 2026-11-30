@@ -124,3 +124,15 @@ used to design them.
 2. Certified selection: the one-sided bound is the normal bound est - z_{1-alpha/K} sd_boot, with the
    standard deviation taken over the cluster-bootstrap replicates; with K = 40 candidates a percentile at
    alpha/K = 0.00125 is not estimable from 1,000 replicates. Decided before any selection was run.
+3. E1, decided when the first graph (ASSISTments 2009 item co-practice) defined beta on no pair, before any
+   quality value existed: a graph is reported as insufficient for E1 when either half defines beta on fewer
+   than 50 pairs (three item-level graphs: ASSISTments 2009 item co-practice, 2017 item co-practice and
+   transition).
+4. E10: the Wikispeedia construction counts clicks within a game, so the learner filter of the
+   manuscript (at least 15 interactions) does not apply; every game is kept.
+5. Section D, decided after the first run: the first run chose the selection, Algorithm 2 and certified
+   policies on validation MRR under the random tie rule and evaluated them under both rules. A policy has to
+   be chosen under the rule on which it is evaluated, so every policy is now chosen on validation learners
+   under the same tie rule as its test evaluation. Under the random tie rule the two runs agree (the output of the first run is kept as
+   results/v22/nextconcept_firstrun.json); the change affects only the average-rank columns.
+

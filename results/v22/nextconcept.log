@@ -1,0 +1,67 @@
+2009_item 6s u=0.753 {'random_tie': ('hop', 0.141, {'crisp': ('hop', 0.1492, 0.0), 'graded': ('product', 0.1427, 0.0065), 'selection': ('hop', 0.1492, 0.0), 'algorithm2': ('hop', 0.1492, 0.0), 'certified': ('hop', 0.1492, 0.0)}), 'average_rank_tie': ('yager_10', 0.133, {'crisp': ('hop', 0.1029, 0.0405), 'graded': ('product', 0.1423, 0.0011), 'selection': ('yager_5', 0.14, 0.0034), 'algorithm2': ('hp0.05', 0.1422, 0.0012), 'certified': ('yager_5', 0.14, 0.0034)})}
+2009_kc 3s u=0.653 {'random_tie': ('hop', 0.425, {'crisp': ('hop', 0.08, 0.0), 'graded': ('product', 0.0628, 0.0172), 'selection': ('hop', 0.08, 0.0), 'algorithm2': ('hop', 0.08, 0.0), 'certified': ('hop', 0.08, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.424, {'crisp': ('hop', 0.0349, 0.0309), 'graded': ('product', 0.0628, 0.003), 'selection': ('hop_penalised', 0.0658, 0.0), 'algorithm2': ('hp0.5', 0.0658, 0.0), 'certified': ('hop_penalised', 0.0658, 0.0)})}
+2009_kc_transition 1s u=0.985 {'random_tie': ('hop_penalised', 0.408, {'crisp': ('hop', 0.2482, 0.0215), 'graded': ('product', 0.2633, 0.0065), 'selection': ('hop_penalised', 0.2698, 0.0), 'algorithm2': ('hp0.3', 0.2698, 0.0), 'certified': ('hop_penalised', 0.2698, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.407, {'crisp': ('hop', 0.2037, 0.0644), 'graded': ('product', 0.2614, 0.0066), 'selection': ('hop_penalised', 0.268, 0.0), 'algorithm2': ('hp0.3', 0.268, 0.0), 'certified': ('hop_penalised', 0.268, 0.0)})}
+2015_kc 4s u=0.066 {'random_tie': ('hop', 0.357, {'crisp': ('hop', 0.0679, 0.0), 'graded': ('product', 0.0529, 0.015), 'selection': ('hop', 0.0679, 0.0), 'algorithm2': ('hp0.5', 0.0542, 0.0136), 'certified': ('hop', 0.0679, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.357, {'crisp': ('hop', 0.0279, 0.0263), 'graded': ('product', 0.0529, 0.0013), 'selection': ('hop_penalised', 0.0542, 0.0), 'algorithm2': ('hp0.5', 0.0542, 0.0), 'certified': ('hop_penalised', 0.0542, 0.0)})}
+2015_kc_transition 2s u=0.853 {'random_tie': ('hop_penalised', 0.357, {'crisp': ('hop', 0.2378, 0.0233), 'graded': ('product', 0.2581, 0.003), 'selection': ('hop_penalised', 0.2611, 0.0), 'algorithm2': ('hp0.5', 0.2611, 0.0), 'certified': ('hop_penalised', 0.2611, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.357, {'crisp': ('hop', 0.2044, 0.0559), 'graded': ('product', 0.2573, 0.003), 'selection': ('hop_penalised', 0.2603, 0.0), 'algorithm2': ('hp0.5', 0.2603, 0.0), 'certified': ('hop_penalised', 0.2603, 0.0)})}
+2017_item 20s u=0.478 {'random_tie': ('hop', 0.186, {'crisp': ('hop', 0.0751, 0.0), 'graded': ('product', 0.0621, 0.013), 'selection': ('hop', 0.0751, 0.0), 'algorithm2': ('hop', 0.0751, 0.0), 'certified': ('hop', 0.0751, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.183, {'crisp': ('hop', 0.0395, 0.0268), 'graded': ('product', 0.0614, 0.0048), 'selection': ('hop_penalised', 0.0662, 0.0), 'algorithm2': ('hp0.7', 0.0662, 0.0), 'certified': ('hop_penalised', 0.0662, 0.0)})}
+2017_item_transition 1s u=0.952 {'random_tie': ('hop_penalised', 0.44, {'crisp': ('hop', 0.2421, 0.005), 'graded': ('product', 0.214, 0.0331), 'selection': ('hop_penalised', 0.2471, 0.0), 'algorithm2': ('hp0.7', 0.2471, 0.0), 'certified': ('hop', 0.2421, 0.005)}), 'average_rank_tie': ('hop_penalised', 0.437, {'crisp': ('hop', 0.2268, 0.0149), 'graded': ('product', 0.2013, 0.0404), 'selection': ('hop_penalised', 0.2417, 0.0), 'algorithm2': ('hp0.7', 0.2417, 0.0), 'certified': ('hop_penalised', 0.2417, 0.0)})}
+2017_kc 13s u=0.235 {'random_tie': ('hop', 0.261, {'crisp': ('hop', 0.0674, 0.0), 'graded': ('product', 0.0544, 0.013), 'selection': ('hop', 0.0674, 0.0), 'algorithm2': ('hop', 0.0674, 0.0), 'certified': ('hop', 0.0674, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.261, {'crisp': ('hop', 0.0277, 0.0267), 'graded': ('product', 0.0544, 0.0001), 'selection': ('direct_edge', 0.0544, 0.0), 'algorithm2': ('hp0.5', 0.0545, 0.0), 'certified': ('direct_edge', 0.0544, 0.0)})}
+2017_kc_transition 1s u=0.940 {'random_tie': ('hop', 0.269, {'crisp': ('hop', 0.1112, 0.0), 'graded': ('product', 0.1104, 0.0008), 'selection': ('hop', 0.1112, 0.0), 'algorithm2': ('hop', 0.1112, 0.0), 'certified': ('hop', 0.1112, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.269, {'crisp': ('hop', 0.0849, 0.0034), 'graded': ('product', 0.0877, 0.0007), 'selection': ('hop_penalised', 0.0883, 0.0), 'algorithm2': ('hp0.5', 0.0883, 0.0), 'certified': ('hop_penalised', 0.0883, 0.0)})}
+junyi 194s u=0.060 {'random_tie': ('hop', 0.471, {'crisp': ('hop', 0.0155, 0.0), 'graded': ('product', 0.0116, 0.0039), 'selection': ('hop', 0.0155, 0.0), 'algorithm2': ('hp0.7', 0.0129, 0.0026), 'certified': ('hop', 0.0155, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.471, {'crisp': ('hop', 0.0047, 0.0081), 'graded': ('product', 0.0116, 0.0013), 'selection': ('hop_penalised', 0.0129, 0.0), 'algorithm2': ('hp0.7', 0.0129, 0.0), 'certified': ('hop_penalised', 0.0129, 0.0)})}
+junyi_transition 25s u=0.978 {'random_tie': ('hop_penalised', 0.463, {'crisp': ('hop', 0.2849, 0.012), 'graded': ('product', 0.2954, 0.0015), 'selection': ('hop_penalised', 0.2969, 0.0), 'algorithm2': ('hp0.9', 0.2969, 0.0), 'certified': ('hop_penalised', 0.2969, 0.0)}), 'average_rank_tie': ('hop_penalised', 0.463, {'crisp': ('hop', 0.2708, 0.0233), 'graded': ('product', 0.2926, 0.0015), 'selection': ('hop_penalised', 0.2941, 0.0), 'algorithm2': ('hp0.9', 0.2941, 0.0), 'certified': ('hop_penalised', 0.2941, 0.0)})}
+{
+ "random_tie": {
+  "crisp": {
+   "mean_regret": 0.0056197771818252374,
+   "max_regret": 0.02329916856373863,
+   "within_0.001": 7
+  },
+  "graded": {
+   "mean_regret": 0.010318143220232993,
+   "max_regret": 0.03314841556623825,
+   "within_0.001": 1
+  },
+  "selection": {
+   "mean_regret": 0.0,
+   "max_regret": 0.0,
+   "within_0.001": 11
+  },
+  "algorithm2": {
+   "mean_regret": 0.0014751273359510486,
+   "max_regret": 0.01362035955033688,
+   "within_0.001": 9
+  },
+  "certified": {
+   "mean_regret": 0.0004561059326450196,
+   "max_regret": 0.005017165259095215,
+   "within_0.001": 10
+  }
+ },
+ "average_rank_tie": {
+  "crisp": {
+   "mean_regret": 0.029208179006520462,
+   "max_regret": 0.06436956701103722,
+   "within_0.001": 0
+  },
+  "graded": {
+   "mean_regret": 0.005804821374919106,
+   "max_regret": 0.040383514715657105,
+   "within_0.001": 2
+  },
+  "selection": {
+   "mean_regret": 0.00030734051872381826,
+   "max_regret": 0.0033787868795691744,
+   "within_0.001": 10
+  },
+  "algorithm2": {
+   "mean_regret": 0.00010610485397900089,
+   "max_regret": 0.0011671533937690098,
+   "within_0.001": 10
+  },
+  "certified": {
+   "mean_regret": 0.00030734051872381826,
+   "max_regret": 0.0033787868795691744,
+   "within_0.001": 10
+  }
+ }
+}

@@ -1,0 +1,30 @@
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+assist2009_item 0.0 {'order_row': {'V_marg': 0.0, 'V_str': 0.0, 'V_res': 0.0}, 'order_col': {'V_marg': 0.0, 'V_str': 0.0, 'V_res': 0.0}, 'average': {'V_marg': 0.0, 'V_str': 0.0, 'V_res': 0.0}} {'cpm_density': 0.0, 'infomap': -0.001}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+assist2017_item_transition -0.001 {'order_row': {'V_marg': -0.006, 'V_str': 0.006, 'V_res': -0.0}, 'order_col': {'V_marg': -0.006, 'V_str': -0.002, 'V_res': 0.007}, 'average': {'V_marg': -0.006, 'V_str': 0.002, 'V_res': 0.003}} {'cpm_density': 0.001, 'infomap': -0.009}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+junyi_transition 0.109 {'order_row': {'V_marg': 0.007, 'V_str': 0.014, 'V_res': 0.088}, 'order_col': {'V_marg': 0.007, 'V_str': 0.017, 'V_res': 0.084}, 'average': {'V_marg': 0.007, 'V_str': 0.016, 'V_res': 0.086}} {'cpm_density': 0.004, 'infomap': -0.053}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+algebra2005_copractice 0.0 {'order_row': {'V_marg': 0.002, 'V_str': 0.002, 'V_res': -0.003}, 'order_col': {'V_marg': 0.002, 'V_str': 0.001, 'V_res': -0.002}, 'average': {'V_marg': 0.002, 'V_str': 0.001, 'V_res': -0.003}} {'cpm_density': 0.0, 'infomap': -0.095}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+algebra2005_transition -0.001 {'order_row': {'V_marg': -0.008, 'V_str': -0.002, 'V_res': 0.009}, 'order_col': {'V_marg': -0.008, 'V_str': -0.011, 'V_res': 0.017}, 'average': {'V_marg': -0.008, 'V_str': -0.006, 'V_res': 0.013}} {'cpm_density': -0.049, 'infomap': 0.062}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+bridge2006_copractice -0.002 {'order_row': {'V_marg': -0.001, 'V_str': 0.001, 'V_res': -0.001}, 'order_col': {'V_marg': -0.001, 'V_str': -0.009, 'V_res': 0.008}, 'average': {'V_marg': -0.001, 'V_str': -0.004, 'V_res': 0.004}} {'cpm_density': -0.027, 'infomap': -0.008}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+bridge2006_transition -0.085 {'order_row': {'V_marg': -0.026, 'V_str': -0.017, 'V_res': -0.043}, 'order_col': {'V_marg': -0.026, 'V_str': 0.013, 'V_res': -0.072}, 'average': {'V_marg': -0.026, 'V_str': -0.002, 'V_res': -0.057}} {'cpm_density': -0.024, 'infomap': -0.013}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+eedi_transition -0.014 {'order_row': {'V_marg': -0.006, 'V_str': 0.002, 'V_res': -0.01}, 'order_col': {'V_marg': -0.006, 'V_str': -0.009, 'V_res': 0.001}, 'average': {'V_marg': -0.006, 'V_str': -0.003, 'V_res': -0.005}} {'cpm_density': -0.021, 'infomap': 0.0}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+ednet_copractice 0.286 {'order_row': {'V_marg': -0.037, 'V_str': 0.044, 'V_res': 0.28}, 'order_col': {'V_marg': -0.037, 'V_str': 0.057, 'V_res': 0.266}, 'average': {'V_marg': -0.037, 'V_str': 0.051, 'V_res': 0.273}} {'cpm_density': -0.017, 'infomap': 0.0}
+/home/claude/fuzzy-prereq-cut-path-audit/scripts/v22_partition.py:63: LegacySurfaceWarning: Infomap.get_modules is deprecated and leaves in 3.0; read result.modules() off the Result returned by im.run() instead.
+  for node, mod in im.get_modules().items():
+ednet_transition -0.079 {'order_row': {'V_marg': -0.037, 'V_str': -0.014, 'V_res': -0.028}, 'order_col': {'V_marg': -0.037, 'V_str': -0.046, 'V_res': 0.004}, 'average': {'V_marg': -0.037, 'V_str': -0.03, 'V_res': -0.012}} {'cpm_density': -0.056, 'infomap': -0.007}

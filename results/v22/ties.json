@@ -1,0 +1,17 @@
+{
+ "0.2|hop": {
+  "targets_with_tie_in_top3": 261,
+  "targets": 351,
+  "share": 0.7435897435897436
+ },
+ "0.0|product": {
+  "targets_with_tie_in_top3": 3,
+  "targets": 351,
+  "share": 0.008547008547008548
+ },
+ "0.0|hp0.3": {
+  "targets_with_tie_in_top3": 3,
+  "targets": 351,
+  "share": 0.008547008547008548
+ }
+}

@@ -1,10 +1,30 @@
-# Keep the grades or cut them?
+# Choosing how to store a prerequisite graph built from learner logs
 
 Code, derived graphs, result files and reproduction scripts of one manuscript:
 
-> Hai Bang Truong. *Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs.* Submitted to **Information Processing & Management** (Elsevier).
+> Hai Bang Truong. *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand: behavioural cross-validation, certified selection and a unit-robust cut audit.* Revised version of an Information Processing & Management (Elsevier) submission first titled *Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs* (release 7.0.0).
 
-An earlier version of the same work, *Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs*, is the version that releases 6.0.0 to 6.1.0 accompany; those releases keep their result files unchanged. This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 6.1.0: 10.5281/zenodo.24519469) hold only this manuscript. Its contributions are a unit-robust audit of thresholding (where to cut a log-built prerequisite graph), two results on path composition (max-min, product and hop-penalised scores against hop count), and the value-of-grades decomposition they rest on, assembled into a pre-deployment audit (Algorithm 2, `fuzzykg/audit.py`, `scripts/fkg_audit.py`). `docs/paper_map_ipm.md` maps every table and figure of the IPM manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions) hold only this manuscript. Release 8.0.0 adds two selection procedures, behavioural cross-validation (label-free choice of the pruning threshold and path score from held-out learners) and certified selection with abstention, evaluated under an analysis plan committed before the analyses (`docs/v22_preregistration.md`). `docs/paper_map_ipm_v2.md` maps every table and figure of the revised manuscript to its script and result file.
+
+## What is in version 8.0.0
+
+The analyses of the first revision of the IPM manuscript; new results in `results/v22/`, new scripts `scripts/v22_*.py`. No earlier code or result file changes. New dependency: `infomap` (Section 5.5 of the manuscript).
+
+| Topic | Script | Output |
+|---|---|---|
+| Analysis plan, fixed before the analyses; five dated deviations | | `docs/v22_preregistration.md` |
+| Behavioural cross-validation on the eleven graphs with raw logs; crowd check on Junyi | `scripts/v22_bcv.py` | `results/v22/bcv.json` |
+| Certified selection on Junyi prerequisite recommendation (40 candidates, 200 halvings); ties in the top three | `scripts/v22_prereq_csa.py`, `scripts/v22_ties.py` | `results/v22/prereq_csa.json`, `results/v22/ties.json` |
+| Next-concept recommendation: absolute MRR, bigram, paired intervals, two tie rules, certified selection | `scripts/v22_nextconcept.py` | `results/v22/nextconcept.json` |
+| Cut audit against never-cut and lower-quartile rules; disparity and noise-corrected backbones at matched density; kappa curves; search accuracy | `scripts/v22_cuts.py` | `results/v22/cuts.json` |
+| Partition value with global, row and column nulls (50 draws) under modularity, CPM and Infomap; EdNet question bundles | `scripts/v22_partition.py` | `results/v22/partition.json` |
+| Edge and path decomposition with three nulls (200 draws), both orders, Monte Carlo errors | `scripts/v22_decomp_paths.py` | `results/v22/decomp_paths.json` |
+| Junyi transition graph without platform-suggested attempts: threshold sweep and recommendation | `scripts/v22_unsuggested.py` | `results/v22/unsuggested.json` |
+| Reliability of the Junyi crowd scores (ICC, split-half) | `scripts/v22_irr.py` | `results/v22/irr.json` |
+| Wikispeedia: a navigation log with external tasks (remaining clicks, difficulty ratings, next click, categories) | `scripts/v22_wikispeedia.py` | `results/v22/wikispeedia.json` |
+| Figures 1 and 3 of the revised manuscript | `scripts/v22_figures.py` | `docs/v8_figure1.*`, `docs/v8_figure4.*` |
+
+Raw data for release 8.0.0: Junyi (PSLC DataShop 1198 or the EduData mirror `base.ustc.edu.cn/data/JunyiAcademy_Math_Practicing_Log/junyi.rar`), ASSISTments 2009, 2015 and 2017 and EdNet-Contents (EduData mirror), Wikispeedia (`snap.stanford.edu/data/wikispeedia/wikispeedia_paths-and-graph.tar.gz`, placed in `data/raw/wikispeedia/`).
 
 ## Scope and relation to ASOC-D-26-17250
 

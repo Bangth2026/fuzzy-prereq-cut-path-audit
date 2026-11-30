@@ -54,7 +54,7 @@ from .tnorms import (
     widest_path,
 )
 
-__version__ = "7.0.0"
+__version__ = "8.0.0"
 __all__ = [
     "FuzzyGraph",
     "fuzzy_modularity",

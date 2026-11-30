@@ -1,0 +1,6 @@
+junyi_transition_tau0.2 edge 0.001 {'global': 0.362, 'row': 0.363, 'col': 0.363} {'global': 0.0001, 'row': 0.0001, 'col': 0.0001}
+junyi_transition_tau0.2 path 0.001 {'global': 0.42, 'row': 0.42, 'col': 0.422} {'global': 0.0002, 'row': 0.0001, 'col': 0.0001}
+junyi_transition_tau0 edge 0.057 {'global': 0.386, 'row': 0.387, 'col': 0.407} {'global': 0.0004, 'row': 0.0003, 'col': 0.0004}
+junyi_transition_tau0 path 0.147 {'global': 0.251, 'row': 0.349, 'col': 0.401} {'global': 0.0011, 'row': 0.001, 'col': 0.0011}
+junyi_copractice edge 0.05 {'global': 0.096, 'row': 0.069, 'col': 0.071} {'global': 0.0014, 'row': 0.0014, 'col': 0.0013}
+junyi_copractice path 0.035 {'global': 0.056, 'row': 0.017, 'col': 0.041} {'global': 0.0016, 'row': 0.0016, 'col': 0.0014}
