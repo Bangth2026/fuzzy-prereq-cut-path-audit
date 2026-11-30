@@ -4,7 +4,7 @@ Code, derived graphs, result files and reproduction scripts of one manuscript:
 
 > Hai Bang Truong. *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand: behavioural cross-validation, certified selection and a unit-robust cut audit.* Revised version of an Information Processing & Management (Elsevier) submission first titled *Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs* (release 7.0.0).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions) hold only this manuscript. Release 8.0.0 adds two selection procedures, behavioural cross-validation (label-free choice of the pruning threshold and path score from held-out learners) and certified selection with abstention, evaluated under an analysis plan committed before the analyses (`docs/v22_preregistration.md`). `docs/paper_map_ipm_v2.md` maps every table and figure of the revised manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 8.0.0: 10.5281/zenodo.24677396) hold only this manuscript. Release 8.0.0 adds two selection procedures, behavioural cross-validation (label-free choice of the pruning threshold and path score from held-out learners) and certified selection with abstention, evaluated under an analysis plan committed before the analyses (`docs/v22_preregistration.md`). `docs/paper_map_ipm_v2.md` maps every table and figure of the revised manuscript to its script and result file.
 
 ## What is in version 8.0.0
 
