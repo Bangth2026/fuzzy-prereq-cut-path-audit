@@ -1,8 +1,8 @@
 {
-  "title": "Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs (code, results and run files)",
-  "version": "6.1.0",
+  "title": "Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs (code, results and run files)",
+  "version": "7.0.0",
   "upload_type": "software",
-  "description": "Code, derived graphs, result files and reproduction scripts of the Knowledge-Based Systems manuscript 'Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs' (H.B. Truong). This record holds only that manuscript; release 6.0.0 separated it from the shared repository fuzzy-kg-modularity, with no change to any code or result of release 5.4.1. A related manuscript by the same author (Applied Soft Computing, ASOC-D-26-17250, under review; archive 10.5281/zenodo.23074830) uses the same Junyi log, crowd-annotated pairs and adjacent transitions; this archive contains none of its code or data and does not compare graded with majority-vote weights. Release 6.1.0 adds the analyses of the fifteenth review (results/v20). See README.",
+  "description": "Code, derived graphs, result files and reproduction scripts of the manuscript 'Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs' (H.B. Truong), submitted to Information Processing & Management. Earlier releases (6.0.0 to 6.1.0) accompanied an earlier version of the same work under the title 'Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs'. Release 7.0.0 adds results/v21: topology nulls with 999 draws on the 23 educational graphs (double-edge swaps and the stub-matching configuration model), hybrid weakest-link/average path scores, an ablation of both graph constructions on the Junyi crowd criterion, and redrawn figures; no earlier code or result changes. A related manuscript by the same author (Applied Soft Computing, ASOC-D-26-17250, under review; archive 10.5281/zenodo.23074830) uses the same Junyi log, crowd-annotated pairs and adjacent transitions; this archive contains none of its code or data and does not compare graded with majority-vote weights. See README.",
   "creators": [
     {
       "name": "Truong, Hai Bang",
@@ -12,17 +12,18 @@
   ],
   "license": "MIT",
   "keywords": [
+    "learning analytics",
+    "prerequisite graphs",
+    "learning path recommendation",
+    "educational data mining",
     "fuzzy knowledge graphs",
-    "prerequisite relations",
     "thresholding",
     "triangular norms",
-    "path composition",
-    "null models",
-    "community detection"
+    "null models"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v6.1.0",
+      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v7.0.0",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"

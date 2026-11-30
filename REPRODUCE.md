@@ -47,3 +47,15 @@ Run times are wall-clock on one or two cores of a 2-core cloud machine; "-" wher
 
 Every new number of release 6.1.0 is in `results/v20/` (`kbs.json`, `nextconcept.json`, `partition_triples.json`); every new number of release 5.4.0 is collected in `results/v19/` (`misc.json`, `interior.json`,
 `kbs.json`, `robust.json`); those of 5.3.0 in `results/v18/summary.json`.
+
+## Release 7.0.0 (IPM manuscript)
+
+`docs/paper_map_ipm.md` maps every table and figure of the IPM manuscript to the rows above (earlier numbering) and to the scripts below. The Junyi annotations and problem log must be in `data/raw/junyi/junyi/` for the second and third rows.
+
+| Manuscript item | Script | Result file | Time |
+|---|---|---|---|
+| Section 5.4, Table S14b (topology nulls, 999 draws; 299 on Junyi co-practice) | `scripts/v21_nulls.py` (`--null swap` / `--null stub`, graph names as arguments to split runs) | `results/v21/nulls/*.json` | about 3 h on 2 cores |
+| Section 5.3, Table 5, Table S14c (hybrid path scores) | `scripts/v21_hybrid.py` | `results/v21/hybrid.json` | 20 min |
+| Section 5.3, Table 6, Fig. 5, Tables S14d-e (construction ablation) | `scripts/v21_ablation.py` | `results/v21/ablation.json` | 15 min |
+| Figures 1 to 5 | `scripts/v21_figures.py` | `docs/v7_figure*` | 1 min |
+| Supplementary Section S14 | `scripts/v21_supp.py results/v21/S14.md` | `results/v21/S14.md` | seconds |

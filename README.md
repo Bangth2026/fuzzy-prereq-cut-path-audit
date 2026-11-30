@@ -1,10 +1,10 @@
-# Where to threshold and how to compose
+# Keep the grades or cut them?
 
 Code, derived graphs, result files and reproduction scripts of one manuscript:
 
-> Hai Bang Truong. *Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs.* Submitted to **Knowledge-Based Systems**.
+> Hai Bang Truong. *Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs.* Submitted to **Information Processing & Management** (Elsevier).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167; release 6.1.0: 10.5281/zenodo.24519469) hold only this manuscript. The manuscript's contributions are a unit-robust audit of thresholding (where to cut a log-derived fuzzy prerequisite graph) and an analysis of t-norm path composition (max-min, product and hop-penalised scores against hop count); both rest on a value-of-grades decomposition used as the measure (Algorithm 2, `fuzzykg/audit.py`, `scripts/fkg_audit.py`).
+An earlier version of the same work, *Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs*, is the version that releases 6.0.0 to 6.1.0 accompany; those releases keep their result files unchanged. This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 6.1.0: 10.5281/zenodo.24519469) hold only this manuscript. Its contributions are a unit-robust audit of thresholding (where to cut a log-built prerequisite graph), two results on path composition (max-min, product and hop-penalised scores against hop count), and the value-of-grades decomposition they rest on, assembled into a pre-deployment audit (Algorithm 2, `fuzzykg/audit.py`, `scripts/fkg_audit.py`). `docs/paper_map_ipm.md` maps every table and figure of the IPM manuscript to its script and result file.
 
 ## Scope and relation to ASOC-D-26-17250
 
@@ -24,6 +24,20 @@ The manuscript cites ASOC-D-26-17250 as the source of the adjacent-transition de
 ## Provenance
 
 The code was developed, up to release 5.4.1, in https://github.com/Bangth2026/fuzzy-kg-modularity, which also hosted the code of an unrelated knowledge-tracing study (its `kt/` directory, now in its own repository). Release 6.0.0 is the first release of this repository: it copies the files of this manuscript from fuzzy-kg-modularity 5.4.1 (commit ba37733) without `kt/` and changes no code or result. Earlier versions of this manuscript's code were archived under Zenodo concept 10.5281/zenodo.23689762; this repository starts a separate record. The release notes below keep their original version numbers.
+
+## What is in version 7.0.0
+
+The analyses and figures of the IPM manuscript; new results in `results/v21/`, mapped to the manuscript in `docs/paper_map_ipm.md`. No earlier code or result file changes, and every earlier number of the manuscript is reproduced by the scripts listed in `REPRODUCE.md`.
+
+| Topic | Script | Output | Time |
+|---|---|---|---|
+| Topology nulls of the partition on the 23 educational graphs: directed double-edge swaps (simple-graph configuration model) and the stub-matching configuration model, memberships permuted, best Q_F of seeds 0-2, 999 draws (299 on Junyi co-practice), empirical p and Benjamini-Hochberg q (Section 5.4, Table S14b) | `scripts/v21_nulls.py` | `results/v21/nulls/*.json` | about 3 h on 2 cores |
+| Hybrid weakest-link/average path scores on the Junyi crowd criterion: beta * min + (1 - beta) * OWA along the best product path, and beta * max-min + (1 - beta) * product; beta cross-fitted on 200 halvings (Section 5.3, Table 5, Table S14c; needs the Junyi annotations in `data/raw`) | `scripts/v21_hybrid.py` | `results/v21/hybrid.json` | 20 min |
+| Ablation of the transition construction (minimum support 5/10/20/50 x membership min, asym, pref, product, mean x tau_E 0 to 0.3, rebuilt from the Junyi log) and of the co-practice aggregation (from `data/graphs/junyi_copractice_signals.csv`) on the Junyi crowd criterion and prerequisite recommendation (Section 5.3, Table 6, Fig. 5, Tables S14d-e; needs the Junyi log) | `scripts/v21_ablation.py` | `results/v21/ablation.json` | 15 min |
+| Figures 1 to 5 of the IPM manuscript (Liberation Sans, TrueType fonts embedded; Fig. 1 redrawn, Fig. 5 new; Figs. 2 to 4 unchanged in content) | `scripts/v21_figures.py` | `docs/v7_figure*.{pdf,png}` | 1 min |
+| Section S14 of the Supplementary Material | `scripts/v21_supp.py` | `results/v21/S14.md` | seconds |
+
+The default transition graph rebuilt by `scripts/v21_ablation.py` (support 20, min, tau_E = 0.2) has the 1,078 edges of `data/graphs/junyi_transition_edges.csv` and reproduces rho = 0.425 (hop) and 0.426 (product) and nDCG@3 = 0.879; `scripts/v21_hybrid.py` reproduces the product, hop and max-min correlations of the manuscript's Tables 3 and 4.
 
 ## What is in version 6.1.0
 

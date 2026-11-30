@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
-title: "fuzzy-prereq-cut-path-audit: unit-robust cut audit and t-norm path analysis for log-derived fuzzy prerequisite graphs (code, results and run files)"
-version: 6.1.0
+title: "fuzzy-prereq-cut-path-audit: a pre-deployment audit of thresholding and path scoring for prerequisite graphs built from learner logs (code, results and run files)"
+version: 7.0.0
 doi: 10.5281/zenodo.24493167
-date-released: 2026-11-24
+date-released: 2026-11-30
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit
 license: MIT
 authors:
@@ -14,8 +14,8 @@ authors:
     email: truonghaibang@siu.edu.vn
 preferred-citation:
   type: article
-  title: "Where to threshold and how to compose: a unit-robust cut audit and a t-norm path analysis for log-derived fuzzy prerequisite graphs"
-  journal: Knowledge-Based Systems
+  title: "Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs"
+  journal: Information Processing & Management
   year: 2026
   notes: submitted
   authors:
