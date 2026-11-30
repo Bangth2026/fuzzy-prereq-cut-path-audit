@@ -1,8 +1,8 @@
 {
-  "title": "Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand: behavioural cross-validation, certified selection and a unit-robust cut audit (code, results and run files)",
-  "version": "8.0.0",
+  "title": "Selecting how to store a log-built prerequisite graph without expert labels (code, results and run files)",
+  "version": "9.0.0",
   "upload_type": "software",
-  "description": "Code, derived graphs, result files and reproduction scripts of the manuscript 'Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand: behavioural cross-validation, certified selection and a unit-robust cut audit' (H.B. Truong), the revised version of an Information Processing & Management submission first titled 'Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs' (release 7.0.0). Release 8.0.0 adds results/v22 and scripts/v22_*: behavioural cross-validation (label-free choice of pruning threshold and path score from held-out learners), certified selection with abstention, next-concept recommendation with a bigram reference and two tie rules, the cut audit against simple rules and backbone filters, three-null decompositions, CPM and Infomap groupings, an EdNet bundle check, the Junyi graph without suggested attempts, crowd-score reliability and a Wikispeedia study; the analysis plan committed before these analyses is docs/v22_preregistration.md. No earlier code or result changes. A related manuscript by the same author (Applied Soft Computing, ASOC-D-26-17250, under review; archive 10.5281/zenodo.23074830) uses the same Junyi log, crowd-annotated pairs and adjacent transitions; this archive contains none of its code or data and does not compare graded with majority-vote weights. See README.",
+  "description": "Code, derived graphs, result files and reproduction scripts of the manuscript 'Selecting how to store a log-built prerequisite graph without expert labels' (H.B. Truong), the second revised version of an Information Processing & Management submission. Release 9.0.0 adds results/v23 and scripts/v23_*: a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched behavioural scores, crowd-score intervals, a co-practice weight sensitivity and a MOOCCubeX feasibility check; the analysis plan committed before these analyses is docs/v23_analysis_plan.md. No earlier code or result changes. A related manuscript by the same author (Applied Soft Computing, ASOC-D-26-17250, under review; archive 10.5281/zenodo.23074830) uses the same Junyi log and crowd-annotated pairs; this archive contains none of its code or data. See README.",
   "creators": [
     {
       "name": "Truong, Hai Bang",
@@ -12,21 +12,24 @@
   ],
   "license": "MIT",
   "keywords": [
-    "learning analytics",
-    "prerequisite graphs",
-    "learning path recommendation",
+    "Holm procedure",
+    "abstention",
+    "cross-validation",
     "educational data mining",
     "fuzzy knowledge graphs",
-    "thresholding",
-    "triangular norms",
-    "null models",
-    "cross-validation",
+    "learning analytics",
+    "learning path recommendation",
     "model selection",
-    "abstention"
+    "multiple testing",
+    "null models",
+    "prerequisite graphs",
+    "selective inference",
+    "thresholding",
+    "triangular norms"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v8.0.0",
+      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v9.0.0",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"

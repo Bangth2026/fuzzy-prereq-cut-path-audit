@@ -1,0 +1,16 @@
+{
+ "labelled_pairs": 823304,
+ "labelled_positive": 1486,
+ "labelled_concepts": 1264,
+ "problems_linked": 584,
+ "records": 1812,
+ "learners": 449,
+ "concepts_with_records": 48,
+ "median_learners_per_concept": 2.0,
+ "pairs_both_answered": 2162,
+ "positive_pairs_both_answered": 12,
+ "max_P": 95,
+ "max_N": 190,
+ "pairs_P_N_ge_30": 3,
+ "pairs_P_N_ge_5": 37
+}

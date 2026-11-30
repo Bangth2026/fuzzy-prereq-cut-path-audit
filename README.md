@@ -1,12 +1,31 @@
-# Choosing how to store a prerequisite graph built from learner logs
+# Selecting how to store a log-built prerequisite graph without expert labels
 
 Code, derived graphs, result files and reproduction scripts of one manuscript:
 
-> Hai Bang Truong. *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand: behavioural cross-validation, certified selection and a unit-robust cut audit.* Revised version of an Information Processing & Management (Elsevier) submission first titled *Keep the grades or cut them? Auditing thresholding and path composition in graded prerequisite graphs built from learner logs* (release 7.0.0).
+> Hai Bang Truong. *Selecting how to store a log-built prerequisite graph without expert labels.* Second revised version of an Information Processing & Management (Elsevier) submission (earlier titles: *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand*, release 8.0.0; *Keep the grades or cut them?*, release 7.0.0).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 8.0.0: 10.5281/zenodo.24677396) hold only this manuscript. Release 8.0.0 adds two selection procedures, behavioural cross-validation (label-free choice of the pruning threshold and path score from held-out learners) and certified selection with abstention, evaluated under an analysis plan committed before the analyses (`docs/v22_preregistration.md`). `docs/paper_map_ipm_v2.md` maps every table and figure of the revised manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
 
-## What is in version 8.0.0
+## What is in version 9.0.0
+
+New results in `results/v23/`, new scripts `scripts/v23_*.py`. No earlier code or result file changes.
+
+| Topic | Script | Output |
+|---|---|---|
+| Analysis plan of release 9.0.0 and its deviation | | `docs/v23_analysis_plan.md` |
+| Six selectors (argmax, certified Bonferroni, certified step-down, one-SE rule, sign test with Holm, stability) | `scripts/v23_common.py` | |
+| Coverage study: 60 simulated worlds x 2 constructions, 1,000 to 10,000 learners, population beta from 20,000 fresh learners, true prerequisite score | `scripts/v23_coverage.py`, `scripts/v23_coverage_summary.py` | `results/v23/coverage/`, `results/v23/coverage_summary.json` (first run without the same-pairs estimand: `results/v23/coverage_v0/`) |
+| BCV with all selectors on eight graphs; reach-only candidates; reversed-pair and topic placebos; matched beta; Junyi agreement within thresholds and on pairs reached everywhere | `scripts/v23_selection.py` | `results/v23/selection.json` |
+| All selectors on Junyi prerequisite recommendation, harm at 0.001 and 1 SE | `scripts/v23_prereq.py` | `results/v23/prereq.json` |
+| Crowd-score differences with cluster-bootstrap intervals | `scripts/v23_crowd_diff.py` | `results/v23/crowd_diff.json` |
+| Sensitivity of the Junyi co-practice graph to the OWA weights | `scripts/v23_copractice_sens.py` | `results/v23/copractice_sens.json` |
+| MOOCCubeX: can the behavioural score be computed? | `scripts/v23_mooccubex.py` | `results/v23/mooccubex.json` |
+| Pooled tables; Figures 1 to 3 | `scripts/v23_tables.py`, `scripts/v23_figures.py` | `results/v23/tables.json`, `docs/v9_figure*` |
+
+MOOCCubeX raw files (THU-KEG release): `prerequisites/cs.json`, `prerequisites/math.json`, `relations/concept-problem.txt`; the 22 GB `relations/user-problem.json` is streamed and filtered to the problems linked to a labelled concept (see the docstring of `scripts/v23_mooccubex.py`).
+
+## Version 8.0.0
+
 
 The analyses of the first revision of the IPM manuscript; new results in `results/v22/`, new scripts `scripts/v22_*.py`. No earlier code or result file changes. New dependency: `infomap` (Section 5.5 of the manuscript).
 

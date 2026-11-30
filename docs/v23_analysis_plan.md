@@ -66,3 +66,5 @@ negative result and not pursued.
 ## Deviations
 
 (none at the time of commit)
+
+1. Section B, decided after 24 of the 60 worlds had been simulated and before any summary of them was computed (30 November 2026): population quality on all pairs of the graph is not the estimand of the selection-sample bootstrap, so quality on the pairs of the selection sample (beta of the 20,000-learner cohort on the same pairs) was added and the 60 worlds were simulated again with both estimands. The first-run files are kept in results/v23/coverage_v0.
