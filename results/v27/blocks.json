@@ -1,0 +1,114 @@
+{
+ "2017_transition": [
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.06754651432933828,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 230,
+    "sd_gain_median": 0.06793450251204347,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  },
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.05207990740408302,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 263,
+    "sd_gain_median": 0.05395949256030151,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  }
+ ],
+ "2017_copractice": [
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.00016788025337118707,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.0|product"
+    }
+   },
+   "per_learner": {
+    "G": 230,
+    "sd_gain_median": 0.00015959854836810534,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.0|product"
+    }
+   },
+   "same_choices": true
+  },
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.0015210449543660517,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.3|hp0.1"
+    }
+   },
+   "per_learner": {
+    "G": 263,
+    "sd_gain_median": 0.0014424800015214049,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.3|hp0.1"
+    }
+   },
+   "same_choices": true
+  }
+ ]
+}

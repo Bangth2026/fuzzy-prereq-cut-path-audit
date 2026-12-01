@@ -4,7 +4,14 @@ Code, derived graphs, result files and reproduction scripts of one manuscript:
 
 > Hai Bang Truong. *Selecting how to store a log-built prerequisite graph without expert labels.* Second revised version of an Information Processing & Management (Elsevier) submission (earlier titles: *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand*, release 8.0.0; *Keep the grades or cut them?*, release 7.0.0).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112; release 12.0.0: 10.5281/zenodo.24704430) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112; release 12.0.0: 10.5281/zenodo.24704430; release 13.0.0: see below) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
+
+## What is in version 13.0.0
+
+Release 13.0.0 accompanies the sixth revision. All new analyses follow `docs/v27_analysis_plan.md` (commit 055c77e); no earlier code or result file changes.
+
+- `scripts/v27_movielens.py` → `results/v27/movielens.json`: 200 draws of 50 users per fold from the MovieLens-1M selection half, user bootstrap with B = 1,000, every selector against the graded and the crisp default, judged by within-target nDCG@10 and Kendall's tau-b; a graph in which the order inside each same-second rating burst is randomised (seeds 0 and 1).
+- `scripts/v27_blocks.py` → `results/v27/blocks.json`: 200 hash blocks against one block per learner on the two ASSISTments 2017 KC graphs.
 
 ## What is in version 12.0.0
 
