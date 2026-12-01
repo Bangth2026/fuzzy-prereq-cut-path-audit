@@ -1,0 +1,62 @@
+{
+ "1000|concept": {
+  "selections": 152,
+  "mean": 0.009539473684210525,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.26025000000000204,
+  "max": 0.525,
+  "share_with_any": 0.046052631578947366,
+  "share_over_0.1": 0.039473684210526314
+ },
+ "1000|learner_concept": {
+  "selections": 152,
+  "mean": 0.001644736842105263,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.012250000000000228,
+  "max": 0.225,
+  "share_with_any": 0.013157894736842105,
+  "share_over_0.1": 0.006578947368421052
+ },
+ "3000|concept": {
+  "selections": 160,
+  "mean": 0.004843749999999999,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.13524999999999993,
+  "max": 0.175,
+  "share_with_any": 0.05,
+  "share_over_0.1": 0.025
+ },
+ "3000|learner_concept": {
+  "selections": 160,
+  "mean": 0.0010937499999999999,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.030749999999999743,
+  "max": 0.1,
+  "share_with_any": 0.0125,
+  "share_over_0.1": 0.0
+ },
+ "10000|concept": {
+  "selections": 160,
+  "mean": 0.0,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.0,
+  "max": 0.0,
+  "share_with_any": 0.0,
+  "share_over_0.1": 0.0
+ },
+ "10000|learner_concept": {
+  "selections": 160,
+  "mean": 0.0,
+  "median": 0.0,
+  "p90": 0.0,
+  "p99": 0.0,
+  "max": 0.0,
+  "share_with_any": 0.0,
+  "share_over_0.1": 0.0
+ }
+}

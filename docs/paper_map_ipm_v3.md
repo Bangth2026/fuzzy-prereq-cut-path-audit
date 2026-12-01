@@ -30,3 +30,14 @@
 |---|---|---|
 | Table 7, Table S15 | scripts/v25_movielens.py | results/v25/movielens.json |
 | Fig. 1 | scripts/v25_figures.py | docs/v11_figure1.* |
+
+## Release 12.0.0 (fifth revision)
+
+| Manuscript item | Script | Result file |
+|---|---|---|
+| Table 7, Section 5.5, Tables S15-S16 | scripts/v26_movielens.py | results/v26/movielens.json |
+| Section 5.2 (pairs met in both orders), Table S5b; E2 ordering (Section 4.4) | scripts/v26_junyi.py | results/v26/junyi.json |
+| Section 5.1 (violations per selection), Table S4b | scripts/v26_violation.py | results/v26/violation.json |
+| Section 3.5 (number of blocks), Table S4c | scripts/v26_blocks.py | results/v26/blocks.json |
+| Table 2 switch counts; Table 3 footnote | scripts/v24_tables.py, v24_table3.py | results/v24/tables.json, table3.json |
+| Figs. 1-3 | scripts/v26_figures.py | docs/v12_figure* |

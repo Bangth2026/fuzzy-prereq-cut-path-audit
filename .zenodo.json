@@ -1,8 +1,8 @@
 {
   "title": "Selecting how to store a log-built prerequisite graph without expert labels (code, results and run files)",
-  "version": "11.0.0",
+  "version": "12.0.0",
   "upload_type": "software",
-  "description": "Code, derived graphs, result files and reproduction scripts of the manuscript 'Selecting how to store a log-built prerequisite graph without expert labels' (H.B. Truong), an Information Processing & Management submission. Release 11.0.0 adds an information-retrieval test on MovieLens-1M (selection on held-out interactions judged by explicit ratings; results/v25, docs/v25_analysis_plan.md). Release 10.0.0 added results/v24 and scripts/v24_*: a bootstrap that resamples learners and concepts, a Romano-Wolf StepM selector, a coverage rerun on 120 simulated graphs, behavioural cross-validation on ASSISTments 2012 and Eedi, placebo checks on matched pairs, three variants of the behavioural score and agreement intervals; the analysis plan is docs/v24_analysis_plan.md. No earlier code or result changes. Related manuscripts by the same author use the same Junyi data (Applied Soft Computing ASOC-D-26-17250, archive 10.5281/zenodo.23074830; an unpublished audit of thresholding and t-norm path inference). See README.",
+  "description": "Code, derived graphs, result files and reproduction scripts of the manuscript 'Selecting how to store a behaviour-built graph without labels: certified selection for prerequisite and item graphs' (H.B. Truong), an Information Processing & Management submission. Release 12.0.0 adds results/v26 and scripts/v26_*: MovieLens-1M with rating-only judgements, ranking against all unrated movies, small selection samples and a graph without same-second ratings; Junyi pairs met in both orders; violation shares per selection; one block per learner; plan docs/v26_analysis_plan.md. Release 11.0.0 added an information-retrieval test on MovieLens-1M (selection on held-out interactions judged by explicit ratings; results/v25, docs/v25_analysis_plan.md). Release 10.0.0 added results/v24 and scripts/v24_*: a bootstrap that resamples learners and concepts, a Romano-Wolf StepM selector, a coverage rerun on 120 simulated graphs, behavioural cross-validation on ASSISTments 2012 and Eedi, placebo checks on matched pairs, three variants of the behavioural score and agreement intervals; the analysis plan is docs/v24_analysis_plan.md. No earlier code or result changes. Related manuscripts by the same author use the same Junyi data (Applied Soft Computing ASOC-D-26-17250, archive 10.5281/zenodo.23074830; an unpublished audit of thresholding and t-norm path inference). See README.",
   "creators": [
     {
       "name": "Truong, Hai Bang",
@@ -29,7 +29,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v11.0.0",
+      "identifier": "https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit/tree/v12.0.0",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"

@@ -4,7 +4,17 @@ Code, derived graphs, result files and reproduction scripts of one manuscript:
 
 > Hai Bang Truong. *Selecting how to store a log-built prerequisite graph without expert labels.* Second revised version of an Information Processing & Management (Elsevier) submission (earlier titles: *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand*, release 8.0.0; *Keep the grades or cut them?*, release 7.0.0).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112; release 12.0.0: see below) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
+
+## What is in version 12.0.0
+
+Release 12.0.0 accompanies the fifth revision of the manuscript, now titled "Selecting how to store a behaviour-built graph without labels: certified selection for prerequisite and item graphs". All new analyses follow `docs/v26_analysis_plan.md` (commit 559da7d, with one deviation recorded in commit 5194d1d before its analysis ran); no earlier code or result file changes.
+
+- `scripts/v26_movielens.py` → `results/v26/movielens.json`: MovieLens-1M proxy as AUC against every unrated graph movie; rating-only judgements (nDCG@10 within the rated targets, Kendall's tau-b within the targets, full-ranking nDCG@10 with ratings 1–2 non-relevant); 200 small selection samples of 50 users per fold; a graph built without ratings entered in the same second as the previous one.
+- `scripts/v26_junyi.py` → `results/v26/junyi.json`: Junyi transition quality on pairs met in both orders and in one order only; BCV restricted to pairs met in both orders; ordering of candidates for prerequisite recommendation on the all-learner and training-learner graphs.
+- `scripts/v26_violation.py` → `results/v26/violation.json`: distribution over selections of the share of violated bounds in the coverage study.
+- `scripts/v26_blocks.py` → `results/v26/blocks.json`: 200 hash blocks against one block per learner.
+- `scripts/v26_figures.py` → `docs/v12_figure{1,2,3}`: figures of the manuscript (Fig. 1 generalised to item graphs).
 
 ## What is in version 11.0.0
 

@@ -1,0 +1,170 @@
+{
+ "2009_transition": [
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.08302997239574426,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 382,
+    "sd_gain_median": 0.08363169548836955,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  },
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.08642309059366414,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 386,
+    "sd_gain_median": 0.08648593978915305,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  }
+ ],
+ "2009_copractice": [
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.03165163190753298,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 382,
+    "sd_gain_median": 0.031349561020491364,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  },
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.024801426280152118,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 386,
+    "sd_gain_median": 0.02319496946064288,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  }
+ ],
+ "2015_transition": [
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.04200431656406402,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 1829,
+    "sd_gain_median": 0.04144947071944392,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  },
+  {
+   "hash200": {
+    "G": 200,
+    "sd_gain_median": 0.04518070478266597,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "per_learner": {
+    "G": 1770,
+    "sd_gain_median": 0.043351997420549584,
+    "choices": {
+     "graded|cert_bonf": "0.0|product",
+     "graded|cert_stepdown": "0.0|product",
+     "graded|stepm": "0.0|product",
+     "crisp|cert_bonf": "0.2|hop",
+     "crisp|cert_stepdown": "0.2|hop",
+     "crisp|stepm": "0.2|hop"
+    }
+   },
+   "same_choices": true
+  }
+ ]
+}
