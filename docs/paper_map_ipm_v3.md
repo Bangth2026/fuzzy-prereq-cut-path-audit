@@ -49,3 +49,9 @@
 | Section 5.5 (small samples, randomised bursts), Tables S16-S17 | scripts/v27_movielens.py | results/v27/movielens.json |
 | Section 3.5 (number of blocks), Table S4c (ASSISTments 2017 rows) | scripts/v27_blocks.py | results/v27/blocks.json |
 | Table 7 (best of 40) | scripts/v26_movielens.py | results/v26/movielens.json |
+
+## Release 14.0.0 (seventh revision)
+
+| Manuscript item | Script | Result file |
+|---|---|---|
+| Table 8, Table S16 (1-SE columns), Table S17 caption | scripts/v28_small_samples_1se.py | results/v28/movielens.json |
