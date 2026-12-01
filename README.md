@@ -6,6 +6,10 @@ Code, derived graphs, result files and reproduction scripts of one manuscript:
 
 This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
 
+## What is in version 11.0.0
+
+An information-retrieval test with relevance judgements, under `docs/v25_analysis_plan.md` (committed before the analysis). MovieLens-1M (GroupLens, `ml-1m.zip`, MD5 c4d9eecfca2ab87c1945afe126590906, in `data/raw/ml1m/`): item-to-item recommendation from a user's recent history; 40 graph representations selected on held-out interactions (AUC) with the seven selectors and judged by explicit ratings (nDCG@10). Script `scripts/v25_movielens.py`, result `results/v25/movielens.json`; Figure 1 in `docs/v11_figure1.*` (`scripts/v25_figures.py`). No earlier code or result changes.
+
 ## What is in version 10.0.0
 
 New results in `results/v24/`, new scripts `scripts/v24_*.py`, analysis plan `docs/v24_analysis_plan.md` (committed before the analyses; amended before any run to add two logs). No earlier code or result file changes.

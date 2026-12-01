@@ -23,3 +23,10 @@
 | Table 2, Fig. 2, Table S4 | scripts/v24_coverage.py, v24_tables.py, v24_figures.py | results/v24/coverage/, tables.json |
 | Table 5, Table S11 | scripts/v24_prereq.py | results/v24/prereq.json |
 | Figs. 1 and 3 | scripts/v24_figures.py | docs/v10_figure1.*, v10_figure3.* |
+
+## Release 11.0.0
+
+| Manuscript item | Script | Result file |
+|---|---|---|
+| Table 7, Table S15 | scripts/v25_movielens.py | results/v25/movielens.json |
+| Fig. 1 | scripts/v25_figures.py | docs/v11_figure1.* |
