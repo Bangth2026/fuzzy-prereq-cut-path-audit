@@ -55,3 +55,9 @@
 | Manuscript item | Script | Result file |
 |---|---|---|
 | Table 8, Table S16 (1-SE columns), Table S17 caption | scripts/v28_small_samples_1se.py | results/v28/movielens.json |
+
+## Release 15.0.0 (eighth revision)
+
+| Manuscript item | Script | Result file |
+|---|---|---|
+| Section 5.1 (sources of harmful switches), Section 4.3 (best true candidate), Table S4d | scripts/v29_harm_breakdown.py | results/v29/harm_breakdown.json |

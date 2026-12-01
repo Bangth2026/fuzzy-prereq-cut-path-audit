@@ -1,0 +1,249 @@
+{
+ "selectors": {
+  "10000|copractice|cert_stepdown": {
+   "switch": 25,
+   "harm_true": 5,
+   "chosen_family": {
+    "product": 3,
+    "maxmin": 3,
+    "hp0.1": 6,
+    "direct": 8,
+    "hp0.5": 1,
+    "hp0.3": 3,
+    "hp0.7": 1
+   },
+   "harm_family": {
+    "hp0.3": 3,
+    "hp0.1": 1,
+    "hp0.7": 1
+   },
+   "default": {
+    "crisp": 5
+   }
+  },
+  "10000|copractice|stepm": {
+   "switch": 32,
+   "harm_true": 8,
+   "chosen_family": {
+    "maxmin": 4,
+    "product": 5,
+    "direct": 13,
+    "hp0.1": 6,
+    "hp0.3": 4
+   },
+   "harm_family": {
+    "direct": 4,
+    "hp0.3": 3,
+    "hp0.1": 1
+   },
+   "default": {
+    "crisp": 8
+   }
+  },
+  "10000|copractice|cert_bonf": {
+   "switch": 23,
+   "harm_true": 4,
+   "chosen_family": {
+    "maxmin": 3,
+    "product": 1,
+    "hp0.1": 6,
+    "direct": 9,
+    "hp0.3": 4
+   },
+   "harm_family": {
+    "hp0.3": 3,
+    "hp0.1": 1
+   },
+   "default": {
+    "crisp": 4
+   }
+  },
+  "10000|transition|cert_bonf": {
+   "switch": 13,
+   "harm_true": 5,
+   "chosen_family": {
+    "direct": 4,
+    "hop": 2,
+    "maxmin": 3,
+    "hp0.7": 2,
+    "hp0.3": 1,
+    "product": 1
+   },
+   "harm_family": {
+    "direct": 4,
+    "hop": 1
+   },
+   "default": {
+    "graded": 3,
+    "crisp": 2
+   }
+  },
+  "10000|transition|cert_stepdown": {
+   "switch": 17,
+   "harm_true": 7,
+   "chosen_family": {
+    "direct": 4,
+    "hop": 3,
+    "maxmin": 3,
+    "hp0.7": 2,
+    "hp0.3": 1,
+    "hp0.5": 1,
+    "product": 3
+   },
+   "harm_family": {
+    "direct": 4,
+    "hop": 2,
+    "product": 1
+   },
+   "default": {
+    "graded": 4,
+    "crisp": 3
+   }
+  },
+  "10000|transition|stepm": {
+   "switch": 23,
+   "harm_true": 7,
+   "chosen_family": {
+    "direct": 4,
+    "hop": 3,
+    "maxmin": 4,
+    "hp0.5": 2,
+    "hp0.7": 2,
+    "hp0.3": 2,
+    "product": 6
+   },
+   "harm_family": {
+    "direct": 4,
+    "hop": 2,
+    "hp0.3": 1
+   },
+   "default": {
+    "graded": 4,
+    "crisp": 3
+   }
+  },
+  "1000|copractice|stepm": {
+   "switch": 3,
+   "harm_true": 1,
+   "chosen_family": {
+    "maxmin": 2,
+    "product": 1
+   },
+   "harm_family": {
+    "product": 1
+   },
+   "default": {
+    "crisp": 1
+   }
+  },
+  "3000|copractice|cert_stepdown": {
+   "switch": 3,
+   "harm_true": 0,
+   "chosen_family": {
+    "product": 2,
+    "maxmin": 1
+   },
+   "harm_family": {},
+   "default": {}
+  },
+  "3000|copractice|stepm": {
+   "switch": 16,
+   "harm_true": 2,
+   "chosen_family": {
+    "product": 7,
+    "maxmin": 3,
+    "hp0.1": 2,
+    "direct": 2,
+    "hp0.3": 2
+   },
+   "harm_family": {
+    "hp0.3": 1,
+    "product": 1
+   },
+   "default": {
+    "crisp": 2
+   }
+  },
+  "3000|transition|stepm": {
+   "switch": 8,
+   "harm_true": 5,
+   "chosen_family": {
+    "hop": 5,
+    "hp0.7": 2,
+    "hp0.5": 1
+   },
+   "harm_family": {
+    "hop": 3,
+    "hp0.7": 2
+   },
+   "default": {
+    "graded": 3,
+    "crisp": 2
+   }
+  },
+  "3000|transition|cert_bonf": {
+   "switch": 1,
+   "harm_true": 1,
+   "chosen_family": {
+    "hop": 1
+   },
+   "harm_family": {
+    "hop": 1
+   },
+   "default": {
+    "graded": 1
+   }
+  },
+  "3000|transition|cert_stepdown": {
+   "switch": 2,
+   "harm_true": 1,
+   "chosen_family": {
+    "hop": 1,
+    "hp0.3": 1
+   },
+   "harm_family": {
+    "hop": 1
+   },
+   "default": {
+    "graded": 1
+   }
+  },
+  "3000|copractice|cert_bonf": {
+   "switch": 1,
+   "harm_true": 0,
+   "chosen_family": {
+    "product": 1
+   },
+   "harm_family": {},
+   "default": {}
+  }
+ },
+ "best_true_family": {
+  "10000|transition": {
+   "maxmin": 16,
+   "hop": 2,
+   "product": 1,
+   "hp0.5": 1
+  },
+  "10000|copractice": {
+   "maxmin": 20
+  },
+  "1000|transition": {
+   "maxmin": 17,
+   "hop": 1,
+   "hp0.1": 1
+  },
+  "1000|copractice": {
+   "maxmin": 13,
+   "direct": 6
+  },
+  "3000|transition": {
+   "maxmin": 18,
+   "hop": 2
+  },
+  "3000|copractice": {
+   "maxmin": 18,
+   "direct": 2
+  }
+ }
+}
