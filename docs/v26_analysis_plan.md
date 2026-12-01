@@ -33,3 +33,7 @@ against one block per learner; per-candidate standard deviations of the gain and
 
 ## Deviations
 (none at the time of commit)
+
+1. Section D, decided before the script was run (1 December 2026): one block per learner on ASSISTments 2012 transition
+   (20,000 pairs x about 3,000 learners per half, six arrays) exceeds the 8 GB of the machine; ASSISTments 2015 transition
+   (3,599 held-out learners) is used in its place.
