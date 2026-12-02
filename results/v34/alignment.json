@@ -1,0 +1,2632 @@
+{
+ "v24|1000|copractice": {
+  "worlds": 19,
+  "rho_median": -0.06356049446161173,
+  "rho_q25": -0.33799588245635354,
+  "rho_q75": 0.1944902458806557,
+  "rho_min": -0.8688756764855834,
+  "rho_max": 0.9405449467289315,
+  "same_best": 3,
+  "within_001": 4,
+  "true_best_tau": {
+   "0.0": 13,
+   "0.3": 6
+  },
+  "per_world": [
+   {
+    "rho": 0.7793188071293321,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.33495305976793677,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.590578686668167,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.5402320535798509,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.0054755723450192265,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.006986075060886598,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7038399880369028,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.455557652387243,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.23721456878656352,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.433887489386587,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.17879731978093166,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.15176592297474786,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.22011717717399734,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.06356049446161173,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9405449467289315,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.00037796486447303954,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.19199549992587978,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.8688756764855834,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.22043411252546405,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v24|1000|transition": {
+  "worlds": 19,
+  "rho_median": 0.40028155795401216,
+  "rho_q25": 0.20264164300361165,
+  "rho_q75": 0.646636387185166,
+  "rho_min": -0.22658156560916085,
+  "rho_max": 0.89867717421897,
+  "same_best": 4,
+  "within_001": 7,
+  "true_best_tau": {
+   "0.2": 3,
+   "0.3": 16
+  },
+  "per_world": [
+   {
+    "rho": 0.3786243783428732,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.40028155795401216,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.32501173158141716,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.5104147119534622,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.30130430702824434,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.10397897897897895,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.37227648384673184,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.13097361750070416,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5184385849676268,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.89867717421897,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7800919410826531,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.011166369522379658,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hp0.1",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4558588985833568,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5920435353724902,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7540106951871658,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8158783783783782,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.22658156560916085,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.022705948583223872,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7012292389978418,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v24|10000|copractice": {
+  "worlds": 20,
+  "rho_median": -0.10768129104653225,
+  "rho_q25": -0.29694416891797726,
+  "rho_q75": 0.533411701414638,
+  "rho_min": -0.6390662441060072,
+  "rho_max": 0.9762018086625415,
+  "same_best": 2,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.0": 20
+  },
+  "per_world": [
+   {
+    "rho": 0.9762018086625415,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5651594478819608,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.5549471299093656,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.05797239409804854,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5392670157068061,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9676339565069642,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5314599299839152,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.45625892432175147,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.34271148036253785,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7071374622356495,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.08559783208417626,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.10768129104653225,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.12432935906267707,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.107933775961273,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.5895397630279688,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.28168839843645704,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.10768129104653225,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.17575021667990082,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.11003450219560612,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.6390662441060072,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v24|10000|transition": {
+  "worlds": 20,
+  "rho_median": 0.653062167889459,
+  "rho_q25": 0.29266077603915813,
+  "rho_q75": 0.7833481940857216,
+  "rho_min": -0.16003752345215763,
+  "rho_max": 0.9247654784240151,
+  "same_best": 4,
+  "within_001": 9,
+  "true_best_tau": {
+   "0.2": 3,
+   "0.3": 17
+  },
+  "per_world": [
+   {
+    "rho": 0.8012946805516465,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.9247654784240151,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.16003752345215763,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.43572902983674233,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.6634146341463415,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7530725208743785,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7630171685899241,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.11455108359133127,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|product",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.31344403790224223,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.39861156758519356,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7776162117471567,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.9211501487688903,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.01435339370217336,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6427097016325766,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": 0.23031099044990588,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7038791695908937,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8005441411014167,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.06286357776285471,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5964632494014263,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hp0.5",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.920399644523025,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v24|3000|copractice": {
+  "worlds": 20,
+  "rho_median": 0.1422316226810585,
+  "rho_q25": -0.1887454927923814,
+  "rho_q75": 0.30770815466510454,
+  "rho_min": -0.7273413897280967,
+  "rho_max": 0.9310800604229609,
+  "same_best": 4,
+  "within_001": 6,
+  "true_best_tau": {
+   "0.0": 18,
+   "0.3": 2
+  },
+  "per_world": [
+   {
+    "rho": 0.8619712990936557,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.35817795650005074,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.547239285741218,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.33456022480973047,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.6117824773413898,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9310800604229609,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.34034923497461755,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7273413897280967,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.2719033232628399,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.29682779456193353,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.1045359153659001,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.1436176275199679,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.14084561784214905,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.014697761517683216,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.3639598466747957,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.2066444949813655,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.21033930919847443,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|direct",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.22785306558980373,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.16102621596889521,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.09569978426000816,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v24|3000|transition": {
+  "worlds": 20,
+  "rho_median": 0.6336772983114447,
+  "rho_q25": 0.25452207228569446,
+  "rho_q75": 0.7790173750586801,
+  "rho_min": -0.3396509723903494,
+  "rho_max": 0.9140203584331703,
+  "same_best": 5,
+  "within_001": 5,
+  "true_best_tau": {
+   "0.3": 20
+  },
+  "per_world": [
+   {
+    "rho": 0.6371482176360226,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6602251407129457,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.006191369606003753,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6302063789868669,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7669575007036309,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8406980016887138,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8896707008162117,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.06935710933833882,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5446529080675423,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.33208255159474676,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6588489148389771,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8386491557223266,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.27665462763208654,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.3162437266014797,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7066935605128883,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6031150415815375,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8151969981238275,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.3396509723903494,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.04559099437148219,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.9140203584331703,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|curriculum|10000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.5084245597334601,
+  "rho_q25": 0.062122356495468274,
+  "rho_q75": 0.8780875451789836,
+  "rho_min": -0.40282800855212253,
+  "rho_max": 0.9716325559257495,
+  "same_best": 3,
+  "within_001": 3,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.5832460732984291,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.8739431420615476,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.43360304616849116,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.009629909365558914,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9716325559257495,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.8794690128847955,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.22545317220543806,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.40282800855212253,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9410876132930515,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.27737915407854985,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|curriculum|10000|transition": {
+  "worlds": 10,
+  "rho_median": 0.1106003752345216,
+  "rho_q25": -0.2548311444652908,
+  "rho_q75": 0.33558263705133756,
+  "rho_min": -0.7300187617260788,
+  "rho_max": 0.7853658536585367,
+  "same_best": 0,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.0": 6,
+   "0.05": 2,
+   "0.2": 1,
+   "0.3": 1
+  },
+  "per_world": [
+   {
+    "rho": 0.3662288930581614,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.24364386903086596,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7853658536585367,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.05|maxmin",
+    "true_best_tau": 0.05
+   },
+   {
+    "rho": -0.4474671669793622,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.14146341463414636,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": -0.08949343339587243,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.30994371482176364,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.05|maxmin",
+    "true_best_tau": 0.05
+   },
+   {
+    "rho": -0.7300187617260788,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.577861163227017,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hp0.3",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.07973733583489682,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|curriculum|3000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.32718236355382846,
+  "rho_q25": -0.2514449589548679,
+  "rho_q75": 0.7353377437876656,
+  "rho_min": -0.5402189433603045,
+  "rho_max": 0.9752783544064918,
+  "same_best": 2,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.3229825518810708,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.33138217522658614,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.3424083769633507,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.5402189433603045,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9752783544064918,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.9328175127382526,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.4346103038309116,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.5000000000000001,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.8663141993957705,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.2980510756732631,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|curriculum|3000|transition": {
+  "worlds": 10,
+  "rho_median": -0.05717713030255507,
+  "rho_q25": -0.34172872170493557,
+  "rho_q75": 0.39197936210131334,
+  "rho_min": -0.7298057979172531,
+  "rho_max": 0.7961911918323222,
+  "same_best": 0,
+  "within_001": 0,
+  "true_best_tau": {
+   "0.0": 7,
+   "0.05": 1,
+   "0.1": 1,
+   "0.3": 1
+  },
+  "per_world": [
+   {
+    "rho": 0.07410881801125704,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5758243826401312,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.05|maxmin",
+    "true_best_tau": 0.05
+   },
+   {
+    "rho": 0.7961911918323222,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.1|maxmin",
+    "true_best_tau": 0.1
+   },
+   {
+    "rho": -0.35140712945590996,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.09793621013133211,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.3126934984520124,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.39380863039399633,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7298057979172531,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.4979362101313321,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|product",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.016418050473778027,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|none|10000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.3984580245919437,
+  "rho_q25": -0.010309716910376618,
+  "rho_q75": 0.7638091086090797,
+  "rho_min": -0.45816277962874813,
+  "rho_max": 0.9762018086625415,
+  "same_best": 2,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.9762018086625415,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5049976201808661,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.45816277962874813,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.09985721085197524,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7926701570680627,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7707409464233852,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.2919184290030212,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.25833276491441926,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7430135951661633,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.4486435030937648,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|none|10000|transition": {
+  "worlds": 10,
+  "rho_median": 0.3620333460977714,
+  "rho_q25": 0.06825218125527724,
+  "rho_q75": 0.7467867529787036,
+  "rho_min": -0.2183029225160615,
+  "rho_max": 0.8196444495156121,
+  "same_best": 1,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.7551365043625107,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7217374988272822,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.2183029225160615,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.3462638964360906,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hp0.3",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.19504643962848298,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8196444495156121,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.37780279575945214,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.025987428464208654,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7765268786940615,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.17410881801125708,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|none|3000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.30458238572061425,
+  "rho_q25": -0.2652783397967695,
+  "rho_q75": 0.6765011329305137,
+  "rho_min": -0.7614821816366393,
+  "rho_max": 0.9718655589123869,
+  "same_best": 2,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.9718655589123869,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.3213746223564955,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7614821816366393,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.3602566521985281,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.626510574018127,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.6931646525679759,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.28779014908473305,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.11454991507831667,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7924724082633713,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.3155211480362538,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|none|3000|transition": {
+  "worlds": 10,
+  "rho_median": 0.5619831614432537,
+  "rho_q25": 0.09222253494699317,
+  "rho_q75": 0.8168791332255049,
+  "rho_min": -0.25666041275797374,
+  "rho_max": 0.8660161381122162,
+  "same_best": 1,
+  "within_001": 2,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.7262407355286612,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8647025708388066,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.03574444131719673,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6429643527204504,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4810019701660569,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8660161381122162,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.24983581949526226,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.039684773430903465,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.8470919324577861,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.25666041275797374,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|skip_mild|10000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.3284532175631717,
+  "rho_q25": -0.045548090959679516,
+  "rho_q75": 0.758523800162044,
+  "rho_min": -0.6020942408376962,
+  "rho_max": 0.8652070442646358,
+  "same_best": 5,
+  "within_001": 7,
+  "true_best_tau": {
+   "0.0": 8,
+   "0.3": 2
+  },
+  "per_world": [
+   {
+    "rho": 0.8652070442646358,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.304026853974511,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.6020942408376962,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.3528795811518324,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7588821222531839,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.248678247734139,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7594410876132931,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.28605425987624933,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7574488338886243,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.14362353719095236,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|skip_mild|10000|transition": {
+  "worlds": 10,
+  "rho_median": -0.20114457266160055,
+  "rho_q25": -0.45942396097194854,
+  "rho_q75": 0.3596791598309324,
+  "rho_min": -0.7993808348772496,
+  "rho_max": 0.562060230790881,
+  "same_best": 0,
+  "within_001": 3,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.562060230790881,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.40949387915023994,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.4708696875879538,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.7993808348772496,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.6699502767614223,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.2102350018730098,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.01998311286236983,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.4250867811239329,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.42095881414766867,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.3823060324608313,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|skip_mild|3000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.35731194834568863,
+  "rho_q25": -0.13709745603368476,
+  "rho_q75": 0.6776459733890128,
+  "rho_min": -0.6735271903323263,
+  "rho_max": 0.7592260804591856,
+  "same_best": 5,
+  "within_001": 5,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.7373489425981874,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.4677114803625378,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.6735271903323263,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.3053406303076053,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7592260804591856,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.49853706576148915,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.24691241632883945,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.2029833836858006,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7588746223564955,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.06056032692266276,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|skip_mild|3000|transition": {
+  "worlds": 10,
+  "rho_median": -0.11974366661907432,
+  "rho_q25": -0.438963867257536,
+  "rho_q75": 0.5833218657805233,
+  "rho_min": -0.7881602401726241,
+  "rho_max": 0.7993995121035843,
+  "same_best": 1,
+  "within_001": 4,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.4889305816135085,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6147856271695281,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.4158610980760207,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.7881602401726241,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.7643306126278263,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7993995121035843,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|product",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.02167589377873698,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.2611632270168856,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6616943428088939,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.44666479031804107,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|skip|10000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.753097895261991,
+  "rho_q25": 0.6586171965658706,
+  "rho_q75": 0.8319737045464013,
+  "rho_min": 0.010574018126888218,
+  "rho_max": 0.972184405210044,
+  "same_best": 9,
+  "within_001": 9,
+  "true_best_tau": {
+   "0.0": 9,
+   "0.3": 1
+  },
+  "per_world": [
+   {
+    "rho": 0.972184405210044,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.6149924471299094,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7045216563541169,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7543316735501042,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.8591575958353052,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.010574018126888218,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|product",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.857854381545167,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.6433157099697885,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7543316735501042,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7518641169738778,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|skip|10000|transition": {
+  "worlds": 10,
+  "rho_median": 0.4644198623999274,
+  "rho_q25": 0.3462757548062718,
+  "rho_q75": 0.5931966526752134,
+  "rho_min": -0.1085416765582652,
+  "rho_max": 0.6131332082551596,
+  "same_best": 1,
+  "within_001": 5,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.6034992267064133,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.49737335834896823,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6131332082551596,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4314663664508866,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.3370860305844826,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5622889305816136,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.3738449274716395,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.05581875328622973,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6085651303660038,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.1085416765582652,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|skip|3000|copractice": {
+  "worlds": 10,
+  "rho_median": 0.7240153201173023,
+  "rho_q25": 0.5219505287009063,
+  "rho_q75": 0.7627861273655516,
+  "rho_min": -0.014916918429003022,
+  "rho_max": 0.9664936678147764,
+  "same_best": 8,
+  "within_001": 9,
+  "true_best_tau": {
+   "0.0": 8,
+   "0.3": 2
+  },
+  "per_world": [
+   {
+    "rho": 0.9664936678147764,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.33826998807580794,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7052274013964901,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.5043429003021148,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7592260804591856,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.014916918429003022,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.7639728096676737,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.574773413897281,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7639728096676737,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.7428032388381144,
+    "same_best": true,
+    "within_001": true,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|skip|3000|transition": {
+  "worlds": 10,
+  "rho_median": 0.4563830486642657,
+  "rho_q25": 0.30144942650794804,
+  "rho_q75": 0.5691663664059894,
+  "rho_min": -0.2893058161350845,
+  "rho_max": 0.6682615629984051,
+  "same_best": 0,
+  "within_001": 4,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.6682615629984051,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4347662849633939,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.6070959264126149,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.40225140712945595,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.1248944355822464,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4779998123651375,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.4885990428826123,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.2678487663007787,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.5960221409137818,
+    "same_best": false,
+    "within_001": true,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.2893058161350845,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|topic|10000|copractice": {
+  "worlds": 10,
+  "rho_median": -0.7114533559044678,
+  "rho_q25": -0.9018086625416467,
+  "rho_q75": -0.257669254749932,
+  "rho_min": -0.9704902427415514,
+  "rho_max": 0.9001429252024774,
+  "same_best": 0,
+  "within_001": 0,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.9001429252024774,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9084245597334601,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.6658733936220846,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7513217522658611,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.1216012084592145,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9643979057591622,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.6715849595430746,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.8819609709662064,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.17125178486435028,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9704902427415514,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|topic|10000|transition": {
+  "worlds": 10,
+  "rho_median": -0.3552185814135524,
+  "rho_q25": -0.47939099779054883,
+  "rho_q75": 0.005439500077251622,
+  "rho_min": -0.6907453452882514,
+  "rho_max": 0.5840135097101042,
+  "same_best": 0,
+  "within_001": 0,
+  "true_best_tau": {
+   "0.3": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.5840135097101042,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.22825781030115394,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|hop",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.45028142589118203,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.6907453452882514,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.464280689098405,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.14119523407449106,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.26015573693592275,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.5185289426775495,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.05431774479449918,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.48442776735459675,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ },
+ "v32|topic|3000|copractice": {
+  "worlds": 10,
+  "rho_median": -0.863603002158509,
+  "rho_q25": -0.9368391238670695,
+  "rho_q75": -0.6711669184290031,
+  "rho_min": -0.9717007829450052,
+  "rho_max": 0.758119335347432,
+  "same_best": 0,
+  "within_001": 0,
+  "true_best_tau": {
+   "0.0": 10
+  },
+  "per_world": [
+   {
+    "rho": 0.758119335347432,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.8971918134221798,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.7439577039274925,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.8300141908948383,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.64690332326284,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9717007829450052,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.903700906344411,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9478851963746223,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": 0.03285498489425982,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   },
+   {
+    "rho": -0.9673338368580062,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.0|maxmin",
+    "true_best_tau": 0.0
+   }
+  ]
+ },
+ "v32|topic|3000|transition": {
+  "worlds": 10,
+  "rho_median": -0.24479264402326895,
+  "rho_q25": -0.4485271912965313,
+  "rho_q75": 0.10067726768436579,
+  "rho_min": -0.678611632270169,
+  "rho_max": 0.240829346092504,
+  "same_best": 0,
+  "within_001": 0,
+  "true_best_tau": {
+   "0.2": 1,
+   "0.3": 9
+  },
+  "per_world": [
+   {
+    "rho": 0.240829346092504,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.17467166979362103,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.4398873768183951,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.678611632270169,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.23775567648714585,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.12130593864339995,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.25182961155939204,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.2|maxmin",
+    "true_best_tau": 0.2
+   },
+   {
+    "rho": -0.45140712945591,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": 0.22138836772983117,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   },
+   {
+    "rho": -0.48442776735459675,
+    "same_best": false,
+    "within_001": false,
+    "true_best": "0.3|maxmin",
+    "true_best_tau": 0.3
+   }
+  ]
+ }
+}
