@@ -1,0 +1,104 @@
+== curriculum|10000 graphs 20 align 0.03 same 0 opt_tr {'0.0': 6, '0.05': 2, '0.2': 1, '0.3': 1} opt_co {'0.0': 6, '0.4': 2, '0.5': 1, '0.6': 1} tau* {'0.3': 20, '0.5': 20} tau_b {'0.3': 8, '0.5': 20, '0.2': 12} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.114 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  68 nbT   2 nbS  29 g +0.016 reg 0.098 dcov -0.008 dord +0.009 dprec +0.005 dreach -0.013 tr +0.011 co +0.020
+   stage1         n 80 sw  80 nbT   4 nbS  36 g +0.019 reg 0.095 dcov -0.011 dord +0.008 dprec +0.007 dreach -0.018 tr +0.017 co +0.020
+   argmax         n 80 sw  80 nbT  44 nbS   7 g -0.041 reg 0.155 dcov -0.265 dord +0.075 dprec -0.017 dreach -0.154 tr -0.143 co +0.061
+   cert_stepdown  n 80 sw   7 nbT   0 nbS   0 g +0.006 reg 0.108 dcov -0.001 dord +0.010 dprec +0.001 dreach -0.002 tr +0.000 co +0.012
+   stepm          n 80 sw  16 nbT   3 nbS   0 g +0.003 reg 0.111 dcov -0.030 dord +0.020 dprec -0.002 dreach -0.019 tr -0.009 co +0.015
+   two_stage      n 80 sw  79 nbT   7 nbS  29 g +0.010 reg 0.104 dcov -0.046 dord +0.021 dprec +0.003 dreach -0.037 tr -0.007 co +0.027 s2 15/0
+== curriculum|3000 graphs 20 align -0.07 same 1 opt_tr {'0.0': 7, '0.05': 1, '0.1': 1, '0.3': 1} opt_co {'0.0': 8, '0.4': 2} tau* {'0.3': 18, '0.5': 16, '0.6': 4, '0.2': 2} tau_b {'0.3': 18, '0.5': 14, '0.6': 6, '0.2': 2} s1chk 0/40 viol 0.19 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.113 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  78 nbT   4 nbS  30 g +0.021 reg 0.092 dcov -0.013 dord +0.015 dprec +0.008 dreach -0.021 tr +0.018 co +0.025
+   stage1         n 80 sw  78 nbT   4 nbS  30 g +0.018 reg 0.095 dcov -0.013 dord +0.011 dprec +0.007 dreach -0.019 tr +0.018 co +0.019
+   argmax         n 80 sw  79 nbT  42 nbS  11 g -0.036 reg 0.149 dcov -0.264 dord +0.081 dprec -0.021 dreach -0.150 tr -0.109 co +0.037
+   cert_stepdown  n 80 sw   1 nbT   0 nbS   0 g +0.000 reg 0.113 dcov -0.000 dord +0.000 dprec +0.000 dreach -0.000 tr +0.000 co +0.001
+   stepm          n 80 sw   8 nbT   0 nbS   0 g +0.004 reg 0.109 dcov -0.001 dord +0.008 dprec +0.000 dreach -0.001 tr +0.000 co +0.008
+   two_stage      n 80 sw  78 nbT   4 nbS  30 g +0.019 reg 0.094 dcov -0.012 dord +0.013 dprec +0.007 dreach -0.019 tr +0.018 co +0.020 s2 4/0
+== none|10000 graphs 20 align 0.46 same 2 opt_tr {'0.5': 5, '0.4': 4, '0.3': 1} opt_co {'0.6': 10} tau* {'0.5': 32, '0.6': 6, '0.4': 2} tau_b {'0.4': 5, '0.3': 9, '0.5': 24, '0.2': 2} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.113 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  78 nbT   0 nbS  28 g +0.026 reg 0.087 dcov -0.001 dord +0.003 dprec +0.009 dreach -0.013 tr +0.026 co +0.026
+   stage1         n 80 sw  80 nbT   0 nbS  33 g +0.037 reg 0.076 dcov -0.003 dord -0.000 dprec +0.015 dreach -0.023 tr +0.040 co +0.033
+   argmax         n 80 sw  80 nbT  30 nbS   5 g -0.012 reg 0.125 dcov -0.151 dord +0.031 dprec -0.008 dreach -0.093 tr +0.001 co -0.025
+   cert_stepdown  n 80 sw   7 nbT   1 nbS   0 g +0.003 reg 0.109 dcov -0.010 dord +0.004 dprec -0.000 dreach -0.007 tr +0.003 co +0.004
+   stepm          n 80 sw  15 nbT   3 nbS   0 g +0.005 reg 0.108 dcov -0.021 dord +0.002 dprec +0.001 dreach -0.014 tr +0.004 co +0.006
+   two_stage      n 80 sw  80 nbT   9 nbS  23 g +0.021 reg 0.091 dcov -0.014 dord -0.001 dprec +0.008 dreach -0.023 tr +0.015 co +0.027 s2 18/0
+== none|3000 graphs 20 align 0.44 same 2 opt_tr {'0.5': 5, '0.4': 4, '0.6': 1} opt_co {'0.6': 10} tau* {'0.5': 21, '0.6': 15, '0.4': 4} tau_b {'0.5': 21, '0.6': 15, '0.4': 4} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.113 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS  20 g +0.038 reg 0.076 dcov -0.005 dord -0.001 dprec +0.016 dreach -0.027 tr +0.037 co +0.039
+   stage1         n 80 sw  80 nbT   0 nbS  20 g +0.041 reg 0.073 dcov -0.002 dord -0.001 dprec +0.018 dreach -0.027 tr +0.038 co +0.044
+   argmax         n 80 sw  80 nbT  34 nbS  11 g -0.008 reg 0.122 dcov -0.158 dord +0.055 dprec -0.007 dreach -0.094 tr -0.036 co +0.019
+   cert_stepdown  n 80 sw   4 nbT   2 nbS   0 g -0.004 reg 0.118 dcov -0.015 dord +0.001 dprec -0.002 dreach -0.007 tr -0.010 co +0.001
+   stepm          n 80 sw   8 nbT   3 nbS   0 g -0.004 reg 0.117 dcov -0.027 dord +0.006 dprec -0.002 dreach -0.015 tr -0.002 co -0.006
+   two_stage      n 80 sw  80 nbT   0 nbS  20 g +0.041 reg 0.073 dcov -0.002 dord -0.000 dprec +0.018 dreach -0.027 tr +0.038 co +0.044 s2 1/0
+== none|30000 graphs 10 align 0.58 same 2 opt_tr {'0.5': 5} opt_co {'0.6': 5} tau* {'0.5': 18, '0.6': 2} tau_b {'0.1': 6, '0.4': 2, '0.2': 4, '0.5': 8} s1chk 0/20 viol 0.00 fp 0
+   default        n 40 sw   0 nbT   0 nbS   0 g +0.000 reg 0.114 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 40 sw  36 nbT   6 nbS  16 g +0.015 reg 0.099 dcov +0.000 dord +0.003 dprec +0.003 dreach -0.005 tr +0.003 co +0.027
+   stage1         n 40 sw  40 nbT   0 nbS  15 g +0.043 reg 0.071 dcov -0.001 dord +0.001 dprec +0.017 dreach -0.024 tr +0.041 co +0.045
+   argmax         n 40 sw  39 nbT   6 nbS   1 g +0.028 reg 0.086 dcov -0.043 dord +0.028 dprec +0.005 dreach -0.038 tr +0.035 co +0.021
+   cert_stepdown  n 40 sw   9 nbT   0 nbS   0 g +0.015 reg 0.099 dcov -0.000 dord +0.013 dprec +0.003 dreach -0.004 tr +0.009 co +0.022
+   stepm          n 40 sw  11 nbT   0 nbS   0 g +0.017 reg 0.097 dcov -0.000 dord +0.012 dprec +0.003 dreach -0.004 tr +0.009 co +0.025
+   two_stage      n 40 sw  40 nbT   4 nbS  11 g +0.033 reg 0.080 dcov -0.001 dord +0.005 dprec +0.011 dreach -0.016 tr +0.039 co +0.028 s2 14/0
+== skip_mild|10000 graphs 20 align 0.13 same 3 opt_tr {'0.4': 2, '0.5': 7, '0.6': 1} opt_co {'0.6': 10} tau* {'0.5': 34, '0.6': 4, '0.4': 2} tau_b {'0.4': 8, '0.5': 26, '0.6': 2, '0.3': 4} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.079 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS  27 g +0.029 reg 0.049 dcov -0.000 dord -0.002 dprec +0.011 dreach -0.016 tr +0.035 co +0.023
+   stage1         n 80 sw  80 nbT   0 nbS  29 g +0.032 reg 0.046 dcov -0.005 dord -0.002 dprec +0.012 dreach -0.020 tr +0.041 co +0.023
+   argmax         n 80 sw  78 nbT  31 nbS   8 g -0.021 reg 0.099 dcov -0.184 dord -0.028 dprec +0.011 dreach -0.120 tr -0.093 co +0.051
+   cert_stepdown  n 80 sw  12 nbT   6 nbS   0 g -0.003 reg 0.082 dcov -0.030 dord -0.011 dprec +0.002 dreach -0.021 tr -0.006 co -0.000
+   stepm          n 80 sw  17 nbT   9 nbS   0 g -0.004 reg 0.082 dcov -0.045 dord -0.015 dprec +0.003 dreach -0.031 tr -0.016 co +0.008
+   two_stage      n 80 sw  80 nbT   6 nbS  23 g +0.014 reg 0.064 dcov -0.053 dord -0.006 dprec +0.006 dreach -0.043 tr +0.003 co +0.026 s2 15/0
+== skip_mild|3000 graphs 20 align 0.09 same 2 opt_tr {'0.5': 5, '0.4': 3, '0.6': 1, '0.3': 1} opt_co {'0.6': 10} tau* {'0.5': 29, '0.4': 3, '0.6': 8} tau_b {'0.5': 21, '0.6': 17, '0.4': 2} s1chk 0/40 viol 0.06 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.078 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS  29 g +0.038 reg 0.040 dcov -0.005 dord -0.011 dprec +0.018 dreach -0.029 tr +0.036 co +0.039
+   stage1         n 80 sw  80 nbT   0 nbS  27 g +0.029 reg 0.048 dcov -0.003 dord -0.005 dprec +0.012 dreach -0.020 tr +0.036 co +0.023
+   argmax         n 80 sw  79 nbT  23 nbS  15 g -0.006 reg 0.084 dcov -0.134 dord -0.001 dprec +0.006 dreach -0.090 tr -0.047 co +0.035
+   cert_stepdown  n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.078 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   stepm          n 80 sw   3 nbT   0 nbS   0 g +0.001 reg 0.077 dcov -0.000 dord -0.001 dprec +0.000 dreach -0.001 tr +0.000 co +0.002
+   two_stage      n 80 sw  80 nbT   1 nbS  25 g +0.028 reg 0.050 dcov -0.003 dord -0.005 dprec +0.012 dreach -0.019 tr +0.033 co +0.023 s2 3/0
+== skip|10000 graphs 20 align 0.49 same 4 opt_tr {'0.5': 8, '0.4': 2} opt_co {'0.6': 9, '0.5': 1} tau* {'0.5': 40} tau_b {'0.5': 39, '0.4': 1} s1chk 0/40 viol 1.85 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.085 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS   7 g +0.035 reg 0.050 dcov -0.001 dord +0.000 dprec +0.013 dreach -0.019 tr +0.042 co +0.028
+   stage1         n 80 sw  80 nbT   0 nbS   6 g +0.035 reg 0.050 dcov -0.001 dord -0.000 dprec +0.013 dreach -0.019 tr +0.042 co +0.028
+   argmax         n 80 sw  80 nbT  35 nbS   0 g -0.055 reg 0.141 dcov -0.376 dord -0.002 dprec +0.039 dreach -0.233 tr -0.185 co +0.074
+   cert_stepdown  n 80 sw  50 nbT  10 nbS   0 g +0.023 reg 0.063 dcov -0.072 dord -0.044 dprec +0.020 dreach -0.065 tr -0.029 co +0.074
+   stepm          n 80 sw  53 nbT  13 nbS   0 g +0.011 reg 0.074 dcov -0.109 dord -0.041 dprec +0.020 dreach -0.085 tr -0.052 co +0.074
+   two_stage      n 80 sw  80 nbT  10 nbS   3 g +0.012 reg 0.073 dcov -0.099 dord -0.005 dprec +0.007 dreach -0.067 tr -0.020 co +0.044 s2 26/0
+== skip|3000 graphs 20 align 0.52 same 3 opt_tr {'0.4': 2, '0.5': 8} opt_co {'0.6': 8, '0.5': 2} tau* {'0.4': 4, '0.5': 34, '0.6': 2} tau_b {'0.5': 24, '0.6': 14, '0.4': 2} s1chk 0/40 viol 4.01 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.082 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS   9 g +0.035 reg 0.047 dcov -0.014 dord -0.006 dprec +0.018 dreach -0.032 tr +0.031 co +0.039
+   stage1         n 80 sw  80 nbT   0 nbS   9 g +0.025 reg 0.057 dcov -0.001 dord +0.001 dprec +0.009 dreach -0.014 tr +0.033 co +0.018
+   argmax         n 80 sw  80 nbT  40 nbS   2 g -0.066 reg 0.147 dcov -0.381 dord +0.025 dprec +0.024 dreach -0.218 tr -0.191 co +0.059
+   cert_stepdown  n 80 sw  29 nbT   8 nbS   0 g +0.003 reg 0.079 dcov -0.057 dord -0.018 dprec +0.001 dreach -0.037 tr -0.014 co +0.020
+   stepm          n 80 sw  35 nbT   8 nbS   0 g +0.010 reg 0.071 dcov -0.044 dord -0.024 dprec +0.005 dreach -0.031 tr -0.027 co +0.048
+   two_stage      n 80 sw  80 nbT   4 nbS   8 g +0.026 reg 0.056 dcov -0.026 dord -0.011 dprec +0.009 dreach -0.025 tr +0.016 co +0.035 s2 22/0
+== topic|10000 graphs 20 align -0.23 same 0 opt_tr {'0.5': 8, '0.4': 2} opt_co {'0.6': 10} tau* {'0.5': 21, '0.6': 19} tau_b {'0.3': 8, '0.4': 6, '0.5': 24, '0.2': 2} s1chk 0/40 viol 0.09 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.117 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  78 nbT   0 nbS  62 g +0.022 reg 0.095 dcov -0.001 dord +0.005 dprec +0.007 dreach -0.011 tr +0.027 co +0.017
+   stage1         n 80 sw  80 nbT   0 nbS  67 g +0.051 reg 0.066 dcov -0.002 dord -0.007 dprec +0.024 dreach -0.036 tr +0.042 co +0.060
+   argmax         n 80 sw  78 nbT  44 nbS  10 g -0.032 reg 0.149 dcov -0.115 dord +0.016 dprec -0.014 dreach -0.060 tr -0.035 co -0.030
+   cert_stepdown  n 80 sw   7 nbT   4 nbS   0 g -0.000 reg 0.117 dcov +0.000 dord -0.000 dprec +0.000 dreach -0.000 tr -0.000 co -0.000
+   stepm          n 80 sw  10 nbT   5 nbS   0 g -0.003 reg 0.120 dcov -0.012 dord +0.000 dprec -0.001 dreach -0.007 tr -0.007 co +0.002
+   two_stage      n 80 sw  80 nbT  21 nbS  40 g +0.009 reg 0.108 dcov -0.056 dord +0.007 dprec +0.004 dreach -0.046 tr +0.025 co -0.006 s2 37/0
+== topic|3000 graphs 20 align -0.44 same 0 opt_tr {'0.5': 8, '0.6': 1, '0.4': 1} opt_co {'0.6': 10} tau* {'0.5': 18, '0.6': 20, '0.4': 2} tau_b {'0.5': 19, '0.6': 21} s1chk 0/40 viol 0.06 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.109 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT   0 nbS  64 g +0.043 reg 0.066 dcov -0.003 dord +0.001 dprec +0.019 dreach -0.030 tr +0.040 co +0.047
+   stage1         n 80 sw  80 nbT   0 nbS  63 g +0.042 reg 0.067 dcov -0.002 dord +0.001 dprec +0.019 dreach -0.029 tr +0.038 co +0.047
+   argmax         n 80 sw  79 nbT  46 nbS  22 g -0.049 reg 0.158 dcov -0.199 dord +0.037 dprec -0.029 dreach -0.103 tr -0.060 co -0.039
+   cert_stepdown  n 80 sw   1 nbT   1 nbS   0 g -0.000 reg 0.109 dcov +0.000 dord -0.000 dprec +0.000 dreach +0.000 tr -0.000 co +0.000
+   stepm          n 80 sw   2 nbT   2 nbS   0 g -0.001 reg 0.110 dcov +0.000 dord -0.001 dprec -0.000 dreach +0.000 tr -0.001 co +0.000
+   two_stage      n 80 sw  79 nbT   6 nbS  54 g +0.027 reg 0.082 dcov -0.034 dord +0.005 dprec +0.011 dreach -0.041 tr +0.033 co +0.022 s2 13/0
+== weaklink|10000 graphs 20 align 0.09 same 0 opt_tr {'0.0': 10} opt_co {'0.0': 8, '0.5': 2} tau* {'0.6': 40} tau_b {'0.6': 26, '0.2': 8, '0.1': 6} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.063 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  72 nbT  28 nbS  49 g +0.002 reg 0.060 dcov -0.028 dord +0.019 dprec +0.005 dreach -0.023 tr -0.006 co +0.010
+   stage1         n 80 sw  80 nbT  34 nbS  61 g +0.000 reg 0.062 dcov -0.034 dord +0.019 dprec +0.006 dreach -0.027 tr -0.010 co +0.010
+   argmax         n 80 sw  80 nbT  37 nbS   1 g -0.013 reg 0.076 dcov -0.140 dord +0.085 dprec -0.012 dreach -0.075 tr -0.067 co +0.041
+   cert_stepdown  n 80 sw   9 nbT   8 nbS   0 g -0.002 reg 0.065 dcov -0.000 dord -0.003 dprec +0.000 dreach -0.000 tr -0.004 co +0.000
+   stepm          n 80 sw  14 nbT  12 nbS   0 g -0.006 reg 0.068 dcov -0.010 dord -0.002 dprec -0.001 dreach -0.005 tr -0.011 co +0.000
+   two_stage      n 80 sw  80 nbT  35 nbS  50 g -0.003 reg 0.066 dcov -0.047 dord +0.024 dprec +0.002 dreach -0.032 tr -0.022 co +0.015 s2 15/0
+== weaklink|3000 graphs 20 align 0.22 same 2 opt_tr {'0.0': 10} opt_co {'0.0': 9, '0.5': 1} tau* {'0.6': 40} tau_b {'0.6': 40} s1chk 0/40 viol 0.00 fp 0
+   default        n 80 sw   0 nbT   0 nbS   0 g +0.000 reg 0.058 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr +0.000 co +0.000
+   reach_beta95   n 80 sw  80 nbT  46 nbS  52 g -0.002 reg 0.060 dcov -0.028 dord +0.011 dprec +0.004 dreach -0.021 tr -0.009 co +0.005
+   stage1         n 80 sw  80 nbT  46 nbS  52 g -0.002 reg 0.060 dcov -0.028 dord +0.011 dprec +0.004 dreach -0.021 tr -0.009 co +0.005
+   argmax         n 80 sw  80 nbT  38 nbS   9 g -0.024 reg 0.082 dcov -0.134 dord +0.058 dprec -0.014 dreach -0.072 tr -0.063 co +0.015
+   cert_stepdown  n 80 sw   2 nbT   1 nbS   0 g -0.000 reg 0.058 dcov +0.000 dord +0.000 dprec +0.000 dreach +0.000 tr -0.000 co +0.000
+   stepm          n 80 sw   8 nbT   5 nbS   0 g -0.004 reg 0.062 dcov -0.010 dord +0.002 dprec -0.002 dreach -0.005 tr -0.008 co +0.000
+   two_stage      n 80 sw  79 nbT  46 nbS  45 g -0.002 reg 0.061 dcov -0.022 dord +0.009 dprec +0.003 dreach -0.016 tr -0.009 co +0.004 s2 13/0
