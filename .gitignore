@@ -7,3 +7,4 @@ data/graphs/ppi5k_edges.csv
 data/graphs/cn15k_edges.csv
 
 data/cache/
+results/v37/cache/
