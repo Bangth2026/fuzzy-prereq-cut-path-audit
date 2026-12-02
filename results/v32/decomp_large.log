@@ -1,0 +1,8 @@
+eedi12_transition 0 check 0.0 cov {0.0: 1.0, 0.05: 0.902, 0.1: 0.009, 0.2: 0.0, 0.3: 0.0} bcv {'argmax': '0.05|maxmin', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.2|hop'}
+eedi12_transition 1 check 0.0 cov {0.0: 1.0, 0.05: 0.899, 0.1: 0.009, 0.2: 0.0, 0.3: 0.0} bcv {'argmax': '0.0|product', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.0|product'}
+eedi12_copractice 0 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.5', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.3|hp0.5'}
+eedi12_copractice 1 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.5', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.3|hp0.5'}
+assist2012_transition 0 check 0.0 cov {0.0: 1.0, 0.05: 0.995, 0.1: 0.992, 0.2: 0.563, 0.3: 0.117} bcv {'argmax': '0.0|hp0.5', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.2|hop'}
+assist2012_transition 1 check 0.0 cov {0.0: 1.0, 0.05: 0.993, 0.1: 0.989, 0.2: 0.555, 0.3: 0.106} bcv {'argmax': '0.0|hp0.3', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.2|hop'}
+assist2012_copractice 0 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.3', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.3|hp0.3'}
+assist2012_copractice 1 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.1', 'stepm_graded': '0.0|product', 'stepm_crisp': '0.3|hp0.1'}

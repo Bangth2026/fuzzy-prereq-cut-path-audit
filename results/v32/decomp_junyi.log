@@ -1,0 +1,4 @@
+junyi_transition 0 check 0.0 cov {0.0: 1.0, 0.05: 0.984, 0.1: 0.804, 0.2: 0.31, 0.3: 0.028} bcv {'argmax': '0.05|hp0.7', 'stepm_graded': '0.05|hp0.7', 'stepm_crisp': '0.05|hp0.7'}
+junyi_transition 1 check 0.0 cov {0.0: 1.0, 0.05: 0.984, 0.1: 0.804, 0.2: 0.317, 0.3: 0.027} bcv {'argmax': '0.05|hp0.7', 'stepm_graded': '0.05|hp0.7', 'stepm_crisp': '0.05|hp0.7'}
+junyi_copractice 0 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.5', 'stepm_graded': '0.3|hp0.5', 'stepm_crisp': '0.3|hp0.5'}
+junyi_copractice 1 check 0.0 cov {0.0: 1.0, 0.05: 1.0, 0.1: 1.0, 0.2: 1.0, 0.3: 1.0} bcv {'argmax': '0.3|hp0.5', 'stepm_graded': '0.3|hp0.5', 'stepm_crisp': '0.3|hop'}

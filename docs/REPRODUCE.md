@@ -1,4 +1,4 @@
-# Reproducing the tables and figures of the DMKD manuscript (release 19.0.0 numbering; see docs/paper_map_dmkd_v2.md)
+# Reproducing the tables and figures of the DMKD manuscript (release 20.0.0 numbering; see docs/paper_map_dmkd_v2.md and v3)
 
 ## Environment
 Python 3.13 on Linux, one CPU core. Pinned versions in `requirements-lock.txt` (install with
@@ -25,6 +25,8 @@ graphs and every result file used in the paper are already in `results/`, so tab
 | Table 5, Table S20 (misspecified worlds) | scripts/v31_misspec.py, v31_misspec_summary.py | results/v31/misspec/, misspec_summary.json | about 45 s per world on one core; 25 worlds | ~1.7 GB per process |
 | Table 8, Table S22, narrow-group rows of Table 7 | scripts/v31_decomp.py | results/v31/decomp.json | ~5 min including reading the log | ~5 GB (chunked Junyi loader) |
 | Table S21 | scripts/v31_narrow.py | results/v31/narrow.json | seconds | <1 GB |
+| Table 5, Table S20 (misspecified worlds, full grid with diagnostics) | scripts/v32_misspec.py, v32_misspec_summary.py | results/v32/misspec/, misspec_summary.json | 35–100 s per world on one core; 100 worlds | ~1.7 GB per process |
+| Table 8 (reach-target rows), Table S23, Section S4.5 | scripts/v32_decomp.py, v32_decomp_summary.py | results/v32/decomp.json | ~2 min per small log, ~5 min per large log | up to ~5 GB |
 
 `docs/paper_map_dmkd_v1.md` and `docs/paper_map_ipm_v3.md` give the item-by-item map of earlier versions. Dated analysis
-plans: docs/v22_preregistration.md to docs/v27_analysis_plan.md and docs/v30_analysis_plan.md; analysis log of release 19.0.0: docs/v31_analysis_log.md.
+plans: docs/v22_preregistration.md to docs/v27_analysis_plan.md and docs/v30_analysis_plan.md; analysis logs of releases 19.0.0 and 20.0.0: docs/v31_analysis_log.md, docs/v32_analysis_log.md.
