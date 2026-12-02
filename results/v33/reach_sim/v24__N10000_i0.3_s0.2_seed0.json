@@ -1,0 +1,118 @@
+{
+ "study": "v24",
+ "world": "N10000_i0.3_s0.2_seed0",
+ "constructions": {
+  "transition": {
+   "folds": [
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 0.9993624481989162,
+      "0.1": 0.9993624481989162,
+      "0.2": 0.9678036340452661,
+      "0.3": 0.9560089257252151
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": 0.05807608639560813,
+       "gain_pop": 0.1056987467619216,
+       "gain_true": 0.33815746363921473
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.02027880199630661,
+       "gain_pop": 0.05182927157046674,
+       "gain_true": 0.012504995438756883
+      }
+     }
+    },
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.2": 0.9703727301688436,
+      "0.3": 0.9582669640012743
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": 0.0549552788255937,
+       "gain_pop": 0.1056987467619216,
+       "gain_true": 0.33815746363921473
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.021413645679564948,
+       "gain_pop": 0.05182927157046674,
+       "gain_true": 0.012504995438756883
+      }
+     }
+    }
+   ]
+  },
+  "copractice": {
+   "folds": [
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": 0.0,
+       "gain_pop": 0.0,
+       "gain_true": 3.043179168957244e-05
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.0564297823978919,
+       "gain_pop": 0.06052087236137342,
+       "gain_true": 0.005362700530849057
+      }
+     }
+    },
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": 0.0,
+       "gain_pop": 0.0,
+       "gain_true": 3.043179168957244e-05
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.05338686069611562,
+       "gain_pop": 0.06052087236137342,
+       "gain_true": 0.005362700530849057
+      }
+     }
+    }
+   ]
+  }
+ }
+}

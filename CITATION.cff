@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "Risk-controlled selection of prerequisite-graph representations from learner logs (code, results and run files)"
-version: 20.0.0
+version: 21.0.0
 doi: 10.5281/zenodo.24493167
 date-released: 2026-12-02
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit

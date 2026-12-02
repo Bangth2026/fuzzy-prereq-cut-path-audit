@@ -1,0 +1,118 @@
+{
+ "study": "v32",
+ "world": "topic_N10000_seed3",
+ "constructions": {
+  "transition": {
+   "folds": [
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 0.9965419679346118,
+      "0.1": 0.9833385727758567,
+      "0.2": 0.9720213769254952,
+      "0.3": 0.9415278214397989
+     },
+     "tau": 0.2,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.2|product",
+       "switched": true,
+       "gain_same": -0.007731385249720585,
+       "gain_pop": -0.013487820809632844,
+       "gain_true": 0.04069994879307254
+      },
+      "crisp|reach95": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "gain_same": 0.0,
+       "gain_pop": 0.0,
+       "gain_true": 0.0
+      }
+     }
+    },
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 0.9968632371392723,
+      "0.1": 0.9830614805520702,
+      "0.2": 0.9711417816813049,
+      "0.3": 0.9416562107904642
+     },
+     "tau": 0.2,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.2|product",
+       "switched": true,
+       "gain_same": -0.008146587586671639,
+       "gain_pop": -0.013487820809632844,
+       "gain_true": 0.04069994879307254
+      },
+      "crisp|reach95": {
+       "choice": "0.2|hop",
+       "switched": false,
+       "gain_same": 0.0,
+       "gain_pop": 0.0,
+       "gain_true": 0.0
+      }
+     }
+    }
+   ]
+  },
+  "copractice": {
+   "folds": [
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": 4.306955237615151e-05,
+       "gain_pop": 6.791797343397299e-05,
+       "gain_true": 2.4035566875857395e-05
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.0002542818223146004,
+       "gain_pop": 0.002527443761171644,
+       "gain_true": 0.00041908010623575853
+      }
+     }
+    },
+    {
+     "coverage": {
+      "0.0": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+     },
+     "tau": 0.3,
+     "selectors": {
+      "graded|reach95": {
+       "choice": "0.3|product",
+       "switched": true,
+       "gain_same": -4.934706329853822e-06,
+       "gain_pop": 6.791797343397299e-05,
+       "gain_true": 2.4035566875857395e-05
+      },
+      "crisp|reach95": {
+       "choice": "0.3|hop",
+       "switched": true,
+       "gain_same": 0.000380198269620019,
+       "gain_pop": 0.002527443761171644,
+       "gain_true": 0.00041908010623575853
+      }
+     }
+    }
+   ]
+  }
+ }
+}
