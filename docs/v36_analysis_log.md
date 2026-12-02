@@ -26,6 +26,6 @@ Answer preservation therefore does not replace stage 1. It is reported as a vari
 * Preservation bound: 0 of 500 folds below target on the other half.
 * Weak-link worlds: the preserved share at tau 0.6 stayed at 0.98-0.99 on transition graphs, because the query events
   follow the curriculum and are answered through strong curriculum links.
-* Real graphs: answer preservation lowered held-out beta by more than 0.001 on none of the twelve graphs (largest loss
+* Real graphs: answer preservation lowered held-out beta against the graded default by more than 0.002 on none of the twelve graphs (largest loss
   0.001, ASSISTments 2015 transition); it kept the unpruned threshold on five transition graphs and chose 0.3 to 0.4 on
   co-practice graphs.
