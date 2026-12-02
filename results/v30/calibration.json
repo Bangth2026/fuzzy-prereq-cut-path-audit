@@ -1,0 +1,906 @@
+{
+ "skipped": [
+  {
+   "file": "N1000_i0.0_s0.2_seed0.json",
+   "construction": "transition",
+   "reason": "fewer than 50 defined pairs",
+   "defined": [
+    29,
+    229
+   ]
+  },
+  {
+   "file": "N1000_i0.0_s0.2_seed0.json",
+   "construction": "copractice",
+   "reason": "fewer than 50 defined pairs",
+   "defined": [
+    29,
+    229
+   ]
+  }
+ ],
+ "cells": {
+  "10000|copractice|argmax": {
+   "selections": 80,
+   "switches": 74,
+   "harm_criterion": 3,
+   "harm_criterion_ci": [
+    0.0078,
+    0.1057
+   ],
+   "harm_true": 21,
+   "harm_true_ci": [
+    0.1704,
+    0.3729
+   ]
+  },
+  "10000|copractice|cert_bonf": {
+   "selections": 80,
+   "switches": 23,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 4,
+   "harm_true_ci": [
+    0.0138,
+    0.1231
+   ]
+  },
+  "10000|copractice|cert_stepdown": {
+   "selections": 80,
+   "switches": 25,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 5,
+   "harm_true_ci": [
+    0.0206,
+    0.1399
+   ]
+  },
+  "10000|copractice|one_se": {
+   "selections": 80,
+   "switches": 45,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 7,
+   "harm_true_ci": [
+    0.0359,
+    0.172
+   ]
+  },
+  "10000|copractice|sign_holm": {
+   "selections": 80,
+   "switches": 21,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 4,
+   "harm_true_ci": [
+    0.0138,
+    0.1231
+   ]
+  },
+  "10000|copractice|stability": {
+   "selections": 80,
+   "switches": 71,
+   "harm_criterion": 5,
+   "harm_criterion_ci": [
+    0.0206,
+    0.1399
+   ],
+   "harm_true": 17,
+   "harm_true_ci": [
+    0.1289,
+    0.3183
+   ]
+  },
+  "10000|copractice|stepm": {
+   "selections": 80,
+   "switches": 32,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 8,
+   "harm_true_ci": [
+    0.0442,
+    0.1876
+   ]
+  },
+  "10000|pooled|argmax": {
+   "selections": 160,
+   "switches": 151,
+   "harm_criterion": 3,
+   "harm_criterion_ci": [
+    0.0039,
+    0.0538
+   ],
+   "harm_true": 55,
+   "harm_true_ci": [
+    0.2706,
+    0.4228
+   ]
+  },
+  "10000|pooled|cert_bonf": {
+   "selections": 160,
+   "switches": 36,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 9,
+   "harm_true_ci": [
+    0.026,
+    0.1041
+   ]
+  },
+  "10000|pooled|cert_stepdown": {
+   "selections": 160,
+   "switches": 42,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 12,
+   "harm_true_ci": [
+    0.0394,
+    0.1273
+   ]
+  },
+  "10000|pooled|one_se": {
+   "selections": 160,
+   "switches": 105,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 32,
+   "harm_true_ci": [
+    0.141,
+    0.2704
+   ]
+  },
+  "10000|pooled|sign_holm": {
+   "selections": 160,
+   "switches": 27,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 5,
+   "harm_true_ci": [
+    0.0102,
+    0.0714
+   ]
+  },
+  "10000|pooled|stability": {
+   "selections": 160,
+   "switches": 149,
+   "harm_criterion": 16,
+   "harm_criterion_ci": [
+    0.0582,
+    0.1573
+   ],
+   "harm_true": 49,
+   "harm_true_ci": [
+    0.2359,
+    0.3839
+   ]
+  },
+  "10000|pooled|stepm": {
+   "selections": 160,
+   "switches": 55,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 15,
+   "harm_true_ci": [
+    0.0534,
+    0.1499
+   ]
+  },
+  "10000|transition|argmax": {
+   "selections": 80,
+   "switches": 77,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 34,
+   "harm_true_ci": [
+    0.3151,
+    0.5406
+   ]
+  },
+  "10000|transition|cert_bonf": {
+   "selections": 80,
+   "switches": 13,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 5,
+   "harm_true_ci": [
+    0.0206,
+    0.1399
+   ]
+  },
+  "10000|transition|cert_stepdown": {
+   "selections": 80,
+   "switches": 17,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 7,
+   "harm_true_ci": [
+    0.0359,
+    0.172
+   ]
+  },
+  "10000|transition|one_se": {
+   "selections": 80,
+   "switches": 60,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 25,
+   "harm_true_ci": [
+    0.2135,
+    0.4259
+   ]
+  },
+  "10000|transition|sign_holm": {
+   "selections": 80,
+   "switches": 6,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0003,
+    0.0677
+   ]
+  },
+  "10000|transition|stability": {
+   "selections": 80,
+   "switches": 78,
+   "harm_criterion": 11,
+   "harm_criterion_ci": [
+    0.0707,
+    0.2327
+   ],
+   "harm_true": 32,
+   "harm_true_ci": [
+    0.292,
+    0.5156
+   ]
+  },
+  "10000|transition|stepm": {
+   "selections": 80,
+   "switches": 23,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 7,
+   "harm_true_ci": [
+    0.0359,
+    0.172
+   ]
+  },
+  "1000|copractice|argmax": {
+   "selections": 76,
+   "switches": 70,
+   "harm_criterion": 22,
+   "harm_criterion_ci": [
+    0.1911,
+    0.4049
+   ],
+   "harm_true": 18,
+   "harm_true_ci": [
+    0.1468,
+    0.3482
+   ]
+  },
+  "1000|copractice|cert_bonf": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|copractice|cert_stepdown": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|copractice|one_se": {
+   "selections": 76,
+   "switches": 24,
+   "harm_criterion": 2,
+   "harm_criterion_ci": [
+    0.0032,
+    0.0918
+   ],
+   "harm_true": 3,
+   "harm_true_ci": [
+    0.0082,
+    0.1111
+   ]
+  },
+  "1000|copractice|sign_holm": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|copractice|stability": {
+   "selections": 76,
+   "switches": 71,
+   "harm_criterion": 29,
+   "harm_criterion_ci": [
+    0.2725,
+    0.5002
+   ],
+   "harm_true": 15,
+   "harm_true_ci": [
+    0.1149,
+    0.3046
+   ]
+  },
+  "1000|copractice|stepm": {
+   "selections": 76,
+   "switches": 3,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0003,
+    0.0711
+   ]
+  },
+  "1000|pooled|argmax": {
+   "selections": 152,
+   "switches": 145,
+   "harm_criterion": 48,
+   "harm_criterion_ci": [
+    0.2429,
+    0.396
+   ],
+   "harm_true": 54,
+   "harm_true_ci": [
+    0.2794,
+    0.4369
+   ]
+  },
+  "1000|pooled|cert_bonf": {
+   "selections": 152,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.024
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.024
+   ]
+  },
+  "1000|pooled|cert_stepdown": {
+   "selections": 152,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.024
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.024
+   ]
+  },
+  "1000|pooled|one_se": {
+   "selections": 152,
+   "switches": 46,
+   "harm_criterion": 9,
+   "harm_criterion_ci": [
+    0.0274,
+    0.1094
+   ],
+   "harm_true": 13,
+   "harm_true_ci": [
+    0.0463,
+    0.1418
+   ]
+  },
+  "1000|pooled|sign_holm": {
+   "selections": 152,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.024
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.024
+   ]
+  },
+  "1000|pooled|stability": {
+   "selections": 152,
+   "switches": 144,
+   "harm_criterion": 55,
+   "harm_criterion_ci": [
+    0.2856,
+    0.4436
+   ],
+   "harm_true": 45,
+   "harm_true_ci": [
+    0.2248,
+    0.3754
+   ]
+  },
+  "1000|pooled|stepm": {
+   "selections": 152,
+   "switches": 3,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.024
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0002,
+    0.0361
+   ]
+  },
+  "1000|transition|argmax": {
+   "selections": 76,
+   "switches": 75,
+   "harm_criterion": 26,
+   "harm_criterion_ci": [
+    0.2371,
+    0.4599
+   ],
+   "harm_true": 36,
+   "harm_true_ci": [
+    0.3579,
+    0.5916
+   ]
+  },
+  "1000|transition|cert_bonf": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|transition|cert_stepdown": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|transition|one_se": {
+   "selections": 76,
+   "switches": 22,
+   "harm_criterion": 7,
+   "harm_criterion_ci": [
+    0.0378,
+    0.1806
+   ],
+   "harm_true": 10,
+   "harm_true_ci": [
+    0.0649,
+    0.2287
+   ]
+  },
+  "1000|transition|sign_holm": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "1000|transition|stability": {
+   "selections": 76,
+   "switches": 73,
+   "harm_criterion": 26,
+   "harm_criterion_ci": [
+    0.2371,
+    0.4599
+   ],
+   "harm_true": 30,
+   "harm_true_ci": [
+    0.2844,
+    0.5135
+   ]
+  },
+  "1000|transition|stepm": {
+   "selections": 76,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0474
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0474
+   ]
+  },
+  "3000|copractice|argmax": {
+   "selections": 80,
+   "switches": 68,
+   "harm_criterion": 4,
+   "harm_criterion_ci": [
+    0.0138,
+    0.1231
+   ],
+   "harm_true": 18,
+   "harm_true_ci": [
+    0.1391,
+    0.3321
+   ]
+  },
+  "3000|copractice|cert_bonf": {
+   "selections": 80,
+   "switches": 1,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0451
+   ]
+  },
+  "3000|copractice|cert_stepdown": {
+   "selections": 80,
+   "switches": 3,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0451
+   ]
+  },
+  "3000|copractice|one_se": {
+   "selections": 80,
+   "switches": 39,
+   "harm_criterion": 1,
+   "harm_criterion_ci": [
+    0.0003,
+    0.0677
+   ],
+   "harm_true": 9,
+   "harm_true_ci": [
+    0.0528,
+    0.2028
+   ]
+  },
+  "3000|copractice|sign_holm": {
+   "selections": 80,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0451
+   ]
+  },
+  "3000|copractice|stability": {
+   "selections": 80,
+   "switches": 66,
+   "harm_criterion": 16,
+   "harm_criterion_ci": [
+    0.1189,
+    0.3044
+   ],
+   "harm_true": 11,
+   "harm_true_ci": [
+    0.0707,
+    0.2327
+   ]
+  },
+  "3000|copractice|stepm": {
+   "selections": 80,
+   "switches": 16,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 2,
+   "harm_true_ci": [
+    0.003,
+    0.0874
+   ]
+  },
+  "3000|pooled|argmax": {
+   "selections": 160,
+   "switches": 143,
+   "harm_criterion": 12,
+   "harm_criterion_ci": [
+    0.0394,
+    0.1273
+   ],
+   "harm_true": 63,
+   "harm_true_ci": [
+    0.3175,
+    0.474
+   ]
+  },
+  "3000|pooled|cert_bonf": {
+   "selections": 160,
+   "switches": 2,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0002,
+    0.0343
+   ]
+  },
+  "3000|pooled|cert_stepdown": {
+   "selections": 160,
+   "switches": 5,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0002,
+    0.0343
+   ]
+  },
+  "3000|pooled|one_se": {
+   "selections": 160,
+   "switches": 90,
+   "harm_criterion": 1,
+   "harm_criterion_ci": [
+    0.0002,
+    0.0343
+   ],
+   "harm_true": 38,
+   "harm_true_ci": [
+    0.1739,
+    0.3111
+   ]
+  },
+  "3000|pooled|sign_holm": {
+   "selections": 160,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0228
+   ]
+  },
+  "3000|pooled|stability": {
+   "selections": 160,
+   "switches": 144,
+   "harm_criterion": 25,
+   "harm_criterion_ci": [
+    0.1037,
+    0.222
+   ],
+   "harm_true": 60,
+   "harm_true_ci": [
+    0.2998,
+    0.4549
+   ]
+  },
+  "3000|pooled|stepm": {
+   "selections": 160,
+   "switches": 24,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0228
+   ],
+   "harm_true": 7,
+   "harm_true_ci": [
+    0.0178,
+    0.0881
+   ]
+  },
+  "3000|transition|argmax": {
+   "selections": 80,
+   "switches": 75,
+   "harm_criterion": 8,
+   "harm_criterion_ci": [
+    0.0442,
+    0.1876
+   ],
+   "harm_true": 45,
+   "harm_true_ci": [
+    0.447,
+    0.6732
+   ]
+  },
+  "3000|transition|cert_bonf": {
+   "selections": 80,
+   "switches": 1,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0003,
+    0.0677
+   ]
+  },
+  "3000|transition|cert_stepdown": {
+   "selections": 80,
+   "switches": 2,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 1,
+   "harm_true_ci": [
+    0.0003,
+    0.0677
+   ]
+  },
+  "3000|transition|one_se": {
+   "selections": 80,
+   "switches": 51,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 29,
+   "harm_true_ci": [
+    0.2579,
+    0.4776
+   ]
+  },
+  "3000|transition|sign_holm": {
+   "selections": 80,
+   "switches": 0,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 0,
+   "harm_true_ci": [
+    0.0,
+    0.0451
+   ]
+  },
+  "3000|transition|stability": {
+   "selections": 80,
+   "switches": 78,
+   "harm_criterion": 9,
+   "harm_criterion_ci": [
+    0.0528,
+    0.2028
+   ],
+   "harm_true": 49,
+   "harm_true_ci": [
+    0.497,
+    0.7194
+   ]
+  },
+  "3000|transition|stepm": {
+   "selections": 80,
+   "switches": 8,
+   "harm_criterion": 0,
+   "harm_criterion_ci": [
+    0.0,
+    0.0451
+   ],
+   "harm_true": 5,
+   "harm_true_ci": [
+    0.0206,
+    0.1399
+   ]
+  }
+ }
+}

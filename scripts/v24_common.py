@@ -79,7 +79,7 @@ def block_of(uid, G):
     return int(hashlib.md5(("blk" + str(uid)).encode()).hexdigest()[:8], 16) % G
 
 
-def beta_blocks(d, node_index, users, pairs, G=200, centring="mean", nset="all"):
+def beta_blocks(d, node_index, users, pairs, G=200, centring="mean", nset="all", min_group=30):
     """Per pair and learner block: nP, sP, nN, sN of Eq. (1) on the learners ``users``.
     centring: 'mean' (learner mean first-response correctness, b included) or 'loo' (b excluded).
     nset: 'all' (no response on a before f(b)) or 'later' (responded to a after f(b)).
@@ -141,7 +141,7 @@ def beta_blocks(d, node_index, users, pairs, G=200, centring="mean", nset="all")
     else:
         nN, sN = nL, sL
     NP, NN = nP.sum(1), nN.sum(1)
-    ok = (NP >= 30) & (NN >= 30)
+    ok = (NP >= min_group) & (NN >= min_group)
     with np.errstate(invalid="ignore", divide="ignore"):
         beta = sP.sum(1) / NP - sN.sum(1) / NN
     return {"nP": nP, "sP": sP, "nN": nN, "sN": sN, "beta": np.where(ok, beta, np.nan), "ok": ok}
