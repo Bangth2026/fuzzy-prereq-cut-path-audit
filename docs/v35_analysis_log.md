@@ -23,7 +23,7 @@ Written while the analyses of docs/v35_analysis_plan.md (commit 7551292) ran, 2 
   never failed the check of the plan (0 of 500 folds below target on the other half).
 * Weak-link worlds: no rule beat the declared default; stage 1 and both reach rules lowered the true score in 28 to 46
   of 80 selections.
-* Real logs: at the 95% target, stage 1 kept the unpruned threshold on all six transition graphs; on co-practice
+* Real logs: at the 95% target, stage 1 kept the unpruned threshold on five of six transition graphs (it pruned ASSISTments 2015 transition to 0.2, which lowered beta on the evaluation half); on co-practice
   graphs it pruned to 0.5 or 0.6, which lowered beta on the evaluation half on five of six graphs and the crowd
   correlation on Junyi (-0.155).
 

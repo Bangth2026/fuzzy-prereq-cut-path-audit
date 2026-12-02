@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
-title: "Selecting prerequisite-graph representations without labels: certified abstention against a reachability rule (code, results and run files)"
-version: 22.0.0
+title: "Pruning prerequisite graphs mined from learner logs by certified query coverage (code, results and run files)"
+version: 23.0.0
 doi: 10.5281/zenodo.24493167
 date-released: 2026-12-02
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit
@@ -14,7 +14,7 @@ authors:
     email: truonghaibang@tdtu.edu.vn
 preferred-citation:
   type: article
-  title: "Selecting prerequisite-graph representations without labels: certified abstention against a reachability rule"
+  title: "Pruning prerequisite graphs mined from learner logs by certified query coverage"
   journal: "Data Mining and Knowledge Discovery"
   year: 2026
   notes: submitted
