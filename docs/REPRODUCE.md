@@ -1,4 +1,4 @@
-# Reproducing the tables and figures of the DMKD manuscript
+# Reproducing the tables and figures of the DMKD manuscript (release 19.0.0 numbering; see docs/paper_map_dmkd_v2.md)
 
 ## Environment
 Python 3.13 on Linux, one CPU core. Pinned versions in `requirements-lock.txt` (install with
@@ -15,12 +15,16 @@ graphs and every result file used in the paper are already in `results/`, so tab
 |---|---|---|---|---|
 | Table 2 (graphs) | scripts/v24_selection.py | results/v24/selection.json | 2–6 min per graph | up to ~12 GB (Junyi, ASSISTments 2012) |
 | Table 3 (simulation), Table S19 | scripts/v24_coverage.py, scripts/v30_calibration.py | results/v24/coverage/, results/v30/calibration.json | ~3 h for 120 worlds; seconds for the tabulation | ~4 GB |
-| Tables 4–5 (BCV, crowd), Figs. 2–3 | scripts/v24_tables.py, v24_table3.py, v26_figures.py | results/v24/tables.json, table3.json | minutes | <2 GB |
-| Table 6 (proxy sensitivity) | v24_selection.py, v23_selection.py, v26_junyi.py, v30_mingroup.py | results/v24, v23, v26/junyi.json, v30/mingroup.json | ~10 min (min-group) | ~8 GB |
-| Table 7 (prerequisite recommendation) | scripts/v24_prereq.py | results/v24/prereq.json | minutes | <2 GB |
-| Table 8 (Wikispeedia) | scripts/v22_wikispeedia.py | results/v22/wikispeedia.json | minutes | <2 GB |
-| Table 9, Tables S15–S18 (MovieLens-1M) | v26_movielens.py, v27_movielens.py, v28_small_samples_1se.py | results/v26–v28/movielens.json | ~2 min main, ~3 min per burst graph | ~3 GB |
+| Tables 6–7 (BCV, crowd), Fig. 4 | scripts/v24_tables.py, v24_table3.py, v26_figures.py | results/v24/tables.json, table3.json | minutes | <2 GB |
+| Table 9 (proxy sensitivity) | v24_selection.py, v23_selection.py, v26_junyi.py, v30_mingroup.py | results/v24, v23, v26/junyi.json, v30/mingroup.json | ~10 min (min-group) | ~8 GB |
+| Table 10 (prerequisite recommendation) | scripts/v24_prereq.py | results/v24/prereq.json | minutes | <2 GB |
+| Table 11 (Wikispeedia) | scripts/v22_wikispeedia.py | results/v22/wikispeedia.json | minutes | <2 GB |
+| Table 12, Tables S15–S18 (MovieLens-1M) | v26_movielens.py, v27_movielens.py, v28_small_samples_1se.py | results/v26–v28/movielens.json | ~2 min main, ~3 min per burst graph | ~3 GB |
 | Tables S4b–S4e (bootstrap checks) | v26_violation.py, v26_blocks.py, v27_blocks.py, v30_bootstrap_sensitivity.py | results/v26–v30 | ~5 min each | ~6 GB |
+| Table 3 all-pairs column, Table 4, Fig. 3, Section S3.1 | scripts/v31_power.py, v31_figures.py | results/v31/power.json | seconds | <1 GB |
+| Table 5, Table S20 (misspecified worlds) | scripts/v31_misspec.py, v31_misspec_summary.py | results/v31/misspec/, misspec_summary.json | about 45 s per world on one core; 25 worlds | ~1.7 GB per process |
+| Table 8, Table S22, narrow-group rows of Table 7 | scripts/v31_decomp.py | results/v31/decomp.json | ~5 min including reading the log | ~5 GB (chunked Junyi loader) |
+| Table S21 | scripts/v31_narrow.py | results/v31/narrow.json | seconds | <1 GB |
 
 `docs/paper_map_dmkd_v1.md` and `docs/paper_map_ipm_v3.md` give the item-by-item map of earlier versions. Dated analysis
-plans: docs/v22_preregistration.md to docs/v27_analysis_plan.md and docs/v30_analysis_plan.md.
+plans: docs/v22_preregistration.md to docs/v27_analysis_plan.md and docs/v30_analysis_plan.md; analysis log of release 19.0.0: docs/v31_analysis_log.md.

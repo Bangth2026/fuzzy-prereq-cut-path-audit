@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "Risk-controlled selection of weighted graph representations from behavioural logs (code, results and run files)"
-version: 18.0.0
+version: 19.0.0
 doi: 10.5281/zenodo.24493167
-date-released: 2026-11-30
+date-released: 2026-12-02
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit
 license: MIT
 authors:
@@ -14,8 +14,8 @@ authors:
     email: truonghaibang@siu.edu.vn
 preferred-citation:
   type: article
-  title: "Selecting how to store a log-built prerequisite graph without expert labels"
-  journal: Information Processing & Management
+  title: "Risk-controlled selection of weighted graph representations from behavioural logs"
+  journal: "Data Mining and Knowledge Discovery"
   year: 2026
   notes: submitted
   authors:

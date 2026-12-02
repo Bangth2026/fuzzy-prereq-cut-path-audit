@@ -1,0 +1,2468 @@
+{
+ "n_rows": 3304,
+ "by_N": {
+  "1000": {
+   "argmax": {
+    "selections": 152,
+    "switches": 145,
+    "power_true": 0.5986842105263158,
+    "power_true_ci": [
+     0.5161745927445934,
+     0.6772684348179787
+    ],
+    "tp_true": 91,
+    "power_criterion_allpairs": 0.40131578947368424,
+    "tp_criterion_allpairs": 61,
+    "tp_criterion_samepairs": 97,
+    "true_positive_share_of_switches": 0.6275862068965518,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.5986842105263158,
+    "harm_allpairs": 84,
+    "harm_allpairs_ci": [
+     0.469935107117265,
+     0.6332359894464151
+    ],
+    "mean_gain_true": -0.013113391345241787
+   },
+   "stability": {
+    "selections": 152,
+    "switches": 144,
+    "power_true": 0.6513157894736842,
+    "power_true_ci": [
+     0.5698829350311769,
+     0.7267211485510017
+    ],
+    "tp_true": 99,
+    "power_criterion_allpairs": 0.375,
+    "tp_criterion_allpairs": 57,
+    "tp_criterion_samepairs": 89,
+    "true_positive_share_of_switches": 0.6875,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.6513157894736842,
+    "harm_allpairs": 87,
+    "harm_allpairs_ci": [
+     0.4896682346294859,
+     0.6521913114785702
+    ],
+    "mean_gain_true": 0.005601420588011844
+   },
+   "one_se": {
+    "selections": 152,
+    "switches": 46,
+    "power_true": 0.21710526315789475,
+    "power_true_ci": [
+     0.15440542327105938,
+     0.2911630746417069
+    ],
+    "tp_true": 33,
+    "power_criterion_allpairs": 0.15789473684210525,
+    "tp_criterion_allpairs": 24,
+    "tp_criterion_samepairs": 37,
+    "true_positive_share_of_switches": 0.717391304347826,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.21710526315789475,
+    "harm_allpairs": 22,
+    "harm_allpairs_ci": [
+     0.09298269747340548,
+     0.210894963095856
+    ],
+    "mean_gain_true": 0.004560775180176771
+   },
+   "sign_holm": {
+    "selections": 152,
+    "switches": 0,
+    "power_true": 0.0,
+    "power_true_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "tp_true": 0,
+    "power_criterion_allpairs": 0.0,
+    "tp_criterion_allpairs": 0,
+    "tp_criterion_samepairs": 0,
+    "true_positive_share_of_switches": null,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.0,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "mean_gain_true": 0.0
+   },
+   "cert_bonf": {
+    "selections": 152,
+    "switches": 0,
+    "power_true": 0.0,
+    "power_true_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "tp_true": 0,
+    "power_criterion_allpairs": 0.0,
+    "tp_criterion_allpairs": 0,
+    "tp_criterion_samepairs": 0,
+    "true_positive_share_of_switches": null,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.0,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "mean_gain_true": 0.0
+   },
+   "cert_stepdown": {
+    "selections": 152,
+    "switches": 0,
+    "power_true": 0.0,
+    "power_true_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "tp_true": 0,
+    "power_criterion_allpairs": 0.0,
+    "tp_criterion_allpairs": 0,
+    "tp_criterion_samepairs": 0,
+    "true_positive_share_of_switches": null,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.0,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.02397682090379162
+    ],
+    "mean_gain_true": 0.0
+   },
+   "stepm": {
+    "selections": 152,
+    "switches": 3,
+    "power_true": 0.013157894736842105,
+    "power_true_ci": [
+     0.0015974732016119386,
+     0.04672092197222375
+    ],
+    "tp_true": 2,
+    "power_criterion_allpairs": 0.013157894736842105,
+    "tp_criterion_allpairs": 2,
+    "tp_criterion_samepairs": 3,
+    "true_positive_share_of_switches": 0.6666666666666666,
+    "selections_with_true_improvement_available": 152,
+    "power_true_given_available": 0.013157894736842105,
+    "harm_allpairs": 1,
+    "harm_allpairs_ci": [
+     0.00016655065511189234,
+     0.03610903373746595
+    ],
+    "mean_gain_true": 0.0015370471042537774
+   }
+  },
+  "3000": {
+   "argmax": {
+    "selections": 160,
+    "switches": 143,
+    "power_true": 0.5,
+    "power_true_ci": [
+     0.42003981562334586,
+     0.5799601843766542
+    ],
+    "tp_true": 80,
+    "power_criterion_allpairs": 0.65,
+    "tp_criterion_allpairs": 104,
+    "tp_criterion_samepairs": 131,
+    "true_positive_share_of_switches": 0.5594405594405595,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.5,
+    "harm_allpairs": 39,
+    "harm_allpairs_ci": [
+     0.17943196085952418,
+     0.3178101529107892
+    ],
+    "mean_gain_true": -0.014595476169111919
+   },
+   "stability": {
+    "selections": 160,
+    "switches": 144,
+    "power_true": 0.525,
+    "power_true_ci": [
+     0.4446636559070098,
+     0.6043932264647105
+    ],
+    "tp_true": 84,
+    "power_criterion_allpairs": 0.56875,
+    "tp_criterion_allpairs": 91,
+    "tp_criterion_samepairs": 119,
+    "true_positive_share_of_switches": 0.5833333333333334,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.525,
+    "harm_allpairs": 53,
+    "harm_allpairs_ci": [
+     0.2589562240506958,
+     0.40992840070559405
+    ],
+    "mean_gain_true": 0.012757211613561917
+   },
+   "one_se": {
+    "selections": 160,
+    "switches": 90,
+    "power_true": 0.325,
+    "power_true_ci": [
+     0.2531740940008716,
+     0.4034486314543638
+    ],
+    "tp_true": 52,
+    "power_criterion_allpairs": 0.45625,
+    "tp_criterion_allpairs": 73,
+    "tp_criterion_samepairs": 89,
+    "true_positive_share_of_switches": 0.5777777777777777,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.325,
+    "harm_allpairs": 17,
+    "harm_allpairs_ci": [
+     0.063124321308236,
+     0.16466122094009042
+    ],
+    "mean_gain_true": -0.005912695983262183
+   },
+   "sign_holm": {
+    "selections": 160,
+    "switches": 0,
+    "power_true": 0.0,
+    "power_true_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "tp_true": 0,
+    "power_criterion_allpairs": 0.0,
+    "tp_criterion_allpairs": 0,
+    "tp_criterion_samepairs": 0,
+    "true_positive_share_of_switches": null,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.0,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.0
+   },
+   "cert_bonf": {
+    "selections": 160,
+    "switches": 2,
+    "power_true": 0.00625,
+    "power_true_ci": [
+     0.00015822378119882154,
+     0.034329329684141444
+    ],
+    "tp_true": 1,
+    "power_criterion_allpairs": 0.0125,
+    "tp_criterion_allpairs": 2,
+    "tp_criterion_samepairs": 2,
+    "true_positive_share_of_switches": 0.5,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.00625,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": -3.3786837035817196e-05
+   },
+   "cert_stepdown": {
+    "selections": 160,
+    "switches": 5,
+    "power_true": 0.025,
+    "power_true_ci": [
+     0.006852742733543749,
+     0.0627706079546557
+    ],
+    "tp_true": 4,
+    "power_criterion_allpairs": 0.03125,
+    "tp_criterion_allpairs": 5,
+    "tp_criterion_samepairs": 5,
+    "true_positive_share_of_switches": 0.8,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.025,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.002612997750765748
+   },
+   "stepm": {
+    "selections": 160,
+    "switches": 24,
+    "power_true": 0.10625,
+    "power_true_ci": [
+     0.063124321308236,
+     0.16466122094009042
+    ],
+    "tp_true": 17,
+    "power_criterion_allpairs": 0.1375,
+    "tp_criterion_allpairs": 22,
+    "tp_criterion_samepairs": 24,
+    "true_positive_share_of_switches": 0.7083333333333334,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.10625,
+    "harm_allpairs": 2,
+    "harm_allpairs_ci": [
+     0.0015174091031877376,
+     0.04442303443091137
+    ],
+    "mean_gain_true": 0.003984424943474637
+   }
+  },
+  "10000": {
+   "argmax": {
+    "selections": 160,
+    "switches": 151,
+    "power_true": 0.6,
+    "power_true_ci": [
+     0.5196927103563289,
+     0.6765313222881966
+    ],
+    "tp_true": 96,
+    "power_criterion_allpairs": 0.8625,
+    "tp_criterion_allpairs": 138,
+    "tp_criterion_samepairs": 148,
+    "true_positive_share_of_switches": 0.6357615894039735,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.6,
+    "harm_allpairs": 13,
+    "harm_allpairs_ci": [
+     0.04397153042990642,
+     0.13493233882257594
+    ],
+    "mean_gain_true": 0.028337040507285395
+   },
+   "stability": {
+    "selections": 160,
+    "switches": 149,
+    "power_true": 0.625,
+    "power_true_ci": [
+     0.5451000963854968,
+     0.7001771999400461
+    ],
+    "tp_true": 100,
+    "power_criterion_allpairs": 0.78125,
+    "tp_criterion_allpairs": 125,
+    "tp_criterion_samepairs": 133,
+    "true_positive_share_of_switches": 0.6711409395973155,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.625,
+    "harm_allpairs": 24,
+    "harm_allpairs_ci": [
+     0.09853388973943546,
+     0.21491830252908625
+    ],
+    "mean_gain_true": 0.019154535290397956
+   },
+   "one_se": {
+    "selections": 160,
+    "switches": 105,
+    "power_true": 0.45625,
+    "power_true_ci": [
+     0.3774076811951774,
+     0.5367429799811371
+    ],
+    "tp_true": 73,
+    "power_criterion_allpairs": 0.6125,
+    "tp_criterion_allpairs": 98,
+    "tp_criterion_samepairs": 105,
+    "true_positive_share_of_switches": 0.6952380952380952,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.45625,
+    "harm_allpairs": 7,
+    "harm_allpairs_ci": [
+     0.017768098146851808,
+     0.08806210329219001
+    ],
+    "mean_gain_true": 0.032449688660433906
+   },
+   "sign_holm": {
+    "selections": 160,
+    "switches": 27,
+    "power_true": 0.1375,
+    "power_true_ci": [
+     0.0882193301711117,
+     0.20074600519257016
+    ],
+    "tp_true": 22,
+    "power_criterion_allpairs": 0.16875,
+    "tp_criterion_allpairs": 27,
+    "tp_criterion_samepairs": 27,
+    "true_positive_share_of_switches": 0.8148148148148148,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.1375,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.006426569945050147
+   },
+   "cert_bonf": {
+    "selections": 160,
+    "switches": 36,
+    "power_true": 0.16875,
+    "power_true_ci": [
+     0.11425047291846535,
+     0.23594309116503084
+    ],
+    "tp_true": 27,
+    "power_criterion_allpairs": 0.225,
+    "tp_criterion_allpairs": 36,
+    "tp_criterion_samepairs": 36,
+    "true_positive_share_of_switches": 0.75,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.16875,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.01022395004136269
+   },
+   "cert_stepdown": {
+    "selections": 160,
+    "switches": 42,
+    "power_true": 0.1875,
+    "power_true_ci": [
+     0.1302258088343286,
+     0.25671948217623974
+    ],
+    "tp_true": 30,
+    "power_criterion_allpairs": 0.2625,
+    "tp_criterion_allpairs": 42,
+    "tp_criterion_samepairs": 42,
+    "true_positive_share_of_switches": 0.7142857142857143,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.1875,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.011879490009136184
+   },
+   "stepm": {
+    "selections": 160,
+    "switches": 55,
+    "power_true": 0.25,
+    "power_true_ci": [
+     0.18500202779613528,
+     0.324498068455759
+    ],
+    "tp_true": 40,
+    "power_criterion_allpairs": 0.34375,
+    "tp_criterion_allpairs": 55,
+    "tp_criterion_samepairs": 55,
+    "true_positive_share_of_switches": 0.7272727272727273,
+    "selections_with_true_improvement_available": 160,
+    "power_true_given_available": 0.25,
+    "harm_allpairs": 0,
+    "harm_allpairs_ci": [
+     0.0,
+     0.022791749455466522
+    ],
+    "mean_gain_true": 0.01351863172009804
+   }
+  }
+ },
+ "by_gstar": {
+  "1000": {
+   "<=0": {
+    "argmax": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stability": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "one_se": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "sign_holm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_bonf": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stepm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 12,
+     "true_improving_switches": 5,
+     "power": 0.4166666666666667,
+     "ci": [
+      0.15165222980843013,
+      0.7233303143178942
+     ]
+    },
+    "stability": {
+     "selections": 12,
+     "true_improving_switches": 6,
+     "power": 0.5,
+     "ci": [
+      0.21094463823929666,
+      0.7890553617607033
+     ]
+    },
+    "one_se": {
+     "selections": 12,
+     "true_improving_switches": 1,
+     "power": 0.08333333333333333,
+     "ci": [
+      0.0021075932318602264,
+      0.38479616515094406
+     ]
+    },
+    "sign_holm": {
+     "selections": 12,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2646484693970512
+     ]
+    },
+    "cert_bonf": {
+     "selections": 12,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2646484693970512
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 12,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2646484693970512
+     ]
+    },
+    "stepm": {
+     "selections": 12,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2646484693970512
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 42,
+     "true_improving_switches": 18,
+     "power": 0.42857142857142855,
+     "ci": [
+      0.2772067477996278,
+      0.5903887292371299
+     ]
+    },
+    "stability": {
+     "selections": 42,
+     "true_improving_switches": 18,
+     "power": 0.42857142857142855,
+     "ci": [
+      0.2772067477996278,
+      0.5903887292371299
+     ]
+    },
+    "one_se": {
+     "selections": 42,
+     "true_improving_switches": 7,
+     "power": 0.16666666666666666,
+     "ci": [
+      0.06974066365567509,
+      0.3136408668806712
+     ]
+    },
+    "sign_holm": {
+     "selections": 42,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08408385494035513
+     ]
+    },
+    "cert_bonf": {
+     "selections": 42,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08408385494035513
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 42,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08408385494035513
+     ]
+    },
+    "stepm": {
+     "selections": 42,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08408385494035513
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 54,
+     "true_improving_switches": 37,
+     "power": 0.6851851851851852,
+     "ci": [
+      0.5444760051271571,
+      0.8047605889968085
+     ]
+    },
+    "stability": {
+     "selections": 54,
+     "true_improving_switches": 38,
+     "power": 0.7037037037037037,
+     "ci": [
+      0.563909270702599,
+      0.8202196254887402
+     ]
+    },
+    "one_se": {
+     "selections": 54,
+     "true_improving_switches": 12,
+     "power": 0.2222222222222222,
+     "ci": [
+      0.1204357825910988,
+      0.3559990942133481
+     ]
+    },
+    "sign_holm": {
+     "selections": 54,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "cert_bonf": {
+     "selections": 54,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 54,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "stepm": {
+     "selections": 54,
+     "true_improving_switches": 1,
+     "power": 0.018518518518518517,
+     "ci": [
+      0.0004687384038179604,
+      0.09891515950785125
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 44,
+     "true_improving_switches": 31,
+     "power": 0.7045454545454546,
+     "ci": [
+      0.5479781519159446,
+      0.8323560187713236
+     ]
+    },
+    "stability": {
+     "selections": 44,
+     "true_improving_switches": 37,
+     "power": 0.8409090909090909,
+     "ci": [
+      0.6993467862283121,
+      0.9335565387971044
+     ]
+    },
+    "one_se": {
+     "selections": 44,
+     "true_improving_switches": 13,
+     "power": 0.29545454545454547,
+     "ci": [
+      0.1676439812286764,
+      0.45202184808405527
+     ]
+    },
+    "sign_holm": {
+     "selections": 44,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "cert_bonf": {
+     "selections": 44,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 44,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "stepm": {
+     "selections": 44,
+     "true_improving_switches": 1,
+     "power": 0.022727272727272728,
+     "ci": [
+      0.0005752392133630829,
+      0.12024158220634734
+     ]
+    }
+   }
+  },
+  "3000": {
+   "<=0": {
+    "argmax": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stability": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "one_se": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "sign_holm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_bonf": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stepm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 8,
+     "true_improving_switches": 4,
+     "power": 0.5,
+     "ci": [
+      0.15701277048705795,
+      0.842987229512942
+     ]
+    },
+    "stability": {
+     "selections": 8,
+     "true_improving_switches": 4,
+     "power": 0.5,
+     "ci": [
+      0.15701277048705795,
+      0.842987229512942
+     ]
+    },
+    "one_se": {
+     "selections": 8,
+     "true_improving_switches": 2,
+     "power": 0.25,
+     "ci": [
+      0.031854026249944226,
+      0.6508557944128242
+     ]
+    },
+    "sign_holm": {
+     "selections": 8,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3694166475528192
+     ]
+    },
+    "cert_bonf": {
+     "selections": 8,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3694166475528192
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 8,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3694166475528192
+     ]
+    },
+    "stepm": {
+     "selections": 8,
+     "true_improving_switches": 1,
+     "power": 0.125,
+     "ci": [
+      0.0031597235312519063,
+      0.5265096708752065
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 24,
+     "true_improving_switches": 15,
+     "power": 0.625,
+     "ci": [
+      0.405936384007944,
+      0.8120070718039977
+     ]
+    },
+    "stability": {
+     "selections": 24,
+     "true_improving_switches": 8,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.15630228570913526,
+      0.5532196156596481
+     ]
+    },
+    "one_se": {
+     "selections": 24,
+     "true_improving_switches": 6,
+     "power": 0.25,
+     "ci": [
+      0.09773040947453301,
+      0.46711280242266934
+     ]
+    },
+    "sign_holm": {
+     "selections": 24,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "cert_bonf": {
+     "selections": 24,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 24,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "stepm": {
+     "selections": 24,
+     "true_improving_switches": 2,
+     "power": 0.08333333333333333,
+     "ci": [
+      0.010256341281250149,
+      0.26997280155760356
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 54,
+     "true_improving_switches": 20,
+     "power": 0.37037037037037035,
+     "ci": [
+      0.24290699628835272,
+      0.5125826070008128
+     ]
+    },
+    "stability": {
+     "selections": 54,
+     "true_improving_switches": 21,
+     "power": 0.3888888888888889,
+     "ci": [
+      0.25919827223308073,
+      0.5312122486789042
+     ]
+    },
+    "one_se": {
+     "selections": 54,
+     "true_improving_switches": 14,
+     "power": 0.25925925925925924,
+     "ci": [
+      0.14957666734445918,
+      0.3965447024070752
+     ]
+    },
+    "sign_holm": {
+     "selections": 54,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "cert_bonf": {
+     "selections": 54,
+     "true_improving_switches": 1,
+     "power": 0.018518518518518517,
+     "ci": [
+      0.0004687384038179604,
+      0.09891515950785125
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 54,
+     "true_improving_switches": 1,
+     "power": 0.018518518518518517,
+     "ci": [
+      0.0004687384038179604,
+      0.09891515950785125
+     ]
+    },
+    "stepm": {
+     "selections": 54,
+     "true_improving_switches": 6,
+     "power": 0.1111111111111111,
+     "ci": [
+      0.04188376357785401,
+      0.22631316262996562
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 74,
+     "true_improving_switches": 41,
+     "power": 0.5540540540540541,
+     "ci": [
+      0.43389416246283696,
+      0.6697531813687513
+     ]
+    },
+    "stability": {
+     "selections": 74,
+     "true_improving_switches": 51,
+     "power": 0.6891891891891891,
+     "ci": [
+      0.5709528209561199,
+      0.7917364731619986
+     ]
+    },
+    "one_se": {
+     "selections": 74,
+     "true_improving_switches": 30,
+     "power": 0.40540540540540543,
+     "ci": [
+      0.2927255491831942,
+      0.5258980395448656
+     ]
+    },
+    "sign_holm": {
+     "selections": 74,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.04862761623798953
+     ]
+    },
+    "cert_bonf": {
+     "selections": 74,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.04862761623798953
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 74,
+     "true_improving_switches": 3,
+     "power": 0.04054054054054054,
+     "ci": [
+      0.008439756370764473,
+      0.11393725674656267
+     ]
+    },
+    "stepm": {
+     "selections": 74,
+     "true_improving_switches": 8,
+     "power": 0.10810810810810811,
+     "ci": [
+      0.04784399039492812,
+      0.201950136231846
+     ]
+    }
+   }
+  },
+  "10000": {
+   "<=0": {
+    "argmax": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stability": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "one_se": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "sign_holm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_bonf": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "stepm": {
+     "selections": 0,
+     "true_improving_switches": 0,
+     "power": null,
+     "ci": [
+      null,
+      null
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 6,
+     "true_improving_switches": 2,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.043271868292741676,
+      0.7772219044964879
+     ]
+    },
+    "stability": {
+     "selections": 6,
+     "true_improving_switches": 4,
+     "power": 0.6666666666666666,
+     "ci": [
+      0.22277809550351213,
+      0.9567281317072583
+     ]
+    },
+    "one_se": {
+     "selections": 6,
+     "true_improving_switches": 2,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.043271868292741676,
+      0.7772219044964879
+     ]
+    },
+    "sign_holm": {
+     "selections": 6,
+     "true_improving_switches": 2,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.043271868292741676,
+      0.7772219044964879
+     ]
+    },
+    "cert_bonf": {
+     "selections": 6,
+     "true_improving_switches": 1,
+     "power": 0.16666666666666666,
+     "ci": [
+      0.00421074451448947,
+      0.6412345789976748
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 6,
+     "true_improving_switches": 2,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.043271868292741676,
+      0.7772219044964879
+     ]
+    },
+    "stepm": {
+     "selections": 6,
+     "true_improving_switches": 1,
+     "power": 0.16666666666666666,
+     "ci": [
+      0.00421074451448947,
+      0.6412345789976748
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 14,
+     "true_improving_switches": 5,
+     "power": 0.35714285714285715,
+     "ci": [
+      0.1275984298591596,
+      0.6486198893840083
+     ]
+    },
+    "stability": {
+     "selections": 14,
+     "true_improving_switches": 8,
+     "power": 0.5714285714285714,
+     "ci": [
+      0.28860940003830743,
+      0.8233889100178821
+     ]
+    },
+    "one_se": {
+     "selections": 14,
+     "true_improving_switches": 3,
+     "power": 0.21428571428571427,
+     "ci": [
+      0.046579287889867274,
+      0.5079756770484718
+     ]
+    },
+    "sign_holm": {
+     "selections": 14,
+     "true_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "cert_bonf": {
+     "selections": 14,
+     "true_improving_switches": 1,
+     "power": 0.07142857142857142,
+     "ci": [
+      0.0018067806591253865,
+      0.3386844899318212
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 14,
+     "true_improving_switches": 1,
+     "power": 0.07142857142857142,
+     "ci": [
+      0.0018067806591253865,
+      0.3386844899318212
+     ]
+    },
+    "stepm": {
+     "selections": 14,
+     "true_improving_switches": 3,
+     "power": 0.21428571428571427,
+     "ci": [
+      0.046579287889867274,
+      0.5079756770484718
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 38,
+     "true_improving_switches": 22,
+     "power": 0.5789473684210527,
+     "ci": [
+      0.40821445411990515,
+      0.7369017627485158
+     ]
+    },
+    "stability": {
+     "selections": 38,
+     "true_improving_switches": 20,
+     "power": 0.5263157894736842,
+     "ci": [
+      0.35818343626050364,
+      0.6901926983917913
+     ]
+    },
+    "one_se": {
+     "selections": 38,
+     "true_improving_switches": 14,
+     "power": 0.3684210526315789,
+     "ci": [
+      0.21812503509615175,
+      0.5400572140755622
+     ]
+    },
+    "sign_holm": {
+     "selections": 38,
+     "true_improving_switches": 3,
+     "power": 0.07894736842105263,
+     "ci": [
+      0.016586475864529524,
+      0.21377329118061816
+     ]
+    },
+    "cert_bonf": {
+     "selections": 38,
+     "true_improving_switches": 4,
+     "power": 0.10526315789473684,
+     "ci": [
+      0.029434517445787737,
+      0.24804937921702191
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 38,
+     "true_improving_switches": 4,
+     "power": 0.10526315789473684,
+     "ci": [
+      0.029434517445787737,
+      0.24804937921702191
+     ]
+    },
+    "stepm": {
+     "selections": 38,
+     "true_improving_switches": 5,
+     "power": 0.13157894736842105,
+     "ci": [
+      0.04413744005791443,
+      0.2808638458837533
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 102,
+     "true_improving_switches": 67,
+     "power": 0.6568627450980392,
+     "ci": [
+      0.5562994758788793,
+      0.7480523664369827
+     ]
+    },
+    "stability": {
+     "selections": 102,
+     "true_improving_switches": 68,
+     "power": 0.6666666666666666,
+     "ci": [
+      0.5664426815372057,
+      0.7569268583310005
+     ]
+    },
+    "one_se": {
+     "selections": 102,
+     "true_improving_switches": 54,
+     "power": 0.5294117647058824,
+     "ci": [
+      0.42804448175070087,
+      0.629026706714737
+     ]
+    },
+    "sign_holm": {
+     "selections": 102,
+     "true_improving_switches": 17,
+     "power": 0.16666666666666666,
+     "ci": [
+      0.10019310592276552,
+      0.2533849743775064
+     ]
+    },
+    "cert_bonf": {
+     "selections": 102,
+     "true_improving_switches": 21,
+     "power": 0.20588235294117646,
+     "ci": [
+      0.13219408223366608,
+      0.29732999949598005
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 102,
+     "true_improving_switches": 23,
+     "power": 0.22549019607843138,
+     "ci": [
+      0.14863123476972087,
+      0.31888733602891395
+     ]
+    },
+    "stepm": {
+     "selections": 102,
+     "true_improving_switches": 31,
+     "power": 0.30392156862745096,
+     "ci": [
+      0.21671660836732978,
+      0.4028664201576987
+     ]
+    }
+   }
+  }
+ },
+ "violations": {
+  "1000": {
+   "selections": 152,
+   "with_any_violated_bound_same": 2,
+   "max_violated_share_same": 0.225,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_same": 0,
+   "with_any_violated_bound_allpairs": 53,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_allpairs": 0,
+   "positive_bounds_on_non_improving_candidates_allpairs": 0
+  },
+  "3000": {
+   "selections": 160,
+   "with_any_violated_bound_same": 2,
+   "max_violated_share_same": 0.1,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_same": 0,
+   "with_any_violated_bound_allpairs": 72,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_allpairs": 0,
+   "positive_bounds_on_non_improving_candidates_allpairs": 0
+  },
+  "10000": {
+   "selections": 160,
+   "with_any_violated_bound_same": 0,
+   "max_violated_share_same": 0.0,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_same": 0,
+   "with_any_violated_bound_allpairs": 26,
+   "selections_with_a_positive_bound_on_a_non_improving_candidate_allpairs": 1,
+   "positive_bounds_on_non_improving_candidates_allpairs": 3
+  }
+ },
+ "by_gstar_criterion": {
+  "1000": {
+   "<=0": {
+    "argmax": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "stability": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "one_se": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "sign_holm": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "cert_bonf": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    },
+    "stepm": {
+     "selections": 14,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.23163576165011646
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 32,
+     "criterion_improving_switches": 3,
+     "power": 0.09375,
+     "ci": [
+      0.019767180173284868,
+      0.25022695068379464
+     ]
+    },
+    "stability": {
+     "selections": 32,
+     "criterion_improving_switches": 1,
+     "power": 0.03125,
+     "ci": [
+      0.0007908685979525573,
+      0.16217099418151154
+     ]
+    },
+    "one_se": {
+     "selections": 32,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10888116067935288
+     ]
+    },
+    "sign_holm": {
+     "selections": 32,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10888116067935288
+     ]
+    },
+    "cert_bonf": {
+     "selections": 32,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10888116067935288
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 32,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10888116067935288
+     ]
+    },
+    "stepm": {
+     "selections": 32,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10888116067935288
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 28,
+     "criterion_improving_switches": 12,
+     "power": 0.42857142857142855,
+     "ci": [
+      0.24462393630214663,
+      0.628206371387904
+     ]
+    },
+    "stability": {
+     "selections": 28,
+     "criterion_improving_switches": 12,
+     "power": 0.42857142857142855,
+     "ci": [
+      0.24462393630214663,
+      0.628206371387904
+     ]
+    },
+    "one_se": {
+     "selections": 28,
+     "criterion_improving_switches": 5,
+     "power": 0.17857142857142858,
+     "ci": [
+      0.06064290881920757,
+      0.3689333494192037
+     ]
+    },
+    "sign_holm": {
+     "selections": 28,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.12343611850026381
+     ]
+    },
+    "cert_bonf": {
+     "selections": 28,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.12343611850026381
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 28,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.12343611850026381
+     ]
+    },
+    "stepm": {
+     "selections": 28,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.12343611850026381
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 24,
+     "criterion_improving_switches": 8,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.15630228570913526,
+      0.5532196156596481
+     ]
+    },
+    "stability": {
+     "selections": 24,
+     "criterion_improving_switches": 9,
+     "power": 0.375,
+     "ci": [
+      0.18799292819600225,
+      0.594063615992056
+     ]
+    },
+    "one_se": {
+     "selections": 24,
+     "criterion_improving_switches": 1,
+     "power": 0.041666666666666664,
+     "ci": [
+      0.0010543524454697472,
+      0.2112016834569731
+     ]
+    },
+    "sign_holm": {
+     "selections": 24,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "cert_bonf": {
+     "selections": 24,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 24,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    },
+    "stepm": {
+     "selections": 24,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.14247359772252563
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 54,
+     "criterion_improving_switches": 38,
+     "power": 0.7037037037037037,
+     "ci": [
+      0.563909270702599,
+      0.8202196254887402
+     ]
+    },
+    "stability": {
+     "selections": 54,
+     "criterion_improving_switches": 35,
+     "power": 0.6481481481481481,
+     "ci": [
+      0.5062378617592178,
+      0.7731881159015285
+     ]
+    },
+    "one_se": {
+     "selections": 54,
+     "criterion_improving_switches": 18,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.21091990535857585,
+      0.4747449648327018
+     ]
+    },
+    "sign_holm": {
+     "selections": 54,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "cert_bonf": {
+     "selections": 54,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 54,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.06603151424442182
+     ]
+    },
+    "stepm": {
+     "selections": 54,
+     "criterion_improving_switches": 2,
+     "power": 0.037037037037037035,
+     "ci": [
+      0.004517256294460498,
+      0.12747177223094738
+     ]
+    }
+   }
+  },
+  "3000": {
+   "<=0": {
+    "argmax": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "stability": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "one_se": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "sign_holm": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "cert_bonf": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    },
+    "stepm": {
+     "selections": 10,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.3084971078187607
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 34,
+     "criterion_improving_switches": 13,
+     "power": 0.38235294117647056,
+     "ci": [
+      0.22166543042549672,
+      0.56436028822861
+     ]
+    },
+    "stability": {
+     "selections": 34,
+     "criterion_improving_switches": 6,
+     "power": 0.17647058823529413,
+     "ci": [
+      0.06764065268275714,
+      0.34531513106813394
+     ]
+    },
+    "one_se": {
+     "selections": 34,
+     "criterion_improving_switches": 2,
+     "power": 0.058823529411764705,
+     "ci": [
+      0.007204917439049714,
+      0.19677320933557552
+     ]
+    },
+    "sign_holm": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "cert_bonf": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "stepm": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 34,
+     "criterion_improving_switches": 19,
+     "power": 0.5588235294117647,
+     "ci": [
+      0.3788576439570714,
+      0.728149803585133
+     ]
+    },
+    "stability": {
+     "selections": 34,
+     "criterion_improving_switches": 14,
+     "power": 0.4117647058823529,
+     "ci": [
+      0.24647073529775063,
+      0.5930305670291518
+     ]
+    },
+    "one_se": {
+     "selections": 34,
+     "criterion_improving_switches": 9,
+     "power": 0.2647058823529412,
+     "ci": [
+      0.12881739158350813,
+      0.44361536830510667
+     ]
+    },
+    "sign_holm": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "cert_bonf": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    },
+    "stepm": {
+     "selections": 34,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.10281792425901262
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 20,
+     "criterion_improving_switches": 11,
+     "power": 0.55,
+     "ci": [
+      0.31527813304054847,
+      0.7694221032240758
+     ]
+    },
+    "stability": {
+     "selections": 20,
+     "criterion_improving_switches": 10,
+     "power": 0.5,
+     "ci": [
+      0.27195784956079183,
+      0.7280421504392081
+     ]
+    },
+    "one_se": {
+     "selections": 20,
+     "criterion_improving_switches": 10,
+     "power": 0.5,
+     "ci": [
+      0.27195784956079183,
+      0.7280421504392081
+     ]
+    },
+    "sign_holm": {
+     "selections": 20,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.1684334709830853
+     ]
+    },
+    "cert_bonf": {
+     "selections": 20,
+     "criterion_improving_switches": 1,
+     "power": 0.05,
+     "ci": [
+      0.0012650894979498038,
+      0.24873276277202777
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 20,
+     "criterion_improving_switches": 1,
+     "power": 0.05,
+     "ci": [
+      0.0012650894979498038,
+      0.24873276277202777
+     ]
+    },
+    "stepm": {
+     "selections": 20,
+     "criterion_improving_switches": 4,
+     "power": 0.2,
+     "ci": [
+      0.05733399705003277,
+      0.4366140029966683
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 62,
+     "criterion_improving_switches": 61,
+     "power": 0.9838709677419355,
+     "ci": [
+      0.9133789877930804,
+      0.9995917316225427
+     ]
+    },
+    "stability": {
+     "selections": 62,
+     "criterion_improving_switches": 61,
+     "power": 0.9838709677419355,
+     "ci": [
+      0.9133789877930804,
+      0.9995917316225427
+     ]
+    },
+    "one_se": {
+     "selections": 62,
+     "criterion_improving_switches": 52,
+     "power": 0.8387096774193549,
+     "ci": [
+      0.7233201541650781,
+      0.919846935083223
+     ]
+    },
+    "sign_holm": {
+     "selections": 62,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.057762634429290936
+     ]
+    },
+    "cert_bonf": {
+     "selections": 62,
+     "criterion_improving_switches": 1,
+     "power": 0.016129032258064516,
+     "ci": [
+      0.00040826837745732233,
+      0.0866210122069196
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 62,
+     "criterion_improving_switches": 4,
+     "power": 0.06451612903225806,
+     "ci": [
+      0.017856697163650504,
+      0.15702808403757407
+     ]
+    },
+    "stepm": {
+     "selections": 62,
+     "criterion_improving_switches": 18,
+     "power": 0.2903225806451613,
+     "ci": [
+      0.18199403586787177,
+      0.41949020095664596
+     ]
+    }
+   }
+  },
+  "10000": {
+   "<=0": {
+    "argmax": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "stability": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "one_se": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "sign_holm": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "cert_bonf": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    },
+    "stepm": {
+     "selections": 6,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.45925812643990044
+     ]
+    }
+   },
+   "(0.0,0.02]": {
+    "argmax": {
+     "selections": 44,
+     "criterion_improving_switches": 31,
+     "power": 0.7045454545454546,
+     "ci": [
+      0.5479781519159446,
+      0.8323560187713236
+     ]
+    },
+    "stability": {
+     "selections": 44,
+     "criterion_improving_switches": 24,
+     "power": 0.5454545454545454,
+     "ci": [
+      0.3884721224729164,
+      0.6960928864843263
+     ]
+    },
+    "one_se": {
+     "selections": 44,
+     "criterion_improving_switches": 8,
+     "power": 0.18181818181818182,
+     "ci": [
+      0.08191884088070353,
+      0.3271368502462458
+     ]
+    },
+    "sign_holm": {
+     "selections": 44,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "cert_bonf": {
+     "selections": 44,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 44,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    },
+    "stepm": {
+     "selections": 44,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.08041993976357587
+     ]
+    }
+   },
+   "(0.02,0.05]": {
+    "argmax": {
+     "selections": 16,
+     "criterion_improving_switches": 13,
+     "power": 0.8125,
+     "ci": [
+      0.5435434537683883,
+      0.9595262660940541
+     ]
+    },
+    "stability": {
+     "selections": 16,
+     "criterion_improving_switches": 9,
+     "power": 0.5625,
+     "ci": [
+      0.2987768990831778,
+      0.8024658594673321
+     ]
+    },
+    "one_se": {
+     "selections": 16,
+     "criterion_improving_switches": 8,
+     "power": 0.5,
+     "ci": [
+      0.2465101114905753,
+      0.7534898885094247
+     ]
+    },
+    "sign_holm": {
+     "selections": 16,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2059072142078227
+     ]
+    },
+    "cert_bonf": {
+     "selections": 16,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2059072142078227
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 16,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2059072142078227
+     ]
+    },
+    "stepm": {
+     "selections": 16,
+     "criterion_improving_switches": 0,
+     "power": 0.0,
+     "ci": [
+      0.0,
+      0.2059072142078227
+     ]
+    }
+   },
+   "(0.05,0.1]": {
+    "argmax": {
+     "selections": 30,
+     "criterion_improving_switches": 30,
+     "power": 1.0,
+     "ci": [
+      0.8842966917779722,
+      1.0
+     ]
+    },
+    "stability": {
+     "selections": 30,
+     "criterion_improving_switches": 28,
+     "power": 0.9333333333333333,
+     "ci": [
+      0.7792645984770381,
+      0.9918218655393437
+     ]
+    },
+    "one_se": {
+     "selections": 30,
+     "criterion_improving_switches": 21,
+     "power": 0.7,
+     "ci": [
+      0.5060409585374464,
+      0.8526548152452988
+     ]
+    },
+    "sign_holm": {
+     "selections": 30,
+     "criterion_improving_switches": 4,
+     "power": 0.13333333333333333,
+     "ci": [
+      0.037553496338363315,
+      0.30721835027612676
+     ]
+    },
+    "cert_bonf": {
+     "selections": 30,
+     "criterion_improving_switches": 3,
+     "power": 0.1,
+     "ci": [
+      0.02111713702972257,
+      0.2652884504742081
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 30,
+     "criterion_improving_switches": 5,
+     "power": 0.16666666666666666,
+     "ci": [
+      0.056421696468071485,
+      0.34721169883414377
+     ]
+    },
+    "stepm": {
+     "selections": 30,
+     "criterion_improving_switches": 10,
+     "power": 0.3333333333333333,
+     "ci": [
+      0.17287422152603915,
+      0.5281200447898806
+     ]
+    }
+   },
+   "(0.1,9]": {
+    "argmax": {
+     "selections": 64,
+     "criterion_improving_switches": 64,
+     "power": 1.0,
+     "ci": [
+      0.9439909106133634,
+      1.0
+     ]
+    },
+    "stability": {
+     "selections": 64,
+     "criterion_improving_switches": 64,
+     "power": 1.0,
+     "ci": [
+      0.9439909106133634,
+      1.0
+     ]
+    },
+    "one_se": {
+     "selections": 64,
+     "criterion_improving_switches": 61,
+     "power": 0.953125,
+     "ci": [
+      0.8690642627585942,
+      0.9902269250455434
+     ]
+    },
+    "sign_holm": {
+     "selections": 64,
+     "criterion_improving_switches": 23,
+     "power": 0.359375,
+     "ci": [
+      0.24319029103121262,
+      0.48903740183877037
+     ]
+    },
+    "cert_bonf": {
+     "selections": 64,
+     "criterion_improving_switches": 33,
+     "power": 0.515625,
+     "ci": [
+      0.3872588082204235,
+      0.6424980032802374
+     ]
+    },
+    "cert_stepdown": {
+     "selections": 64,
+     "criterion_improving_switches": 37,
+     "power": 0.578125,
+     "ci": [
+      0.44815862493697944,
+      0.7006191938565355
+     ]
+    },
+    "stepm": {
+     "selections": 64,
+     "criterion_improving_switches": 45,
+     "power": 0.703125,
+     "ci": [
+      0.5758292008645438,
+      0.8108826297632739
+     ]
+    }
+   }
+  }
+ }
+}

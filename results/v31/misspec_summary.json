@@ -1,0 +1,792 @@
+{
+ "none": {
+  "worlds": 5,
+  "selections": 40,
+  "beta_truth_spearman": [
+   0.15701682170822162,
+   0.21752610806619094,
+   0.2843729888721751
+  ],
+  "selectors": {
+   "argmax": {
+    "switches": 40,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 8,
+    "harm_true": 18,
+    "harm_true_ci": [
+     0.29258835003987993,
+     0.6150932054659867
+    ],
+    "power_true": 0.55,
+    "mean_gain_true": -0.02066773638056526
+   },
+   "stability": {
+    "switches": 40,
+    "harm_same": 4,
+    "harm_same_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "harm_pop": 10,
+    "harm_true": 18,
+    "harm_true_ci": [
+     0.29258835003987993,
+     0.6150932054659867
+    ],
+    "power_true": 0.55,
+    "mean_gain_true": -0.012394468653867221
+   },
+   "one_se": {
+    "switches": 26,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 4,
+    "harm_true": 12,
+    "harm_true_ci": [
+     0.16562720439323558,
+     0.4653162852541233
+    ],
+    "power_true": 0.35,
+    "mean_gain_true": -0.006972187217312654
+   },
+   "cert_bonf": {
+    "switches": 4,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.1,
+    "mean_gain_true": 0.011958491150240077
+   },
+   "cert_stepdown": {
+    "switches": 4,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.1,
+    "mean_gain_true": 0.011958491150240077
+   },
+   "stepm": {
+    "switches": 9,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.2,
+    "mean_gain_true": 0.013107128816670107
+   },
+   "cert_bonf_k1": {
+    "switches": 4,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.1,
+    "mean_gain_true": 0.011958491150240077,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_b4k": {
+    "switches": 5,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.125,
+    "mean_gain_true": 0.014466913100960863,
+    "same_choice_as_alg2": 39
+   },
+   "cert_bonf_pct": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.05,
+    "mean_gain_true": 0.0029084054140273265,
+    "same_choice_as_alg2": 38
+   }
+  }
+ },
+ "topic": {
+  "worlds": 5,
+  "selections": 40,
+  "beta_truth_spearman": [
+   0.14160009639810775,
+   0.19228763379714803,
+   0.21493760983006394
+  ],
+  "selectors": {
+   "argmax": {
+    "switches": 38,
+    "harm_same": 3,
+    "harm_same_ci": [
+     0.01574217985104153,
+     0.20386474873289895
+    ],
+    "harm_pop": 4,
+    "harm_true": 23,
+    "harm_true_ci": [
+     0.4089005804269633,
+     0.7295709687311371
+    ],
+    "power_true": 0.375,
+    "mean_gain_true": -0.051262652997692205
+   },
+   "stability": {
+    "switches": 38,
+    "harm_same": 7,
+    "harm_same_ci": [
+     0.07338272935208517,
+     0.32779013336158586
+    ],
+    "harm_pop": 8,
+    "harm_true": 21,
+    "harm_true_ci": [
+     0.3612801352640621,
+     0.6848802933650138
+    ],
+    "power_true": 0.425,
+    "mean_gain_true": -0.05497134706154527
+   },
+   "one_se": {
+    "switches": 20,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 14,
+    "harm_true_ci": [
+     0.20628249087076686,
+     0.5168444536489907
+    ],
+    "power_true": 0.15,
+    "mean_gain_true": -0.03743140340044729
+   },
+   "cert_bonf": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.025,
+    "mean_gain_true": -0.00031203885603630493
+   },
+   "cert_stepdown": {
+    "switches": 6,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 4,
+    "harm_true_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "power_true": 0.05,
+    "mean_gain_true": -0.00038486774064378784
+   },
+   "stepm": {
+    "switches": 10,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 7,
+    "harm_true_ci": [
+     0.07338272935208517,
+     0.32779013336158586
+    ],
+    "power_true": 0.075,
+    "mean_gain_true": -0.008315464915959869
+   },
+   "cert_bonf_k1": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.025,
+    "mean_gain_true": -0.00031203885603630493,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_b4k": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.025,
+    "mean_gain_true": -0.00031203885603630493,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_pct": {
+    "switches": 0,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.0,
+    "mean_gain_true": 0.0,
+    "same_choice_as_alg2": 38
+   }
+  }
+ },
+ "skip_mild": {
+  "worlds": 5,
+  "selections": 40,
+  "beta_truth_spearman": [
+   -0.014082266352351542,
+   0.012334140994873241,
+   0.017699221192943933
+  ],
+  "selectors": {
+   "argmax": {
+    "switches": 39,
+    "harm_same": 1,
+    "harm_same_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "harm_pop": 2,
+    "harm_true": 17,
+    "harm_true_ci": [
+     0.27042903126886286,
+     0.5910994195730367
+    ],
+    "power_true": 0.55,
+    "mean_gain_true": -0.028548925186204187
+   },
+   "stability": {
+    "switches": 40,
+    "harm_same": 5,
+    "harm_same_ci": [
+     0.04185962613861671,
+     0.2680329173617204
+    ],
+    "harm_pop": 5,
+    "harm_true": 16,
+    "harm_true_ci": [
+     0.2486499865877438,
+     0.5667329478067034
+    ],
+    "power_true": 0.6,
+    "mean_gain_true": -0.02442948744552046
+   },
+   "one_se": {
+    "switches": 32,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 1,
+    "harm_true": 11,
+    "harm_true_ci": [
+     0.1460089919638657,
+     0.43888290717904815
+    ],
+    "power_true": 0.525,
+    "mean_gain_true": -0.005942541593608919
+   },
+   "cert_bonf": {
+    "switches": 6,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.125,
+    "mean_gain_true": 0.0024822875174299055
+   },
+   "cert_stepdown": {
+    "switches": 8,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 2,
+    "harm_true_ci": [
+     0.006113646599350838,
+     0.16919686395941763
+    ],
+    "power_true": 0.15,
+    "mean_gain_true": 0.0027570521940847607
+   },
+   "stepm": {
+    "switches": 13,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 4,
+    "harm_true_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "power_true": 0.225,
+    "mean_gain_true": 0.00393466360365977
+   },
+   "cert_bonf_k1": {
+    "switches": 6,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.125,
+    "mean_gain_true": 0.0024822875174299055,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_b4k": {
+    "switches": 6,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.125,
+    "mean_gain_true": 0.0024822875174299055,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_pct": {
+    "switches": 0,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.0,
+    "mean_gain_true": 0.0,
+    "same_choice_as_alg2": 34
+   }
+  }
+ },
+ "skip": {
+  "worlds": 5,
+  "selections": 40,
+  "beta_truth_spearman": [
+   -0.14829177859086304,
+   -0.106779284911221,
+   -0.05567341910836765
+  ],
+  "selectors": {
+   "argmax": {
+    "switches": 40,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 10,
+    "harm_true_ci": [
+     0.126914798932845,
+     0.4119619801514299
+    ],
+    "power_true": 0.75,
+    "mean_gain_true": -0.02405420202611116
+   },
+   "stability": {
+    "switches": 40,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 10,
+    "harm_true_ci": [
+     0.126914798932845,
+     0.4119619801514299
+    ],
+    "power_true": 0.75,
+    "mean_gain_true": -0.023960352059971025
+   },
+   "one_se": {
+    "switches": 40,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 10,
+    "harm_true_ci": [
+     0.126914798932845,
+     0.4119619801514299
+    ],
+    "power_true": 0.75,
+    "mean_gain_true": -0.02405420202611116
+   },
+   "cert_bonf": {
+    "switches": 29,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 4,
+    "harm_true_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "power_true": 0.625,
+    "mean_gain_true": 0.014770966870204572
+   },
+   "cert_stepdown": {
+    "switches": 29,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 4,
+    "harm_true_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "power_true": 0.625,
+    "mean_gain_true": 0.014770966870204572
+   },
+   "stepm": {
+    "switches": 30,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 5,
+    "harm_true_ci": [
+     0.04185962613861671,
+     0.2680329173617204
+    ],
+    "power_true": 0.625,
+    "mean_gain_true": 0.007323211047010181
+   },
+   "cert_bonf_k1": {
+    "switches": 29,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 4,
+    "harm_true_ci": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "power_true": 0.625,
+    "mean_gain_true": 0.014770966870204572,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_b4k": {
+    "switches": 26,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 1,
+    "harm_true_ci": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "power_true": 0.625,
+    "mean_gain_true": 0.035149326106591106,
+    "same_choice_as_alg2": 37
+   },
+   "cert_bonf_pct": {
+    "switches": 20,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.5,
+    "mean_gain_true": 0.03527039258262107,
+    "same_choice_as_alg2": 31
+   }
+  }
+ },
+ "curriculum": {
+  "worlds": 5,
+  "selections": 40,
+  "beta_truth_spearman": [
+   0.01646060250536782,
+   0.053050705597910565,
+   0.11120694401080766
+  ],
+  "selectors": {
+   "argmax": {
+    "switches": 40,
+    "harm_same": 2,
+    "harm_same_ci": [
+     0.006113646599350838,
+     0.16919686395941763
+    ],
+    "harm_pop": 8,
+    "harm_true": 8,
+    "harm_true_ci": [
+     0.09052240939999068,
+     0.35647801867923473
+    ],
+    "power_true": 0.8,
+    "mean_gain_true": 0.023473269131918984
+   },
+   "stability": {
+    "switches": 40,
+    "harm_same": 2,
+    "harm_same_ci": [
+     0.006113646599350838,
+     0.16919686395941763
+    ],
+    "harm_pop": 8,
+    "harm_true": 8,
+    "harm_true_ci": [
+     0.09052240939999068,
+     0.35647801867923473
+    ],
+    "power_true": 0.8,
+    "mean_gain_true": 0.0245267433391466
+   },
+   "one_se": {
+    "switches": 24,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 2,
+    "harm_true": 7,
+    "harm_true_ci": [
+     0.07338272935208517,
+     0.32779013336158586
+    ],
+    "power_true": 0.425,
+    "mean_gain_true": -0.003921628392710858
+   },
+   "cert_bonf": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.05,
+    "mean_gain_true": 0.007917406418736794
+   },
+   "cert_stepdown": {
+    "switches": 3,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.075,
+    "mean_gain_true": 0.008218774281619124
+   },
+   "stepm": {
+    "switches": 6,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.15,
+    "mean_gain_true": 0.009583093597010414
+   },
+   "cert_bonf_k1": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.05,
+    "mean_gain_true": 0.007917406418736794,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_b4k": {
+    "switches": 2,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.05,
+    "mean_gain_true": 0.007917406418736794,
+    "same_choice_as_alg2": 40
+   },
+   "cert_bonf_pct": {
+    "switches": 0,
+    "harm_same": 0,
+    "harm_same_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "harm_pop": 0,
+    "harm_true": 0,
+    "harm_true_ci": [
+     0.0,
+     0.08809730287880237
+    ],
+    "power_true": 0.0,
+    "mean_gain_true": 0.0,
+    "same_choice_as_alg2": 38
+   }
+  }
+ }
+}
