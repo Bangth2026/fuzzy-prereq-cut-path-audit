@@ -1,10 +1,14 @@
-# Selecting how to store a log-built prerequisite graph without expert labels
+# Selecting how to store a graph mined from behaviour logs without labels: certified selection with abstention for prerequisite and item graphs
 
 Code, derived graphs, result files and reproduction scripts of one manuscript:
 
-> Hai Bang Truong. *Selecting how to store a log-built prerequisite graph without expert labels.* Second revised version of an Information Processing & Management (Elsevier) submission (earlier titles: *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand*, release 8.0.0; *Keep the grades or cut them?*, release 7.0.0).
+> Hai Bang Truong. *Selecting how to store a graph mined from behaviour logs without labels: certified selection with abstention for prerequisite and item graphs.* Prepared for Data Mining and Knowledge Discovery (Springer). Earlier versions were an Information Processing & Management submission (desk-rejected, 1 December 2026; earlier titles: *Selecting how to store a behaviour-built graph without labels*, releases 12.0.0–15.0.0; *Selecting how to store a log-built prerequisite graph without expert labels*, releases 9.0.0–11.0.0; *Choosing how to store a prerequisite graph built from learner logs when no expert criterion is at hand*, release 8.0.0; *Keep the grades or cut them?*, release 7.0.0).
 
-This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112; release 12.0.0: 10.5281/zenodo.24704430; release 13.0.0: 10.5281/zenodo.24704983; release 14.0.0: 10.5281/zenodo.24705668; release 15.0.0: 10.5281/zenodo.24705851) hold only this manuscript. Release 9.0.0 adds a step-down (Holm) form of certified selection, five selection baselines, a coverage study on 120 simulated graphs with known prerequisite structure, reach-only candidates, placebo and matched versions of the behavioural score, and a feasibility check on MOOCCubeX, all under a second analysis plan committed before these analyses (`docs/v23_analysis_plan.md`, commit 4cb16de). `docs/paper_map_ipm_v3.md` maps every table and figure of the manuscript to its script and result file.
+This repository and its Zenodo record (concept DOI 10.5281/zenodo.24493167, all versions; release 9.0.0: 10.5281/zenodo.24679645; release 10.0.0: 10.5281/zenodo.24703795; release 11.0.0: 10.5281/zenodo.24704112; release 12.0.0: 10.5281/zenodo.24704430; release 13.0.0: 10.5281/zenodo.24704983; release 14.0.0: 10.5281/zenodo.24705668; release 15.0.0: 10.5281/zenodo.24705851; release 16.0.0: see below) hold only this manuscript. `docs/paper_map_dmkd_v1.md` maps every table and figure of the current manuscript to its script and result file; `docs/paper_map_ipm_v3.md` does the same for the earlier versions.
+
+## What is in version 16.0.0
+
+Release 16.0.0 accompanies the version of the manuscript prepared for Data Mining and Knowledge Discovery. It changes no code, data or result file. The manuscript is reframed as model selection without labels for graphs mined from behaviour logs; tables, figures and numbers are those of release 15.0.0, with the supplementary material renamed Online Resource 1.
 
 ## What is in version 15.0.0
 
