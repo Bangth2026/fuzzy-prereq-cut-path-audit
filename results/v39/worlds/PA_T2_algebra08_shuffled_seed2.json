@@ -1,0 +1,14 @@
+{
+ "world": "PA_T2_algebra08_shuffled_seed2",
+ "part": "PA",
+ "cell": "T2",
+ "log": "algebra08",
+ "condition": "shuffled",
+ "seed": 2,
+ "align": {
+  "edge_first": 0.4552332912988651,
+  "random_first": 0.486,
+  "excess": -0.030766708701134904
+ },
+ "seconds": 4
+}

@@ -1,0 +1,136 @@
+{
+ "algebra08": {
+  "adaptivity": {
+   "K": 400,
+   "n_transitions": 301994,
+   "fail_share": 0.2711543937959032,
+   "mean_rank_step_after_fail": 0.0011872831785766928,
+   "mean_rank_step_after_pass": 0.0041919006059174075,
+   "diff": -0.0030046174273407147,
+   "diff_ci95": [
+    -0.0037160546995391075,
+    -0.002324555203479449
+   ],
+   "p_earlier_after_fail": 0.29486975954669237,
+   "p_earlier_after_pass": 0.2605051179653532,
+   "diff_earlier_ci95": [
+    0.030841112247824685,
+    0.03815163920840598
+   ]
+  },
+  "events": {
+   "real": {
+    "fail_rate": 0.2716311568625523,
+    "events": 7287148,
+    "mean_gap": 72.34522518274639,
+    "share_gap_le10": 0.10688351602025922,
+    "mean_position_of_failure": 87.92196134263169
+   },
+   "regenerated": {
+    "fail_rate": 0.7941152372618615,
+    "events": 20651523,
+    "mean_gap": 72.46166483701953,
+    "share_gap_le10": 0.11058888973951218,
+    "mean_position_of_failure": 85.2291028699248
+   },
+   "jaccard_failed_first_attempts": 0.25401244803677336,
+   "kc_success_corr": 0.042768784255232555
+  }
+ },
+ "ednet": {
+  "adaptivity": {
+   "K": 142,
+   "n_transitions": 953504,
+   "fail_share": 0.42819432325401885,
+   "mean_rank_step_after_fail": 0.006983301627452714,
+   "mean_rank_step_after_pass": 0.005842144582177708,
+   "diff": 0.0011411570452750062,
+   "diff_ci95": [
+    0.00020975922848438003,
+    0.002230801080825429
+   ],
+   "p_earlier_after_fail": 0.3800923374603524,
+   "p_earlier_after_pass": 0.42943844583552665,
+   "diff_earlier_ci95": [
+    -0.051519706483823424,
+    -0.04737924070378335
+   ]
+  },
+  "events": {
+   "real": {
+    "fail_rate": 0.429293741859519,
+    "events": 13156264,
+    "mean_gap": 29.993365061692288,
+    "share_gap_le10": 0.27455590736093466,
+    "mean_position_of_failure": 31.405269276399494
+   },
+   "regenerated": {
+    "fail_rate": 0.8766899664184343,
+    "events": 29449791,
+    "mean_gap": 30.893007491971673,
+    "share_gap_le10": 0.2548472075744103,
+    "mean_position_of_failure": 34.423948250327584
+   },
+   "jaccard_failed_first_attempts": 0.40555617440330516,
+   "kc_success_corr": 0.03962175128671377
+  }
+ },
+ "matmat": {
+  "adaptivity": {
+   "K": 400,
+   "n_transitions": 228958,
+   "fail_share": 0.1537094139536509,
+   "mean_rank_step_after_fail": 0.03912745521348907,
+   "mean_rank_step_after_pass": 0.0016232100908737156,
+   "diff": 0.037504245122615354,
+   "diff_ci95": [
+    0.034676807569465846,
+    0.04039290236360685
+   ],
+   "p_earlier_after_fail": 0.4370755547978291,
+   "p_earlier_after_pass": 0.48446313833767707,
+   "diff_earlier_ci95": [
+    -0.05317945108912329,
+    -0.04165969413640369
+   ]
+  },
+  "events": {
+   "real": {
+    "fail_rate": 0.15621133277963287,
+    "events": 893712,
+    "mean_gap": 27.878790930411586,
+    "share_gap_le10": 0.33779114524589576,
+    "mean_position_of_failure": 24.243489583333332
+   },
+   "regenerated": {
+    "fail_rate": 0.9077537840907165,
+    "events": 5324356,
+    "mean_gap": 28.958581657575113,
+    "share_gap_le10": 0.33674889507763944,
+    "mean_position_of_failure": 24.85473277347014
+   },
+   "jaccard_failed_first_attempts": 0.15288332177770023,
+   "kc_success_corr": -0.05323654230946503
+  }
+ },
+ "bridge06": {
+  "adaptivity": {
+   "K": 400,
+   "n_transitions": 86695,
+   "fail_share": 0.3495587980852414,
+   "mean_rank_step_after_fail": 0.004165090171394494,
+   "mean_rank_step_after_pass": 0.0040027804926396435,
+   "diff": 0.0001623096787548503,
+   "diff_ci95": [
+    -0.000522474399751307,
+    0.0008228152583922585
+   ],
+   "p_earlier_after_fail": 0.21917175383600065,
+   "p_earlier_after_pass": 0.20906189040610038,
+   "diff_earlier_ci95": [
+    0.004341351498777378,
+    0.01624462968689947
+   ]
+  }
+ }
+}

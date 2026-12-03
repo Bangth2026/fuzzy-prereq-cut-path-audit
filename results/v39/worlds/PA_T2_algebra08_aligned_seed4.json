@@ -1,0 +1,14 @@
+{
+ "world": "PA_T2_algebra08_aligned_seed4",
+ "part": "PA",
+ "cell": "T2",
+ "log": "algebra08",
+ "condition": "aligned",
+ "seed": 4,
+ "align": {
+  "edge_first": 1.0,
+  "random_first": 0.505,
+  "excess": 0.495
+ },
+ "seconds": 5
+}

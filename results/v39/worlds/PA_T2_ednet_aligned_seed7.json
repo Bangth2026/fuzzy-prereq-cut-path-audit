@@ -1,0 +1,14 @@
+{
+ "world": "PA_T2_ednet_aligned_seed7",
+ "part": "PA",
+ "cell": "T2",
+ "log": "ednet",
+ "condition": "aligned",
+ "seed": 7,
+ "align": {
+  "edge_first": 1.0,
+  "random_first": 0.4995,
+  "excess": 0.5005
+ },
+ "seconds": 4
+}

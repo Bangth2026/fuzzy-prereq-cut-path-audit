@@ -1,0 +1,14 @@
+{
+ "world": "PA_T2_ednet_shuffled_seed2",
+ "part": "PA",
+ "cell": "T2",
+ "log": "ednet",
+ "condition": "shuffled",
+ "seed": 2,
+ "align": {
+  "edge_first": 0.47601476014760147,
+  "random_first": 0.4985,
+  "excess": -0.02248523985239853
+ },
+ "seconds": 3
+}

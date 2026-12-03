@@ -1,0 +1,912 @@
+{
+ "surmise relation data": {
+  "count": 83262,
+  "top25": [
+   [
+    "Comparing the Ability of LLMs to Identify Surmise Relations Between Competencies",
+    2026,
+    "https://doi.org/10.5753/sbie.2026.27194"
+   ],
+   [
+    "Wigner surmise for mixed symmetry classes in random matrix theory",
+    2012,
+    "https://doi.org/10.1103/physreve.85.061130"
+   ],
+   [
+    "Surmise for random matrices\u2019 level spacing distributions beyond nearest-neighbors",
+    2025,
+    "https://doi.org/10.1088/1751-8121/ae15ca"
+   ],
+   [
+    "Hermeneutic of performing data",
+    2017,
+    "https://doi.org/10.1007/s00146-017-0727-2"
+   ],
+   [
+    "Using the Wigner\u2013Ibach surmise to analyze terrace-width distributions: history, user\u2019s guide, and advances",
+    2007,
+    "https://doi.org/10.1007/s00339-007-3908-x"
+   ],
+   [
+    "Exact Wigner Surmise Type Evaluation of the Spacing Distribution in the Bulk of the Scaled Random Matrix Ensembles",
+    2000,
+    "https://doi.org/10.1023/a:1011074616607"
+   ],
+   [
+    "Ordering Inductive Reasoning Tests for Adaptive Knowledge Assessments. An Application of Surmise Relations between Tests.",
+    2003,
+    "https://doi.org/10.23668/psycharchives.9314"
+   ],
+   [
+    "Three Aspects of Data Worlds",
+    2018,
+    "https://doi.org/10.21827/krisis.38.1.38827"
+   ],
+   [
+    "Analysis of terrace-width distributions using the generalized Wigner surmise: Calibration using Monte Carlo and transfer-matrix calculations",
+    2004,
+    "https://doi.org/10.1103/physrevb.69.125404"
+   ],
+   [
+    "On socioeconomic gradients in cancer registry data quality.",
+    2006,
+    null
+   ],
+   [
+    "Work Hours and Difficulty in Leaving Work on Time in Relation to Work-to-Family Conflict and Burnout Among Female Workers in Taiwan",
+    2020,
+    "https://doi.org/10.3390/ijerph17020605"
+   ],
+   [
+    "The Relation of Evaporation and Soil Moisture to Plant Succession in a Ravine",
+    1915,
+    "https://doi.org/10.21900/j.inhs.v12.341"
+   ],
+   [
+    "Cleansing Method of Ripple-firing Data based on Condorcet Jury Theorem",
+    2026,
+    "https://doi.org/10.1541/ieejeiss.146.977"
+   ],
+   [
+    "Ephemeral streams - Hydraulic factors and their relation to the drainage net",
+    1956,
+    "https://doi.org/10.3133/pp282a"
+   ],
+   [
+    "Decadal Variation of Atmospheric Rivers in Relation to North Atlantic Tripole SST Mode",
+    2021,
+    "https://doi.org/10.3390/atmos12101252"
+   ],
+   [
+    "The appendix in relation to neoplastic disease",
+    1964,
+    "https://doi.org/10.1002/1097-0142(196407)17:7<929::aid-cncr2820170713>3.0.co;2-o"
+   ],
+   [
+    "Amazon landforms and soils in relation to biological diversity",
+    2000,
+    "https://doi.org/10.1590/1809-43922000301100"
+   ],
+   [
+    "The hysteretic evapotranspiration\u2014Vapor pressure deficit relation",
+    2014,
+    "https://doi.org/10.1002/2013jg002484"
+   ],
+   [
+    "FinRED: A Dataset for Relation Extraction in Financial Domain",
+    2022,
+    "https://doi.org/10.1145/3487553.3524637"
+   ],
+   [
+    "Relation of vitamin D to COVID-19",
+    2021,
+    "https://doi.org/10.1016/j.jviromet.2021.114418"
+   ],
+   [
+    "Relation of climatic factors on the outbreak of black rot of sweet potato in fields",
+    1950,
+    "https://doi.org/10.3186/jjphytopath.14.57"
+   ],
+   [
+    "The Relation of Food to Infantile Eczema",
+    1920,
+    "https://doi.org/10.1056/nejm192011111832003"
+   ],
+   [
+    "THE NATURE OF FIBRILLARY CONTRACTION OF THE HEART.\u2014ITS RELATION TO TISSUE MASS AND FORM",
+    1914,
+    "https://doi.org/10.1152/ajplegacy.1914.33.3.397"
+   ],
+   [
+    "The dynamics of S0 galaxies and their TullyFisher relation",
+    2002,
+    "https://doi.org/10.1046/j.1365-8711.2002.05032.x"
+   ],
+   [
+    "The Correlational Agreement Coefficient CA(\u2264,D)\u2014a mathematical analysis of a descriptive goodness-of-fit measure",
+    2004,
+    "https://doi.org/10.1016/j.mathsocsci.2004.03.003"
+   ]
+  ]
+ },
+ "item tree analysis": {
+  "count": 808204,
+  "top25": [
+   [
+    "Generalized inductive item tree analysis",
+    2021,
+    "https://doi.org/10.1016/j.jmp.2021.102547"
+   ],
+   [
+    "Inductive item tree analysis: Corrections, improvements, and comparisons",
+    2009,
+    "https://doi.org/10.1016/j.mathsocsci.2009.06.001"
+   ],
+   [
+    "ITA2.0: A Program for Classical and Inductive Item Tree Analysis",
+    2006,
+    "https://doi.org/10.18637/jss.v016.i10"
+   ],
+   [
+    "Modified item tree analysis of inductive reasoning data",
+    2008,
+    "https://doi.org/10.1080/09720502.2008.10700589"
+   ],
+   [
+    "Untangling comparison bias in inductive item tree analysis based on representative random quasi-orders",
+    2015,
+    "https://doi.org/10.1016/j.mathsocsci.2015.03.005"
+   ],
+   [
+    "Three-item analysis and parsimony, intersection tree and strict consensus: a biogeographical example",
+    2009,
+    "https://doi.org/10.2113/gssgfbull.180.1.13"
+   ],
+   [
+    "An Application of Differential Item Functioning Analysis with Rasch Trees",
+    2016,
+    null
+   ],
+   [
+    "Item Response Tree Analysis of PISA Creativity Ratings",
+    2026,
+    null
+   ],
+   [
+    "A TREE\u2010BASED ANALYSIS OF ITEMS FROM AN ASSESSMENT OF BASIC MATHEMATICS SKILLS",
+    1994,
+    "https://doi.org/10.1002/j.2333-8504.1994.tb01587.x"
+   ],
+   [
+    "Item-focused trees approach in differential item functioning (DIF) analysis: a case study of an EFL reading comprehension test",
+    2020,
+    "https://doi.org/10.30479/jmrels.2019.11061.1379"
+   ],
+   [
+    "Differential Item Functioning Analysis of Likert Scales: An Overview and Demonstration of Rating Scale Tree Model",
+    2025,
+    "https://doi.org/10.1177/00332941241308806"
+   ],
+   [
+    "Reducing the Number of Test Items of the Action Research Arm Test Poststroke: A Decision Tree Analysis\u2730",
+    2022,
+    "https://doi.org/10.1016/j.apmr.2021.12.011"
+   ],
+   [
+    "Friction and shear highly associated with pressure ulcers of residents in long\u2010term care \u2013 Classification Tree Analysis (CHAID) of Braden items",
+    2010,
+    "https://doi.org/10.1111/j.1365-2753.2010.01417.x"
+   ],
+   [
+    "Rasch Tree Modeling for DIF Analysis: How Sample and Item Characteristics Influence DIF Detection",
+    2025,
+    "https://doi.org/10.1080/08957347.2025.2559811"
+   ],
+   [
+    "A Validity Analysis of the Cognitive Reflection Test Using an Item-Response-Tree Model",
+    2018,
+    "https://doi.org/10.5465/ambpp.2018.18090abstract"
+   ],
+   [
+    "Blueberry BAHD acyltransferase pangenome \u2014 derived data, trees and analysis scripts Item",
+    2026,
+    "https://doi.org/10.6084/m9.figshare.35091328"
+   ],
+   [
+    "Utilizing Decision Tree Analysis for Optimizing Test Item Selection in the Development of Mathematical Procedures in Measurements and Geometry",
+    2024,
+    "https://doi.org/10.1109/itc-cscc62988.2024.10628122"
+   ],
+   [
+    "Analysis of Frequent Item set Mining of Electronic Evidence using ISPO Tree based on Map/Reduce",
+    2016,
+    "https://doi.org/10.21275/v5i1.17121501"
+   ],
+   [
+    "Differential Item Functioning Analysis in PISA 2022 Using Rasch Trees: Finland, Turkey, and Singapore",
+    2026,
+    "https://doi.org/10.2991/978-94-6239-834-4_15"
+   ],
+   [
+    "Does Answer Option Positioning Lead to DIF in Reading Comprehension? An Analysis with Parametric Logistic Item Response Theory Model Trees",
+    2026,
+    "https://doi.org/10.3102/ip.26.2285755"
+   ],
+   [
+    "Web Personalized Search System Based on Improved Link Structure Analysis and Unidirectional FP-Tree for Mining Frequent Item Sets Algorithms",
+    2013,
+    null
+   ],
+   [
+    "Identifying Key Balance Skills Predicting Functional Independence After Hip Fracture: A Decision Tree Analysis of Berg Balance Scale Sub-items",
+    2025,
+    "https://doi.org/10.1177/21514593251403434"
+   ],
+   [
+    "Analysis of Response Styles for Disaster Safety Perceived by Adolescents During COVID-19: Application of an Item Response Tree Model",
+    2023,
+    "https://doi.org/10.31158/jeev.2023.36.4.607"
+   ],
+   [
+    "Does Answer Option Positioning Lead to DIF in Reading Comprehension? An Analysis with Parametric Logistic Item Response Theory Model Trees",
+    2026,
+    "https://doi.org/10.13140/rg.2.2.22527.37288"
+   ],
+   [
+    "A Method for the Analysis of Hierarchical Dependencies between Items of a Questionnaire",
+    2003,
+    "https://doi.org/10.23668/psycharchives.12781"
+   ]
+  ]
+ },
+ "knowledge structure learning data": {
+  "count": 5081865,
+  "top25": [
+   [
+    "Positive-Unlabeled Learning with Knowledge-Structured Data",
+    2026,
+    "https://doi.org/10.1007/978-3-032-37673-2_22"
+   ],
+   [
+    "What Can Knowledge Bring to Machine Learning?\u2014A Survey of Low-shot Learning for Structured Data",
+    2022,
+    "https://doi.org/10.1145/3510030"
+   ],
+   [
+    "DATA STRUCTURE KNOWLEDGE MANAGEMENT THROUGH BLENDED LEARNING",
+    2023,
+    "https://doi.org/10.53656/math2023-3-4-dat"
+   ],
+   [
+    "Data Science, Learning by Latent Structures, and Knowledge Discovery",
+    2015,
+    "https://doi.org/10.1007/978-3-662-44983-7"
+   ],
+   [
+    "Structure-augmented knowledge graph embedding for sparse data with rule learning",
+    2020,
+    "https://doi.org/10.1016/j.comcom.2020.05.017"
+   ],
+   [
+    "Learning the Structure of Dynamic Bayesian Network with Hybrid Data and Domain Knowledges",
+    2018,
+    "https://doi.org/10.1007/978-3-319-73317-3_28"
+   ],
+   [
+    "Hyperbolic Learning for Structured Data, Knowledge, and Memory: A Tutorial",
+    2026,
+    "https://doi.org/10.1145/3770855.3816467"
+   ],
+   [
+    "Python Environment for Bayesian Learning: Inferring the Structure of Bayesian Networks from Knowledge and Data.",
+    2009,
+    null
+   ],
+   [
+    "Mapping social knowledge structures: A data-driven approach to deriving knowledge structures relevant to social learning",
+    2026,
+    "https://doi.org/10.31234/osf.io/q64ex_v3"
+   ],
+   [
+    "Self-Supervised Representation Learning and Structured Knowledge Mining for Heterogeneous Multi-Source Data",
+    2025,
+    "https://doi.org/10.1109/eccst68196.2025.11441007"
+   ],
+   [
+    "Learning and Leveraging Structured Knowledge from User-Generated Social Media Data",
+    2020,
+    "https://doi.org/10.17638/03084182"
+   ],
+   [
+    "Data-driven event detection with partial knowledge: A Hidden Structure Semi-Supervised learning method",
+    2016,
+    "https://doi.org/10.1109/acc.2016.7526605"
+   ],
+   [
+    "Unsupervised Hashing with Contrastive Learning by Exploiting Similarity Knowledge and Hidden Structure of Data",
+    2023,
+    "https://doi.org/10.1145/3581783.3612596"
+   ],
+   [
+    "Learning Structured Knowledge from Social Tagging Data: A Critical Review of Methods and Techniques",
+    2015,
+    "https://doi.org/10.1109/smartcity.2015.89"
+   ],
+   [
+    "Interpretable Knowledge Tracing via Transformer-Bayesian Hybrid Networks: Learning Temporal Dependencies and Causal Structures in Educational Data",
+    2025,
+    "https://doi.org/10.3390/app15179605"
+   ],
+   [
+    "Structuring and machine learning methodologies for knowledge mining and applications on big data",
+    2025,
+    "https://doi.org/10.12681/eadd/59912"
+   ],
+   [
+    "Structuring Professional Learning to Develop a Culture of Data Use: Aligning Knowledge from the Field and Research Findings",
+    2015,
+    "https://doi.org/10.1177/016146811511700407"
+   ],
+   [
+    "Knowledge-based and data-driven underground pressure forecasting based on graph structure learning",
+    2022,
+    "https://doi.org/10.1007/s13042-022-01650-3"
+   ],
+   [
+    "Knowledge discovery of telemetry data cross-correlation structure based on ensemble learning",
+    2020,
+    "https://doi.org/10.13700/j.bh.1001-5965.2019.0137"
+   ],
+   [
+    "Taxonomic knowledge structure discovery from imagery-based data using the neural associative incremental learning (NAIL) algorithm",
+    2005,
+    "https://doi.org/10.1016/j.inffus.2005.06.002"
+   ],
+   [
+    "STRUCTURING THE RELATIONS AMONG MARKETING LEARNING ORIENTATION, KNOWLEDGE MANAGEMENT, MARKETING DATA MINING & KNOWLEDGE-BASED MARKETING",
+    2014,
+    null
+   ],
+   [
+    "Event Extraction using Structured Learning and Rich Domain Knowledge: Application across Domains and Data Sources",
+    2015,
+    "https://doi.org/10.1145/2801131"
+   ],
+   [
+    "RED + iC: Creating a Knowledge Model to support subject learning Structured Data Types",
+    2013,
+    "https://doi.org/10.1109/clei.2013.6670657"
+   ],
+   [
+    "KG-SoftMAP: Soft Knowledge-Graph Priors for Bayesian Network Structure Learning from Sparse Discrete Data",
+    2026,
+    "https://doi.org/10.48550/arxiv.2606.10358"
+   ],
+   [
+    "Applying Machine Learning to Intelligent Assessment of Scientific Creativity Based on Scientific Knowledge Structure and Eye-Tracking Data",
+    2025,
+    "https://doi.org/10.1007/s10956-024-10195-9"
+   ]
+  ]
+ },
+ "network threshold selection": {
+  "count": 1923215,
+  "top25": [
+   [
+    "A Fault Detection Algorithm Based on Artificial Neural Network Threshold Selection in Multi-Terminal DC Grids",
+    2023,
+    "https://doi.org/10.1109/tpwrd.2023.3244853"
+   ],
+   [
+    "Comparing Threshold Selection Methods for Network Anomaly Detection",
+    2024,
+    "https://doi.org/10.1109/access.2024.3452168"
+   ],
+   [
+    "Distance Based Thresholds for Cluster Head Selection in Wireless Sensor Networks",
+    2012,
+    "https://doi.org/10.1109/lcomm.2012.073112.120450"
+   ],
+   [
+    "A study of the threshold selection in the Linear Threshold Rank for random social networks",
+    2020,
+    null
+   ],
+   [
+    "Output-Threshold Multiple-Relay-Selection Scheme for Cooperative Wireless Networks",
+    2010,
+    "https://doi.org/10.1109/tvt.2010.2048767"
+   ],
+   [
+    "Brain Tumors Detection By Using Convolutional Neural Networks and Selection of Thresholds By Histogram Selection",
+    2021,
+    "https://doi.org/10.21609/jiki.v14i2.859"
+   ],
+   [
+    "Threshold selection in gene co-expression networks using spectral graph theory techniques",
+    2009,
+    "https://doi.org/10.1186/1471-2105-10-s11-s4"
+   ],
+   [
+    "Threshold Selection for SNR-based Selective Digital Relaying in Cooperative Wireless Networks",
+    2008,
+    "https://doi.org/10.1109/t-wc.2008.070359"
+   ],
+   [
+    "Threshold-based selection combining for relay networks",
+    2017,
+    "https://doi.org/10.1016/j.compeleceng.2017.02.007"
+   ],
+   [
+    "Wavelet denoising of speech using neural networks for threshold selection",
+    2003,
+    "https://doi.org/10.1049/el:20031200"
+   ],
+   [
+    "Selection of threshold in binary graphs of biological networks",
+    2024,
+    null
+   ],
+   [
+    "Threshold Based Relay Selection in Cooperative Wireless Networks",
+    2008,
+    "https://doi.org/10.1109/glocom.2008.ecp.921"
+   ],
+   [
+    "Chapter 8 Selection of threshold in binary graphs of biological networks",
+    2024,
+    "https://doi.org/10.1515/9783110717655-008"
+   ],
+   [
+    "Convolutional Neural Network Based on Bandwise-Independent Convolution and Hard Thresholding for Hyperspectral Band Selection",
+    2020,
+    "https://doi.org/10.1109/tcyb.2020.3000725"
+   ],
+   [
+    "Brain Tumor Extraction using Adaptive Threshold Selection Network",
+    2019,
+    "https://doi.org/10.1109/icesip46348.2019.8938318"
+   ],
+   [
+    "Opportunistic Selection of Threshold in Cognitive Radio Networks",
+    2016,
+    "https://doi.org/10.1007/s11277-016-3573-5"
+   ],
+   [
+    "Threshold-Based Relay Selection for Detect-and-Forward Relaying in Cooperative Wireless Networks",
+    2010,
+    "https://doi.org/10.1155/2010/721492"
+   ],
+   [
+    "Threshold-Based Relay Selection for Cooperative Wireless Network",
+    2021,
+    null
+   ],
+   [
+    "Distributed Threshold Selection for Aggregate Threshold Monitoring in Sensor Networks",
+    2009,
+    "https://doi.org/10.1109/ccnc.2009.4784848"
+   ],
+   [
+    "Error probabilities and threshold selection in networked nuclear detection",
+    2013,
+    "https://doi.org/10.1109/cdc.2013.6760747"
+   ],
+   [
+    "An Iterative Threshold Selection Algorithm for Cooperative Sensing in a Cognitive Radio Network",
+    2010,
+    "https://doi.org/10.1109/dyspan.2010.5457843"
+   ],
+   [
+    "Threshold Selection for Ultra-Wideband TOA Estimation based on Neural Networks",
+    2012,
+    "https://doi.org/10.4304/jnw.7.9.1311-1318"
+   ],
+   [
+    "Threshold Based Relay Selection Protocol for Wireless Relay Networks with Interference",
+    2010,
+    "https://doi.org/10.1109/icc.2010.5502069"
+   ],
+   [
+    "Analysis of optimal threshold selection for spectrum sensing in a cognitive radio network: an energy detection approach",
+    2019,
+    "https://doi.org/10.1007/s11276-018-01927-y"
+   ],
+   [
+    "On Threshold Selection for Principal Component Based Network Anomaly Detection",
+    2011,
+    "https://doi.org/10.1109/cnsr.2011.25"
+   ]
+  ]
+ },
+ "graph sparsity selection stability": {
+  "count": 145534,
+  "top25": [
+   [
+    "Sparsity Is Better with Stability: Combining Accuracy and Stability for Model Selection in Brain Decoding",
+    2017,
+    "https://doi.org/10.3389/fnins.2017.00062"
+   ],
+   [
+    "Learning mixed graphical models with separate sparsity parameters and stability-based model selection",
+    2016,
+    "https://doi.org/10.1186/s12859-016-1039-0"
+   ],
+   [
+    "Stability Approach to Regularization Selection (StARS) for High Dimensional Graphical Models",
+    2010,
+    "https://doi.org/10.48550/arxiv.1006.3316"
+   ],
+   [
+    "Stability Selection",
+    2010,
+    "https://doi.org/10.1111/j.1467-9868.2010.00740.x"
+   ],
+   [
+    "Bayesian Model Selection with Graph Structured Sparsity",
+    2019,
+    "https://doi.org/10.48550/arxiv.1902.03316"
+   ],
+   [
+    "High-dimensional graphs and variable selection with the Lasso",
+    2006,
+    "https://doi.org/10.1214/009053606000000281"
+   ],
+   [
+    "Evolutionary stability on graphs",
+    2008,
+    "https://doi.org/10.1016/j.jtbi.2008.01.005"
+   ],
+   [
+    "A Spectral Analysis of Graph Neural Networks on Dense and Sparse Graphs",
+    2024,
+    "https://doi.org/10.1109/icassp48485.2024.10448216"
+   ],
+   [
+    "GS\u00b3-ICL: Graph-Structured Sparse Selection with Invariance-Consistent Learning for multimodal SER",
+    2026,
+    "https://doi.org/10.1145/3805622.3810766"
+   ],
+   [
+    "Quantum\u2013AI for High-Dimensional Learning: Graph Neural Networks, Topological Data Analysis, Tensor Networks, and Sparse Predictive Modelling",
+    2026,
+    "https://doi.org/10.62311/nesx/rpj2-30062026"
+   ],
+   [
+    "The sparsity and bias of the Lasso selection in high-dimensional linear regression",
+    2008,
+    "https://doi.org/10.1214/07-aos520"
+   ],
+   [
+    "Structured Variable Selection with Sparsity-Inducing Norms",
+    2009,
+    "https://doi.org/10.48550/arxiv.0904.3523"
+   ],
+   [
+    "A sparse dynamic graph transformer for traffic flow prediction",
+    2025,
+    "https://doi.org/10.1016/j.neucom.2025.131765"
+   ],
+   [
+    "Hunt For The Unique, Stable, Sparse And Fast Feature Learning On Graphs",
+    2017,
+    null
+   ],
+   [
+    "Stability Properties of Graph Neural Networks",
+    2020,
+    "https://doi.org/10.1109/tsp.2020.3026980"
+   ],
+   [
+    "Sparse frame selection for graph-based deadlift form assessment",
+    2026,
+    "https://doi.org/10.1038/s41598-026-67912-0"
+   ],
+   [
+    "Stability of feature selection algorithm: A review",
+    2019,
+    "https://doi.org/10.1016/j.jksuci.2019.06.012"
+   ],
+   [
+    "Influence Enhanced Sparse Coordination Graphs for Multi-Agent Reinforcement Learning",
+    2025,
+    "https://doi.org/10.1016/j.neunet.2025.107454"
+   ],
+   [
+    "Penalized likelihood methods for estimation of sparse high-dimensional directed acyclic graphs",
+    2010,
+    "https://doi.org/10.1093/biomet/asq038"
+   ],
+   [
+    "Zorro: Valid, Sparse, and Stable Explanations in Graph Neural Networks",
+    2022,
+    "https://doi.org/10.1109/tkde.2022.3201170"
+   ],
+   [
+    "Joint Adaptive Graph and Structured Sparsity Regularization for Unsupervised Feature Selection",
+    2020,
+    "https://doi.org/10.48550/arxiv.2010.05454"
+   ],
+   [
+    "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models",
+    2025,
+    "https://doi.org/10.48550/arxiv.2403.19647"
+   ],
+   [
+    "Sparse Learning Package with Stability Selection and Application to Alzheimer's Disease",
+    2011,
+    null
+   ],
+   [
+    "Semi-supervised multi-label feature selection with consistent sparse graph learning",
+    2026,
+    "https://doi.org/10.1016/j.neunet.2026.109265"
+   ],
+   [
+    "StabJGL: a stability approach to sparsity and similarity selection in multiple-network reconstruction",
+    2023,
+    "https://doi.org/10.1093/bioadv/vbad185"
+   ]
+  ]
+ },
+ "soft threshold scale-free topology criterion": {
+  "count": 24466,
+  "top25": [
+   [
+    "An improved grey wolf optimization algorithm based on scale-free network topology",
+    2024,
+    "https://doi.org/10.1016/j.heliyon.2024.e35958"
+   ],
+   [
+    "Soft Mechanical Metamaterials with Transformable Topology Protected by Stress Caching",
+    2023,
+    "https://doi.org/10.1002/advs.202302475"
+   ],
+   [
+    "Robustness Optimization Scheme With Multi-Population Co-Evolution for Scale-Free Wireless Sensor Networks",
+    2019,
+    "https://doi.org/10.1109/tnet.2019.2907243"
+   ],
+   [
+    "Nonlinear topology optimization of flexoelectric soft dielectrics at large deformation",
+    2024,
+    "https://doi.org/10.1016/j.cma.2024.117005"
+   ],
+   [
+    "Modular-topology optimization of structures and mechanisms with free material design and clustering",
+    2022,
+    "https://doi.org/10.1016/j.cma.2022.114977"
+   ],
+   [
+    "DMF-TONN: Direct Mesh-free Topology Optimization using Neural Networks",
+    2023,
+    "https://doi.org/10.1007/s00366-023-01904-w"
+   ],
+   [
+    "A General Framework for Weighted Gene Co-Expression Network Analysis",
+    2005,
+    "https://doi.org/10.2202/1544-6115.1128"
+   ],
+   [
+    "Topology Optimization for Electromagnetics: A Survey",
+    2022,
+    "https://doi.org/10.1109/access.2022.3206368"
+   ],
+   [
+    "Scale-free behavioral dynamics directly linked with scale-free cortical dynamics",
+    2023,
+    "https://doi.org/10.7554/elife.79950"
+   ],
+   [
+    "Identification of excitatory-inhibitory links and network topology in large-scale neuronal assemblies from multi-electrode recordings",
+    2018,
+    "https://doi.org/10.1371/journal.pcbi.1006381"
+   ],
+   [
+    "Revisiting topology optimization with buckling constraints",
+    2019,
+    "https://doi.org/10.1007/s00158-019-02253-3"
+   ],
+   [
+    "Gradient-free neural topology optimization: towards effective fracture-resistant designs",
+    2024,
+    "https://doi.org/10.1007/s00466-024-02565-2"
+   ],
+   [
+    "ATLAS: Adaptive Topology-based Learning at Scale for Homophilic and Heterophilic Graphs",
+    2025,
+    "https://doi.org/10.48550/arxiv.2512.14908"
+   ],
+   [
+    "Alpha, Betti and the Megaparsec Universe: On the Topology of the Cosmic Web",
+    2011,
+    "https://doi.org/10.1007/978-3-642-25249-5_3"
+   ],
+   [
+    "Learning Topology Actions for Power Grid Control: A Graph-Based Soft-Label Imitation Learning Approach",
+    2025,
+    "https://doi.org/10.1007/978-3-032-06129-4_8"
+   ],
+   [
+    "Topology optimization of self-contacting structures",
+    2023,
+    "https://doi.org/10.1007/s00466-023-02396-7"
+   ],
+   [
+    "Energy-Harvesting Powered Variable Storage Topology for Battery-Free Wireless Sensors",
+    2018,
+    "https://doi.org/10.3390/technologies6040106"
+   ],
+   [
+    "Topology-aware neural operators for free boundary problems with certified uncertainty",
+    2026,
+    "https://doi.org/10.1186/s13661-026-02377-8"
+   ],
+   [
+    "Stress-constrained topology optimization considering uniform manufacturing uncertainties",
+    2018,
+    "https://doi.org/10.1016/j.cma.2018.10.020"
+   ],
+   [
+    "KnottedGraph: Scalable knotted-graph topology for scientific and mathematical discovery",
+    2026,
+    "https://doi.org/10.48550/arxiv.2609.31152"
+   ],
+   [
+    "Taming active turbulence with patterned soft interfaces",
+    2017,
+    "https://doi.org/10.1038/s41467-017-00617-1"
+   ],
+   [
+    "Universal behavior of soft-core fluids near the threshold of thermodynamic stability",
+    2018,
+    "https://doi.org/10.1063/1.5017566"
+   ],
+   [
+    "Topology optimization of cracked structures using peridynamics",
+    2019,
+    "https://doi.org/10.1007/s00161-019-00830-x"
+   ],
+   [
+    "Accurate predictions of protein mutational effects accelerated with a hybrid-topology free energy protocol",
+    2025,
+    "https://doi.org/10.1038/s42004-025-01771-0"
+   ],
+   [
+    "Extraction of Network Topology From Multi-Electrode Recordings: Is there a Small-World Effect?",
+    2011,
+    "https://doi.org/10.3389/fncom.2011.00004"
+   ]
+  ]
+ },
+ "prerequisite structure learning response data simulation": {
+  "count": 113568,
+  "top25": [
+   [
+    "Simulation-Based Learning in Higher Education: A Meta-Analysis",
+    2020,
+    "https://doi.org/10.3102/0034654320933544"
+   ],
+   [
+    "On the Cognitive Prerequisites of Learning Computer Programming",
+    1983,
+    null
+   ],
+   [
+    "Prerequisite Relation Learning: A Survey and Outlook",
+    2025,
+    "https://doi.org/10.1145/3733593"
+   ],
+   [
+    "Maximizing learning and creativity: Understanding psychological safety in simulation-based learning",
+    2020,
+    "https://doi.org/10.4103/jets.jets_96_19"
+   ],
+   [
+    "Exploiting Cognitive Structure for Adaptive Learning",
+    2019,
+    "https://doi.org/10.1145/3292500.3330922"
+   ],
+   [
+    "Prerequisites for learning in networked immersive virtual reality.",
+    2022,
+    "https://doi.org/10.1037/tmb0000094"
+   ],
+   [
+    "Conceptualising simulation-based learning in the midwifery programme",
+    2023,
+    "https://doi.org/10.18332/ejm/172282"
+   ],
+   [
+    "Simulation-Based Experiential Learning",
+    1993,
+    "https://doi.org/10.1007/978-3-642-78539-9"
+   ],
+   [
+    "UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking",
+    2026,
+    "https://doi.org/10.48550/arxiv.2602.10093"
+   ],
+   [
+    "The cognitive prerequisites for language: insights from iterated learning",
+    2018,
+    "https://doi.org/10.31234/osf.io/8d7cm"
+   ],
+   [
+    "Causal-Driven Skill Prerequisite Structure Discovery",
+    2024,
+    "https://doi.org/10.1609/aaai.v38i18.30046"
+   ],
+   [
+    "Learning Support Tools as a Prerequisite for Promoting Independent Learning in Primary School Students",
+    2025,
+    "https://doi.org/10.1080/07380569.2025.2595947"
+   ],
+   [
+    "Effectiveness of Learning Through Experience and Reflection in a Project Management Simulation",
+    2016,
+    "https://doi.org/10.1177/1046878115624312"
+   ],
+   [
+    "Deep-Learning Inversion of Seismic Data",
+    2019,
+    "https://doi.org/10.1109/tgrs.2019.2953473"
+   ],
+   [
+    "Roadmap on Machine learning in electronic structure",
+    2022,
+    "https://doi.org/10.1088/2516-1075/ac572f"
+   ],
+   [
+    "Prerequisite Skills in Business Enterprise Simulation of Accountancy, Business, and Management Students",
+    2023,
+    "https://doi.org/10.5281/zenodo.7574724"
+   ],
+   [
+    "Students\u2019 conceptual understanding in chemistry learning using PhET interactive simulations",
+    2022,
+    "https://doi.org/10.3926/jotse.1597"
+   ],
+   [
+    "Perspectives on the Impact of Machine Learning, Deep Learning, and Artificial Intelligence on Materials, Processes, and Structures Engineering",
+    2018,
+    "https://doi.org/10.1007/s40192-018-0117-8"
+   ],
+   [
+    "Deep Learning with WASI Simulation Data for Estimating Chlorophyll a Concentration of Inland Water Bodies",
+    2021,
+    "https://doi.org/10.3390/rs13040718"
+   ],
+   [
+    "Simulations of imitative learning",
+    2006,
+    null
+   ],
+   [
+    "On Performance of Data Models and Machine Learning Routines for Simulations of Casting Processes",
+    2025,
+    "https://doi.org/10.1007/s00501-024-01537-6"
+   ],
+   [
+    "The Use of Critical Response Process as a Debriefing Structure in Simulation Activity in Nursing Education",
+    2022,
+    "https://doi.org/10.1007/978-3-031-10399-5_6"
+   ],
+   [
+    "Simulation of personalized english learning path recommendation system based on knowledge graph and deep reinforcement learning",
+    2025,
+    "https://doi.org/10.1038/s41598-025-17918-x"
+   ],
+   [
+    "Dynamic Knowledge Graph Learning Neural Network for Prerequisite-Constrained Personalized Learning Trajectory Recommendation",
+    2026,
+    "https://doi.org/10.14569/ijacsa.2026.0171030"
+   ],
+   [
+    "Problem Solving Skills on Direct Current Electricity through Inquiry-Based Learning with PhET Simulations",
+    2018,
+    "https://doi.org/10.12973/iji.2018.1149a"
+   ]
+  ]
+ }
+}
