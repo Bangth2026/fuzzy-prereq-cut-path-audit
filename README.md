@@ -14,7 +14,7 @@ Release 28.0.0 adds `docs/v40_analysis_plan.md` (committed before the runs, comm
 
 ## What was in version 27.0.0
 
-Release 27.0.0 answers the fourth review under `docs/v39_analysis_plan.md` (committed before the runs, commit d73b40c) and `docs/v39_analysis_log.md`: `scripts/v39_worlds.py`, `scripts/v39_real.py`, `scripts/v39_validity.py`, `scripts/v39_tables.py`, `scripts/v39_figures.py`, `scripts/v39_runloop.sh`, `tests/test_definitions.py` and `results/v39/`:
+Release 27.0.0 follows an internal pre-submission review of the draft, under `docs/v39_analysis_plan.md` (committed before the runs, commit d73b40c) and `docs/v39_analysis_log.md`: `scripts/v39_worlds.py`, `scripts/v39_real.py`, `scripts/v39_validity.py`, `scripts/v39_tables.py`, `scripts/v39_figures.py`, `scripts/v39_runloop.sh`, `tests/test_definitions.py` and `results/v39/`:
 
 * a sequence x size factorial within each log and DAG generator (real sequences restricted to 120 KCs; stylised worlds at 144 and 400 concepts);
 * the IRT-BKT correctness model on stylised sequences;
@@ -26,7 +26,7 @@ Release 27.0.0 answers the fourth review under `docs/v39_analysis_plan.md` (comm
 
 ## What was in version 26.0.0
 
-Release 26.0.0 answers the third review under `docs/v38_analysis_plan.md` (committed before the runs, commit 0dde6f4) and `docs/v38_analysis_log.md`: `scripts/v38_common.py`, `scripts/v38_worlds.py`, `scripts/v38_real.py`, `scripts/v38_tables.py`, `scripts/v38_figures.py` and `results/v38/`:
+Release 26.0.0 follows an internal pre-submission review of the draft, under `docs/v38_analysis_plan.md` (committed before the runs, commit 0dde6f4) and `docs/v38_analysis_log.md`: `scripts/v38_common.py`, `scripts/v38_worlds.py`, `scripts/v38_real.py`, `scripts/v38_tables.py`, `scripts/v38_figures.py` and `results/v38/`:
 
 * tier 2 with 90 worlds on three logs (Algebra 2008-09, EdNet, MatMat), and a second correctness model (fitted IRT difficulty, BKT-style learning; 32 worlds);
 * a six-cell ablation of the stylised and real-exposure worlds (sequence source, DAG generator, size, correctness model);
