@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
-title: "When can a prerequisite graph mined from learner logs be pruned without labels? Certified query criteria and an evaluation under real exposure (code, results and run files)"
-version: 25.0.0
+title: "When can a prerequisite graph mined from learner logs be pruned without labels? An evaluation under real exposure (code, results and run files)"
+version: 26.0.0
 doi: 10.5281/zenodo.24493167
 date-released: 2026-12-02
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit
@@ -14,7 +14,7 @@ authors:
     email: truonghaibang@tdtu.edu.vn
 preferred-citation:
   type: article
-  title: "When can a prerequisite graph mined from learner logs be pruned without labels? Certified query criteria and an evaluation under real exposure"
+  title: "When can a prerequisite graph mined from learner logs be pruned without labels? An evaluation under real exposure"
   journal: "Data Mining and Knowledge Discovery"
   year: 2026
   notes: submitted

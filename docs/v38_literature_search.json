@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-03",
+ "source": "OpenAlex",
+ "query": "(\"prerequisite relation\" OR \"prerequisite graph\" OR \"prerequisite structure\" OR \"prerequisite relations\" OR \"concept prerequisite\" OR \"prerequisite map\") AND (threshold OR thresholding OR pruning OR binarization OR binarize OR binary)",
+ "filter": "title_and_abstract.search, publication dates 2009-01-01 to 2026-12-02",
+ "n_records": 24,
+ "screening": {
+  "learns or infers prerequisite relations; threshold fixed or tuned with labels": [
+   {
+    "title": "Learning Concept Prerequisite Relations from Educational Data via Multi-Head Attention Variational Graph Auto-Encoders",
+    "year": 2022,
+    "doi": "https://doi.org/10.1145/3488560.3498434",
+    "id": "https://openalex.org/W4212917064"
+   },
+   {
+    "title": "Towards the Identification of Concept Prerequisites Via Knowledge Graphs",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/icalt.2019.00101",
+    "id": "https://openalex.org/W2972259602"
+   },
+   {
+    "title": "A Prompt-based Approach for Discovering Prerequisite Relations Among Concepts",
+    "year": 2024,
+    "doi": "https://doi.org/10.4108/eai.24-11-2023.2343577",
+    "id": "https://openalex.org/W4394718550"
+   },
+   {
+    "title": "Combining Wikipedia to Identify Prerequisite Relations of Concepts in MOOCs",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/978-3-030-92307-5_86",
+    "id": "https://openalex.org/W4206164202"
+   },
+   {
+    "title": "Discovering prerequisite relations from educational documents through word embeddings",
+    "year": 2021,
+    "doi": "https://doi.org/10.1016/j.future.2021.08.021",
+    "id": "https://openalex.org/W3198784252"
+   },
+   {
+    "title": "Applying prerequisite structure inference to adaptive testing",
+    "year": 2020,
+    "doi": "https://doi.org/10.1145/3375462.3375541",
+    "id": "https://openalex.org/W3011988825"
+   }
+  ],
+  "author's own deposit": [
+   {
+    "title": "Replication materials: Prerequisite Graphs and Remediation: Evidence From Correctness Logs on Junyi Academy",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.23099147",
+    "id": "https://openalex.org/W7218953076"
+   },
+   {
+    "title": "Selecting how to store a log-built prerequisite graph without expert labels (code, results and run files)",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24493167",
+    "id": "https://openalex.org/W7239407617"
+   }
+  ],
+  "compares two constructions by agreement with IRT difficulty; no selection rule": [
+   {
+    "title": "A Bayesian Approach to Inferring Prerequisite Structures and Topic Difficulty in Language Learning",
+    "year": 2025,
+    "doi": "https://doi.org/10.18653/v1/2025.bea-1.53",
+    "id": "https://openalex.org/W4412889196"
+   }
+  ],
+  "uses or evaluates a supplied graph": [
+   {
+    "title": "Curriculum Prerequisite Graph-Enhanced Classification of Undergraduate Academic Trajectories for Postgraduate Admission Risk Stratification",
+    "year": 2026,
+    "doi": "https://doi.org/10.1145/3856604.3856689",
+    "id": "https://openalex.org/W7237343841"
+   },
+   {
+    "title": "Priority-Guided Topological Sorting for State-Aware Recommendation over Course Knowledge Graphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.1109/icmeim71950.2026.11782482",
+    "id": "https://openalex.org/W7238828928"
+   },
+   {
+    "title": "Hybrid Knowledge Graph–Genetic Algorithm Framework for Automated Student Assessment and Personalized Feedback in Higher Education",
+    "year": 2026,
+    "doi": "https://doi.org/10.1109/ictest69239.2026.11722914",
+    "id": "https://openalex.org/W7222352268"
+   },
+   {
+    "title": "Learning Path Recommendation Method Based on Improved Particle Swarm Optimization with Elite Learning and Adaptive Mutation",
+    "year": 2026,
+    "doi": "https://doi.org/10.54097/6dt2es46",
+    "id": "https://openalex.org/W7160059118"
+   },
+   {
+    "title": "Independent edge evaluation for directed acyclic graphs in probabilistic sequence modeling",
+    "year": 2026,
+    "doi": "https://doi.org/10.17632/sn5r9g45rr",
+    "id": "https://openalex.org/W7161562701"
+   }
+  ],
+  "outside the topic": [
+   {
+    "title": "Scenario-Dependency HyperGraphs and SuperHyperGraphs",
+    "year": 2026,
+    "doi": "https://doi.org/10.20944/preprints202611.0833.v1",
+    "id": "https://openalex.org/W7225707400"
+   },
+   {
+    "title": "Human Capital Configuration and Occupational Feasibility: Prerequisite Bottlenecks and Fixed-Budget Reallocation",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.21884711",
+    "id": "https://openalex.org/W7202175964"
+   },
+   {
+    "title": "Human Capital Configuration and Occupational Feasibility: Prerequisite Bottlenecks and Fixed-Budget Reallocation",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.21871709",
+    "id": "https://openalex.org/W7202135685"
+   },
+   {
+    "title": "Upstream gatekeeping in pre-nursing pathways: An institutional analysis of racialized attrition",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.outlook.2026.102759",
+    "id": "https://openalex.org/W7148242647"
+   },
+   {
+    "title": "Avoiding four-term progressions from finitely many starts",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2609.13350",
+    "id": "https://openalex.org/W7213346113"
+   },
+   {
+    "title": "A Mathematical Theory of Understanding",
+    "year": 2026,
+    "doi": "https://doi.org/10.13140/rg.2.2.28110.73284",
+    "id": "https://openalex.org/W7135410316"
+   },
+   {
+    "title": "Data and code for Screening disassembly improvements under shared incomplete prerequisite information",
+    "year": 2026,
+    "doi": "https://doi.org/10.17632/pnpn3pfm6p",
+    "id": "https://openalex.org/W7222995146"
+   },
+   {
+    "title": "A Mathematical Theory of Understanding",
+    "year": 2026,
+    "doi": "https://doi.org/10.2139/ssrn.6428479",
+    "id": "https://openalex.org/W7140223006"
+   },
+   {
+    "title": "A Unified Theory of the Completeness of Q-Matrices for the DINA Model",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/s00357-021-09384-7",
+    "id": "https://openalex.org/W3139960947"
+   },
+   {
+    "title": "Chinthaka-Gemini Theory (CGT): Milestone #111 — Deterministic Quantitative Derivation of the Speed of Light (c = V_1 / lpha), Atomic Orbital Velocity Vector Transduction (CGEq06), and the Complete Banishment of the Classical Constant Vacuum Velocity Axiom",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.24320317",
+    "id": "https://openalex.org/W7234890177"
+   }
+  ]
+ },
+ "broad_query": {
+  "query": "(prerequisite OR \"knowledge graph\" OR \"concept map\") AND (\"label-free\" OR unsupervised OR \"without labels\") AND (\"model selection\" OR hyperparameter OR \"threshold selection\")",
+  "n_records": 13,
+  "in_domain": 0,
+  "titles": [
+   "Unsupervised Recognition and Characterization of the Reflected Laser Lines for Robotic Gas Metal Arc Welding",
+   "Effects and methodology for grid subdivision of CT-based texture for unsupervised clustering",
+   "AP-GUARD: Artificial Pancreas Generalized Unsupervised Anomaly Recognition and Detection",
+   "An Unsupervised Multimodal Semantic-Enhanced Entity Alignment Method Based on Large Language Models",
+   "Interpretable Taxonomy Extraction from Digital Assets Metadata Using Automated Unsupervised Decision Tree Learning",
+   "Integrating Unsupervised and Supervised Machine Learning for Meteorology-Based Ozone Estimation in an Industrial Zone: A Case Study",
+   "Enabling Efficient and Interpretable Cybersecurity Reasoning Through Hyperdimensional Computing",
+   "Leveraging overfitting for good — A two-step deep image prior model for seismic denoising",
+   "Architecting the intelligent fab: Machine learning frameworks for next-generation semiconductor manufacturing",
+   "Statistical Machine Learning: A Unified Framework",
+   "Towards Edge-Precise Cloud and Shadow Detection on the GaoFen-1 Dataset: A Visual, Comprehensive Investigation",
+   "Special issue on International Conference on Computing and Communication Networks",
+   "Data Mining Essentials: Classification and Clustering Techniques"
+  ]
+ }
+}

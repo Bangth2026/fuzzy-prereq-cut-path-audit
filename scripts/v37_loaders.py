@@ -77,7 +77,8 @@ def load_fresh(name):
         d = preprocess(raw, ConstructionConfig())
         d["kc"] = d["kc"].astype(str)
         d.to_parquet(p)
-    d["split"] = d["user_id"].map(split_id)
+    sm = {u: split_id(u) for u in d["user_id"].unique()}   # same values as mapping every row
+    d["split"] = d["user_id"].map(sm)
     return d
 
 

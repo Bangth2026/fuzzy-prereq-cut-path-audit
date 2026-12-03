@@ -1,0 +1,42 @@
+{
+ "bridge06_transition": {
+  "nodes": 400,
+  "links": 1238,
+  "links02": 731
+ },
+ "bridge06_copractice": {
+  "nodes": 400,
+  "links": 7711,
+  "links02": 7693
+ },
+ "algebra08_transition": {
+  "nodes": 400,
+  "links": 1812,
+  "links02": 675
+ },
+ "algebra08_copractice": {
+  "nodes": 400,
+  "links": 12207,
+  "links02": 12143
+ },
+ "matmat_transition": {
+  "nodes": 316,
+  "links": 1477,
+  "links02": 475
+ },
+ "matmat_copractice": {
+  "nodes": 400,
+  "links": 38145,
+  "links02": 38117
+ },
+ "ednet_transition": {
+  "nodes": 142,
+  "links": 5603,
+  "links02": 71
+ },
+ "ednet_copractice": {
+  "nodes": 142,
+  "links": 19430,
+  "links02": 19430
+ }
+}
