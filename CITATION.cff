@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "When can a prerequisite graph mined from learner logs be pruned without labels? An evaluation under real exposure (code, results and run files)"
-version: 27.0.0
+version: 28.0.0
 doi: 10.5281/zenodo.24493167
 date-released: 2026-12-03
 repository-code: https://github.com/Bangth2026/fuzzy-prereq-cut-path-audit
